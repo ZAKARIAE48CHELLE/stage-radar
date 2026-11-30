@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:30:28+00:00",
+ "generated_at": "2026-11-30T19:06:24+00:00",
  "profile": {
   "name": "Zakariae Chelle",
   "headline": "Élève Ingénieur IA & Data | EMSI Tanger",
@@ -28,22 +28,22 @@
   }
  },
  "stats": {
-  "stored": 1880,
+  "stored": 1889,
   "by_source": {
    "stagiaires.ma": 52,
    "dreamjob.ma": 2
   },
   "kept": 54,
-  "new_this_run": 15,
+  "new_this_run": 9,
   "filter_reasons": {
-   "removed from site": 273,
+   "removed from site": 322,
    "not an internship": 33,
-   "not data/AI": 1126,
-   "too few skill keywords": 87,
-   "title excluded": 267,
-   "too old": 8,
+   "not data/AI": 1100,
+   "too few skill keywords": 86,
+   "title excluded": 258,
+   "too old": 3,
    "ok": 62,
-   "expired": 24,
+   "expired": 25,
    "duplicate": 8
   }
  },
@@ -139,41 +139,39 @@
    "id": 2
   },
   {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/7558-stagiaire-pfe-ingenieur-full-stack-ia-generative-f-h",
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8412-stage-en-prompt-engineering-intelligence-artificielle-ai-prompt-engineering-intern",
    "source": "stagiaires.ma",
-   "title": "Stagiaire PFE – Ingénieur Full Stack & IA Générative (F/H)",
-   "company": "Sofrecom Maroc",
-   "city": "Rabat",
-   "modality": "",
-   "date_posted": "2026-10-30",
-   "valid_through": "2026-11-29",
+   "title": "Stage en Prompt Engineering & Intelligence Artificielle (AI & Prompt Engineering Intern)",
+   "company": "Orchid Island Real Estate",
+   "city": "Marrakech",
+   "modality": "Sur site",
+   "date_posted": "2026-11-30",
+   "valid_through": "2026-12-30",
    "employment_type": "INTERN",
-   "description": "Sofrecom Maroc recrute un stagiaire PFE Ingénieur Full Stack & IA Générative. Vous participerez au développement d'un assistant DevOps intelligent en utilisant Java/Spring Boot, React, Python et des architectures RAG. Missions : conception, développement, intégration d'IA, tests et déploiement. Profil recherché : étudiant en dernière année d'école d'ingénieur ou Master (Bac+5), passionné par l'IA et les environnements DevOps, avec une solide maîtrise de la stack technique mentionnée. Une opportunité idéale pour travailler sur des projets innovants dans un environnement professionnel stimulant.\nDescription du poste\nRejoignez Sofrecom Maroc pour un stage PFE stimulant axé sur le développement Full Stack et l'IA générative. Vous contribuerez à l'évolution d'un assistant DevOps intelligent en travaillant sur des technologies de pointe telles que Java/Spring Boot, React, Python, et les architectures RAG. Vous intégrerez des outils de supervision et participerez à tout le cycle de vie du projet, de la conception au déploiement. Idéal pour un étudiant en dernière année d'ingénierie passionné par l'IA et les environnements DevOps.\nIntitulé du sujet\nDéveloppement Full Stack et IA générative pour un assistant DevOps intelligent\nContexte\nLes équipes DevOps et d’exploitation Orange / Sofrecom s’appuient sur plusieurs outils de supervision, de documentation et de gestion des incidents. Le stage vise à faire évoluer un assistant intelligent existant pour faciliter l’accès à ces informations, accélérer le diagnostic et automatiser certaines tâches.\nObjectifs et missions\nAnalyser l’existant et contribuer à la conception des évolutions.\nDévelopper les fonctionnalités backend Java/Spring Boot et frontend React/TypeScript.\nEnrichir les capacités d’IA générative et de recherche documentair",
-   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2026/01/19084252/SOFRECOM.png",
+   "description": "Orchid Island Real Estate recrute un(e) stagiaire en Prompt Engineering & Intelligence Artificielle à Marrakech. Passionné(e) par l'IA générative, les LLM et l'automatisation ? Rejoignez-nous pour concevoir des prompts intelligents, développer des workflows IA et contribuer à la transformation digitale d'une agence immobilière haut de gamme. Stage non rémunéré, présentiel obligatoire. Envoyez CV et projets via la plateforme.\nMarrakech\n· Stage · Stage de fin d'études · Sur site · Immobilier\nDescription du poste\nOrchid Island Real Estate recrute un(e) stagiaire en Prompt Engineering & Intelligence Artificielle à Marrakech. Passionné(e) par l'IA générative, les LLM et l'automatisation ? Rejoignez-nous pour concevoir des prompts intelligents, développer des workflows IA et contribuer à la transformation digitale d'une agence immobilière haut de gamme.\nStage non rémunéré, présentiel obligatoire.\nEnvoyez CV et projets via la plateforme.\nOrchid Island Real Estate | Marrakech, Maroc\nExplorez l'IA. Créez des workflows intelligents. Façonnez l'avenir.\nVous êtes passionné(e) par l'intelligence artificielle, les modèles de langage (LLM), l'automatisation et les nouvelles technologies ? Vous aimez expérimenter avec ChatGPT, concevoir des prompts intelligents, tester des outils d'IA et transformer des idées en solutions concrètes ?\nOrchid Island Real Estate recrute un(e) stagiaire en Prompt Engineering & Intelligence Artificielle à Marrakech !\nUne opportunité de travailler sur des projets concrets, d'expérimenter les technologies d'IA générative et de contribuer à la transformation digitale d'une entreprise du secteur immobilier haut de gamme.\nÀ propos de nous | Orchid Island Real Estate\nOrchid Island Real Estate est une agence spécialisée dans l'immobilier haut de gamme à Marrakech,",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/03/26131759/Orchid_Island_Real_Estate_.png",
    "axis_hits": {
-    "genai": 4,
+    "genai": 8,
     "bigdata": 1,
-    "fullstack": 7,
+    "fullstack": 1,
     "cvsec": 0
    },
    "keywords": [
     "ia generative",
+    "intelligence artificielle",
     "llm",
-    "rag",
-    "docker",
-    "ci/cd",
-    "devops",
-    "full stack",
-    "react",
-    "spring boot",
-    "typescript"
+    "llms",
+    "nlp",
+    "prompt engineering",
+    "data science",
+    "automatisation"
    ],
-   "domain": "Full-Stack & Automatisations",
-   "bonus": 8,
-   "score": 97,
+   "domain": "IA Agentique & GenAI",
+   "bonus": 5,
+   "score": 95,
    "is_pfe": true,
-   "first_seen": "2026-11-12",
-   "new_today": false,
+   "first_seen": "2026-11-30",
+   "new_today": true,
    "id": 3
   },
   {
@@ -244,7 +242,7 @@
    "score": 90,
    "is_pfe": false,
    "first_seen": "2026-11-29",
-   "new_today": true,
+   "new_today": false,
    "id": 5
   },
   {
@@ -984,6 +982,36 @@
    "id": 25
   },
   {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8399-stage-pfe-en-informatique-developpement-ia",
+   "source": "stagiaires.ma",
+   "title": "Stage PFE en Informatique - Développement & IA",
+   "company": "AltaCare",
+   "city": "Tanger",
+   "modality": "Hybride",
+   "date_posted": "2026-11-30",
+   "valid_through": "2026-12-30",
+   "employment_type": "INTERN",
+   "description": "CLINIGOO recrute un(e) stagiaire PFE en informatique à Tanger (travail hybride, début janvier 2027). Sujets : infrastructure de streaming vidéo pour télémédecine, IA appliquée à la santé à domicile, et évolution logicielle de l'application Clinigoo. Profil : Licence ou Master en informatique/génie logiciel, bonnes bases en programmation, intérêt pour l'IA et le web/mobile. Rémunération à partir de 4 000 DH/mois. Postulez via la plateforme.\nÀ propos du stage\nCLINIGOO recrute un(e) stagiaire PFE en informatique pour rejoindre une équipe innovante dans le domaine de la santé numérique et de la HealthTech.\nProfil recherché\nÉtudiant(e) en informatique, génie logiciel ou développement informatique\nNiveau Licence (Bac+3) ou Master (Bac+5)\nBonnes connaissances en programmation\nEsprit d'initiative, autonomie et créativité\nIntérêt pour l'IA, le développement web/mobile et les nouvelles technologies\nSujets de stage proposés\n1. Développement d'une infrastructure de streaming vidéo pour la téléconsultation\nArchitecture technique et déploiement du streaming vidéo\nSolutions de visioconférence et communication en temps réel\nOptimisation de la qualité et de la sécurité des échanges vidéo\n2. Intelligence artificielle appliquée aux services de santé à domicile\nIntégration de solutions d'IA dans les services de santé\nDéveloppement de fonctionnalités intelligentes\nAutomatisation et assistance intelligente aux patients et professionnels de santé\n3. Amélioration et évolution logicielle de l'application Clinigoo\nAudit technique et fonctionnel de l'application\nOptimisation des performances et de l'expérience utilisateur\nDéveloppement de nouvelles fonctionnalités\nAmélioration de l'architecture logicielle\nInformations pratiques\nDébut du stage :\nJanvier 2027\nLieu :\nTanger, Maroc\nType :\nStage de fi",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/10/14101144/Logo-alta-care-laboratoires_10b7de5a-3012-4ab4-842a-59ddaa60ca7d.png",
+   "axis_hits": {
+    "genai": 1,
+    "bigdata": 0,
+    "fullstack": 1,
+    "cvsec": 0
+   },
+   "keywords": [
+    "intelligence artificielle",
+    "automatisation"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 8,
+   "score": 66,
+   "is_pfe": true,
+   "first_seen": "2026-11-30",
+   "new_today": true,
+   "id": 26
+  },
+  {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8202-pfe-pmex-2027",
    "source": "stagiaires.ma",
    "title": "PFE PMEX 2027",
@@ -1011,7 +1039,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-24",
    "new_today": false,
-   "id": 26
+   "id": 27
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7966-stage-securite-ia-et-ingenierie-de-la-confiance",
@@ -1043,7 +1071,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 27
+   "id": 28
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7623-artificial-intelligence-engineer-intern",
@@ -1077,7 +1105,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-06",
    "new_today": false,
-   "id": 28
+   "id": 29
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7621-stage-de-fin-d-etudes-pfe-campagne",
@@ -1107,7 +1135,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-06",
    "new_today": false,
-   "id": 29
+   "id": 30
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7595-campagne-de-recrutement-pfe",
@@ -1137,7 +1165,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-06",
    "new_today": false,
-   "id": 30
+   "id": 31
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8049-securisation-et-automatisation-des-infrastructures-it-windows-linux-bases-de-donnees-et-solutions-itsm-grace-a-l-ia",
@@ -1168,7 +1196,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-18",
    "new_today": false,
-   "id": 31
+   "id": 32
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8199-stage-developpeur-informatique-ia-vibe-coding-h-f",
@@ -1199,7 +1227,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 32
+   "id": 33
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8117-stage-pfe-en-developpement-infrastructure-applicatif-f-h",
@@ -1231,7 +1259,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 33
+   "id": 34
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8110-stage-pfe-si",
@@ -1263,7 +1291,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 34
+   "id": 35
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7964-stage-pre-embauche-python-intelligence-artificielle-developpement-web-h-f",
@@ -1299,7 +1327,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/7938-stage-pre-embauche-python-intelligence-artificielle-developpement-web-h-f"
     }
    ],
-   "id": 35
+   "id": 36
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7671-stage-pfe-pfe-challenge-2027",
@@ -1332,7 +1360,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-06",
    "new_today": false,
-   "id": 36
+   "id": 37
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8252-developpeur-full-stack-junior",
@@ -1363,7 +1391,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 37
+   "id": 38
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7973-stage-data-engineering-ai-infrastructure-optimization-des-systemes",
@@ -1395,7 +1423,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 38
+   "id": 39
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8364-stagiaire-pfe-business-intelligence-h-f",
@@ -1426,7 +1454,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 39
+   "id": 40
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8351-stagiaire-pfe-systemes-embarques-automobile-ia-h-f",
@@ -1457,7 +1485,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 40
+   "id": 41
   },
   {
    "url": "https://www.dreamjob.ma/candidatures-spontanees/candidature-spontanee-chez-inetum-maroc-plusieurs-opportunites-a-casablanca/",
@@ -1489,7 +1517,7 @@
    "is_pfe": true,
    "first_seen": "2026-10-23",
    "new_today": false,
-   "id": 41
+   "id": 42
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8312-stagiaire-pfe-gateway-ia-avec-modules-dlp-h-f",
@@ -1519,7 +1547,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-27",
    "new_today": false,
-   "id": 42
+   "id": 43
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8244-ingenieur-verification-des-systemes-embarques-stage",
@@ -1549,7 +1577,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 43
+   "id": 44
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8228-embedded-systems-verification-engineer-intern",
@@ -1579,7 +1607,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 44
+   "id": 45
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7859-campagne-de-recrutement-stagiaires-2027",
@@ -1609,7 +1637,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-11",
    "new_today": false,
-   "id": 45
+   "id": 46
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7815-campagne-de-recrutement-stagiaires-2027",
@@ -1638,36 +1666,6 @@
    "score": 58,
    "is_pfe": false,
    "first_seen": "2026-11-10",
-   "new_today": false,
-   "id": 46
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/7581-it-data-ai-intern-pfe",
-   "source": "stagiaires.ma",
-   "title": "IT Data & AI Intern - PFE",
-   "company": "Stellantis Middle East & Africa",
-   "city": "Casablanca",
-   "modality": "",
-   "date_posted": "2026-10-30",
-   "valid_through": "2026-11-29",
-   "employment_type": "INTERN",
-   "description": "Rejoignez Stellantis à Casablanca pour un stage de fin d'études (PFE) de 6 mois en Data & AI. Intégrez une équipe IT dynamique pour travailler sur des projets de transformation digitale, de Business Intelligence et de développement de prototypes d'IA. Profil recherché : étudiant en Master IT/Data avec une excellente maîtrise de l'anglais et du français, et un intérêt marqué pour les technologies innovantes. Une opportunité idéale pour une immersion pratique au sein d'un leader mondial de l'automobile.\nDescription du poste\nRejoignez\nStellantis\nen tant que stagiaire PFE IT Data & AI à Casablanca. Intégrez notre département IT pour travailler sur des projets concrets de transformation digitale, d'analyse de données et de développement de prototypes d'IA. Vous collaborerez avec des équipes internationales pour concevoir des solutions innovantes et des outils de BI. Si vous êtes étudiant(e) en Master (Ingénierie, Data, IT), que vous maîtrisez l'anglais et le français et que vous avez un fort intérêt pour la data, ce stage de 6 mois est fait pour vous.\nÀ propos du rôle\nNous recherchons un(e)\nStagiaire IT Data & AI\nhautement motivé(e) pour rejoindre notre département IT. Ce stage offre une immersion concrète dans les domaines de l'analyse de données, des solutions d'IA et des projets de transformation digitale.\nResponsabilités clés\nSolutions Data & IA :\nSoutenir la conception et le développement de prototypes d'IA répondant aux besoins métier. Évaluer la fiabilité et la qualité des données.\nBusiness Intelligence :\nContribuer au développement de tableaux de bord et de rapports automatisés. Analyser les KPIs pour améliorer la performance.\nAnalyse IT & Processus :\nCartographier les processus métiers et les flux de données. Identifier les opportunités d'optimisation et de digitali",
-   "logo": "",
-   "axis_hits": {
-    "genai": 0,
-    "bigdata": 2,
-    "fullstack": 0,
-    "cvsec": 0
-   },
-   "keywords": [
-    "data science",
-    "power bi"
-   ],
-   "domain": "Big Data & MLOps",
-   "bonus": 8,
-   "score": 58,
-   "is_pfe": true,
-   "first_seen": "2026-11-06",
    "new_today": false,
    "id": 47
   },
@@ -1698,7 +1696,7 @@
    "score": 56,
    "is_pfe": false,
    "first_seen": "2026-11-28",
-   "new_today": true,
+   "new_today": false,
    "also_on": [
     {
      "source": "stagiaires.ma",
