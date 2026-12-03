@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T02:19:16+00:00",
+ "generated_at": "2026-12-03T07:11:14+00:00",
  "profile": {
   "name": "Zakariae Chelle",
   "headline": "Élève Ingénieur IA & Data | EMSI Tanger",
@@ -28,23 +28,23 @@
   }
  },
  "stats": {
-  "stored": 1920,
+  "stored": 1952,
   "by_source": {
-   "stagiaires.ma": 50,
+   "stagiaires.ma": 53,
    "dreamjob.ma": 2
   },
-  "kept": 52,
-  "new_this_run": 31,
+  "kept": 55,
+  "new_this_run": 32,
   "filter_reasons": {
-   "removed from site": 350,
-   "not an internship": 33,
-   "not data/AI": 1101,
-   "too few skill keywords": 88,
-   "title excluded": 257,
-   "too old": 6,
-   "ok": 61,
-   "expired": 24,
-   "duplicate": 9
+   "removed from site": 383,
+   "not an internship": 34,
+   "not data/AI": 1099,
+   "too few skill keywords": 86,
+   "title excluded": 260,
+   "too old": 2,
+   "ok": 63,
+   "expired": 25,
+   "duplicate": 8
   }
  },
  "offers": [
@@ -206,7 +206,7 @@
    "score": 92,
    "is_pfe": true,
    "first_seen": "2026-11-27",
-   "new_today": true,
+   "new_today": false,
    "also_on": [
     {
      "source": "stagiaires.ma",
@@ -250,7 +250,7 @@
    "score": 91,
    "is_pfe": true,
    "first_seen": "2026-12-02",
-   "new_today": true,
+   "new_today": false,
    "id": 5
   },
   {
@@ -778,12 +778,6 @@
    "is_pfe": true,
    "first_seen": "2026-11-06",
    "new_today": false,
-   "also_on": [
-    {
-     "source": "stagiaires.ma",
-     "url": "https://www.stagiaires.ma/stage-emploi-maroc/7634-stage-pfe-telecom-it"
-    }
-   ],
    "id": 19
   },
   {
@@ -995,6 +989,68 @@
    "id": 25
   },
   {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8494-stage-pfe-bac-2-a-bac-5-architecte-reseaux-telecom",
+   "source": "stagiaires.ma",
+   "title": "Stage PFE - BAC+2 à BAC+5 - Architecte / Réseaux Télécom",
+   "company": "Renault Tanger Production (Usine de Tanger)",
+   "city": "Tanger",
+   "modality": "",
+   "date_posted": "2026-12-03",
+   "valid_through": "2027-01-02",
+   "employment_type": "INTERN",
+   "description": "Rejoignez le Groupe Renault au Maroc et participez à l'innovation automobile ! Nous recherchons des stagiaires PFE en Architecte, Réseaux Télécom et Qualité pour notre usine de Tanger. Travaillez sur des projets passionnants : plans d'évacuation, maintenance des équipements techniques, SQL Server, management de la qualité, maintenance 4.0 et IA. Profil : BAC+2 à BAC+5, rigoureux, autonome et dynamique. Durée : 5 mois. Postulez via la plateforme.\nÀ propos de l'entreprise\nRejoignez le Groupe Renault au Maroc et participez à l'innovation automobile de demain ! Nous sommes un acteur clé dans l'industrie automobile, fiers de notre riche héritage et de notre engagement en faveur de la durabilité et de l'innovation.\nEn tant que stagiaire chez Renault, vous aurez l'opportunité unique de contribuer à des projets passionnants et de développer vos compétences dans un environnement dynamique. Faites partie d'une équipe qui façonne l'avenir de la mobilité !\nDescription du stage\nNous recherchons des stagiaires PFE en Architecte, Réseaux Télécom et Qualité pour rejoindre notre équipe dynamique au sein de l'usine Renault Tanger Exploitation, afin de travailler sur des sujets tels que :\nRéalisation des plans d'évacuation\nMaintenance des équipements techniques CA et vidéosurveillance\nSQL et SQL Server\nManagement de la qualité\nProfil recherché\nVous préparez actuellement un diplôme de niveau BAC+2 à BAC+5, de type diplôme d'ingénieur, et vous recherchez un stage.\nVous êtes intéressé(e) par l'univers automobile et souhaitez travailler à l'avenir dans de grands groupes industriels.\nVous souhaitez approfondir vos connaissances en :\nGestion de la qualité\nMaintenance 4.0 et intelligence artificielle\nSystèmes de contrôle et technologies d'automatisation\nAutocad\nVous êtes rigoureux(se), reconnu(e",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/07/10075858/Renault.png",
+   "axis_hits": {
+    "genai": 1,
+    "bigdata": 1,
+    "fullstack": 1,
+    "cvsec": 0
+   },
+   "keywords": [
+    "intelligence artificielle",
+    "sql",
+    "automatisation"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 8,
+   "score": 67,
+   "is_pfe": true,
+   "first_seen": "2026-12-03",
+   "new_today": true,
+   "id": 26
+  },
+  {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8491-stage-pfe-architecte-reseaux-telecom-bac-2-a-bac-5",
+   "source": "stagiaires.ma",
+   "title": "Stage PFE - Architecte Réseaux Télécom (Bac+2 à Bac+5)",
+   "company": "Renault Tanger Production (Usine de Tanger)",
+   "city": "Tanger",
+   "modality": "",
+   "date_posted": "2026-12-03",
+   "valid_through": "2027-01-02",
+   "employment_type": "INTERN",
+   "description": "Rejoignez le Groupe Renault au Maroc et participez à l'innovation automobile de demain ! Nous recherchons des stagiaires PFE en Architecte, Réseau Télécom et Qualité pour notre usine de Tanger. Travaillez sur des projets passionnants : plans d'évacuation, maintenance CA & vidéosurveillance, SQL Server, Quality Management. Profil Bac+2 à Bac+5 (diplôme d'ingénieur). Autonomie, dynamisme et volonté d'innover sont vos atouts.\nRejoignez le Groupe Renault au Maroc\nParticipez à l'innovation automobile de demain ! Nous sommes un acteur clé de l'industrie automobile, fiers de notre riche héritage et de notre engagement en faveur de la durabilité et de l'innovation.\nEn tant que stagiaire chez Renault, vous aurez l'opportunité unique de contribuer à des projets passionnants et de développer vos compétences dans un environnement dynamique. Faites partie d'une équipe qui façonne l'avenir de la mobilité !\nMissions proposées\nNous recherchons des stagiaires PFE en\nArchitecte\n,\nRéseau Télécom\net\nQualité\npour rejoindre notre équipe dynamique au sein de l'usine Renault Tanger Exploitation. Vous travaillerez sur des sujets tels que :\nRéalisation des plans d'évacuation\nMaintenance des équipements techniques CA & vidéosurveillance\nSQL & SQL Server\nQuality Management\nProfil recherché\nVous préparez actuellement un diplôme de niveau\nBAC+2 à BAC+5\n(type diplôme d'ingénieur) et vous recherchez un stage.\nVous êtes intéressé(e) par l'univers automobile et souhaitez travailler à l'avenir dans de grands groupes industriels.\nVous souhaitez approfondir vos connaissances\nGestion de la qualité\nMaintenance 4.0 et intelligence artificielle\nSystèmes de contrôle et technologies d'automatisation\nAutoCAD\nVous êtes rigoureux(se), reconnu(e) pour votre autonomie, votre dynamisme, votre volonté d'apprendre et d'",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/07/10075858/Renault.png",
+   "axis_hits": {
+    "genai": 1,
+    "bigdata": 1,
+    "fullstack": 1,
+    "cvsec": 0
+   },
+   "keywords": [
+    "intelligence artificielle",
+    "sql",
+    "automatisation"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 8,
+   "score": 67,
+   "is_pfe": true,
+   "first_seen": "2026-12-03",
+   "new_today": true,
+   "id": 27
+  },
+  {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8016-maxevo-stagiaire-chef-de-projet-digital-e-commerce-transformation-it-h-f",
    "source": "stagiaires.ma",
    "title": "MAXEVO – Stagiaire Chef de Projet Digital, E-commerce & Transformation IT (H/F)",
@@ -1023,7 +1079,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-17",
    "new_today": false,
-   "id": 26
+   "id": 28
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8399-stage-pfe-en-informatique-developpement-ia",
@@ -1053,7 +1109,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-30",
    "new_today": false,
-   "id": 27
+   "id": 29
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8202-pfe-pmex-2027",
@@ -1083,7 +1139,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-24",
    "new_today": false,
-   "id": 28
+   "id": 30
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7966-stage-securite-ia-et-ingenierie-de-la-confiance",
@@ -1115,7 +1171,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 29
+   "id": 31
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8049-securisation-et-automatisation-des-infrastructures-it-windows-linux-bases-de-donnees-et-solutions-itsm-grace-a-l-ia",
@@ -1146,7 +1202,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-18",
    "new_today": false,
-   "id": 30
+   "id": 32
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8199-stage-developpeur-informatique-ia-vibe-coding-h-f",
@@ -1177,7 +1233,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 31
+   "id": 33
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8117-stage-pfe-en-developpement-infrastructure-applicatif-f-h",
@@ -1209,7 +1265,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 32
+   "id": 34
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8110-stage-pfe-si",
@@ -1241,7 +1297,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 33
+   "id": 35
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7964-stage-pre-embauche-python-intelligence-artificielle-developpement-web-h-f",
@@ -1277,7 +1333,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/7938-stage-pre-embauche-python-intelligence-artificielle-developpement-web-h-f"
     }
    ],
-   "id": 34
+   "id": 36
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7671-stage-pfe-pfe-challenge-2027",
@@ -1310,7 +1366,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-06",
    "new_today": false,
-   "id": 35
+   "id": 37
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8252-developpeur-full-stack-junior",
@@ -1341,7 +1397,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 36
+   "id": 38
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7973-stage-data-engineering-ai-infrastructure-optimization-des-systemes",
@@ -1373,7 +1429,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 37
+   "id": 39
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8364-stagiaire-pfe-business-intelligence-h-f",
@@ -1404,7 +1460,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 38
+   "id": 40
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8351-stagiaire-pfe-systemes-embarques-automobile-ia-h-f",
@@ -1435,7 +1491,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 39
+   "id": 41
   },
   {
    "url": "https://www.dreamjob.ma/candidatures-spontanees/candidature-spontanee-chez-inetum-maroc-plusieurs-opportunites-a-casablanca/",
@@ -1467,7 +1523,37 @@
    "is_pfe": true,
    "first_seen": "2026-10-23",
    "new_today": false,
-   "id": 40
+   "id": 42
+  },
+  {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8495-stage-pfe-modeles-decisionnels-bases-sur-l-ia",
+   "source": "stagiaires.ma",
+   "title": "Stage PFE - Modèles décisionnels basés sur l'IA",
+   "company": "Banque Centrale Populaire - BCP",
+   "city": "Casablanca",
+   "modality": "",
+   "date_posted": "2026-12-03",
+   "valid_through": "2027-01-02",
+   "employment_type": "INTERN",
+   "description": "La Banque Centrale Populaire recrute un(e) stagiaire PFE au sein de l'entité Risques Groupe. Missions : constituer une base de modélisation, développer et comparer des modèles de scoring, concevoir un prototype de scoring et un simulateur de décision, documenter le code et rédiger un guide. Profil : Bac+5 en statistique ou data science, maîtrise de Python, SQL, modélisation statistique, classification supervisée et évaluation de modèles.\nBanque Centrale Populaire\nrecrute au sein de l'entité Risques Groupe un(e) stagiaire PFE.\nMissions\nConstituer et fiabiliser une base de modélisation, et rédiger le dictionnaire des variables.\nDévelopper et comparer plusieurs modèles de scoring, puis analyser leur performance, leur stabilité et leur explicabilité sur une période de test indépendante.\nConcevoir un prototype de scoring et un simulateur de décision permettant d'évaluer les compromis entre acceptation et risque.\nDocumenter le code source et rédiger un guide d'utilisation.\nProfil recherché\nBac+5 en statistique ou en data science.\nMaîtrise de la modélisation statistique en Python et SQL, de la préparation des données, de la classification supervisée et de l'évaluation des modèles.",
+   "logo": "",
+   "axis_hits": {
+    "genai": 0,
+    "bigdata": 2,
+    "fullstack": 0,
+    "cvsec": 0
+   },
+   "keywords": [
+    "data science",
+    "sql"
+   ],
+   "domain": "Big Data & MLOps",
+   "bonus": 8,
+   "score": 58,
+   "is_pfe": true,
+   "first_seen": "2026-12-03",
+   "new_today": true,
+   "id": 43
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8312-stagiaire-pfe-gateway-ia-avec-modules-dlp-h-f",
@@ -1497,7 +1583,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-27",
    "new_today": false,
-   "id": 41
+   "id": 44
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8244-ingenieur-verification-des-systemes-embarques-stage",
@@ -1527,7 +1613,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 42
+   "id": 45
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8228-embedded-systems-verification-engineer-intern",
@@ -1557,7 +1643,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 43
+   "id": 46
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7859-campagne-de-recrutement-stagiaires-2027",
@@ -1587,7 +1673,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-11",
    "new_today": false,
-   "id": 44
+   "id": 47
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7815-campagne-de-recrutement-stagiaires-2027",
@@ -1617,7 +1703,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-10",
    "new_today": false,
-   "id": 45
+   "id": 48
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8367-stage-data-scientist-environnemental-cyclones-tropicaux",
@@ -1653,7 +1739,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8391-stage-data-scientist-environnemental-cyclones-tropicaux"
     }
    ],
-   "id": 46
+   "id": 49
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7916-stage-pfe",
@@ -1684,7 +1770,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-13",
    "new_today": false,
-   "id": 47
+   "id": 50
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7892-stage-pfe-eqdom",
@@ -1715,7 +1801,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-12",
    "new_today": false,
-   "id": 48
+   "id": 51
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8291-stage-integration-d-une-gestion-de-licence-et-des-metriques-associees-au-securyzr-server",
@@ -1746,7 +1832,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-26",
    "new_today": false,
-   "id": 49
+   "id": 52
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8266-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr",
@@ -1783,7 +1869,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8321-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr"
     }
    ],
-   "id": 50
+   "id": 53
   },
   {
    "url": "https://www.dreamjob.ma/stage/ti-automotive-renforce-ses-equipes-data-et-achats-avec-des-stagiaires-a-tanger/",
@@ -1813,7 +1899,7 @@
    "is_pfe": false,
    "first_seen": "2026-10-19",
    "new_today": false,
-   "id": 51
+   "id": 54
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7924-stage-pfe-2026-it-software-engineering-qa-cybersecurite-data-ia",
@@ -1842,7 +1928,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 52
+   "id": 55
   }
  ]
 }
