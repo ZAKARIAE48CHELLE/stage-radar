@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:11:14+00:00",
+ "generated_at": "2026-12-04T14:47:30+00:00",
  "profile": {
   "name": "Zakariae Chelle",
   "headline": "Élève Ingénieur IA & Data | EMSI Tanger",
@@ -28,22 +28,22 @@
   }
  },
  "stats": {
-  "stored": 1952,
+  "stored": 1970,
   "by_source": {
-   "stagiaires.ma": 53,
-   "dreamjob.ma": 2
+   "stagiaires.ma": 50,
+   "dreamjob.ma": 1
   },
-  "kept": 55,
-  "new_this_run": 32,
+  "kept": 51,
+  "new_this_run": 18,
   "filter_reasons": {
-   "removed from site": 383,
-   "not an internship": 34,
-   "not data/AI": 1099,
-   "too few skill keywords": 86,
-   "title excluded": 260,
-   "too old": 2,
-   "ok": 63,
-   "expired": 25,
+   "removed from site": 385,
+   "not an internship": 35,
+   "not data/AI": 1105,
+   "too few skill keywords": 91,
+   "title excluded": 264,
+   "too old": 5,
+   "ok": 59,
+   "expired": 26,
    "duplicate": 8
   }
  },
@@ -746,41 +746,6 @@
    "id": 18
   },
   {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/7650-stage-pfe-telecom-it",
-   "source": "stagiaires.ma",
-   "title": "Stage PFE - Télécom & IT",
-   "company": "BTECHNOLOGIE",
-   "city": "Rabat",
-   "modality": "Hybride",
-   "date_posted": "2026-11-03",
-   "valid_through": "2026-12-03",
-   "employment_type": "INTERN",
-   "description": "Rejoignez Btechnologie, hub d'excellence technique du Groupe Bouygues à Rabat, pour votre stage de fin d'études. Nous proposons des opportunités stimulantes dans les domaines de l'Ingénierie Télécoms (Fibre, 4G/5G, IP) et de l'IT (Data/IA, Développement, Cloud). Intégrez des équipes expertes sur des projets concrets. Ouvert aux étudiants en Bac+5 (Ingénieurs/Master 2) spécialisés en informatique ou télécoms. Profitez d'un cadre collaboratif et d'une flexibilité hybride pour booster votre carrière.\nDescription du poste\nRejoignez\nBtechnologie\n, hub d'excellence technique du Groupe Bouygues à Rabat, pour votre stage de fin d'études. Nous proposons des opportunités stimulantes dans les domaines de l'Ingénierie Télécoms (Fibre, 4G/5G, IP) et de l'IT (Data/IA, Développement, Cloud). Vous intégrerez des équipes expertes pour travailler sur des projets concrets au sein d'un environnement innovant. Étudiants en Bac+5 (Ingénieurs/Master 2) spécialisés en informatique ou télécoms, ce stage est pour vous. Profitez d'un cadre collaboratif et d'une flexibilité hybride pour booster votre carrière.\nÀ propos de Btechnologie\nFiliale de Bouygues Telecom, Btechnologie est un hub d'excellence technique basé à Rabat, créé en 2023. Portée par la puissance du Groupe Bouygues et de jeunes talents marocains, nous conjuguons agilité et expertise pour mettre la technologie au service des connexions humaines.\nVos Missions\nDans le cadre de votre Projet de Fin d'Études (PFE), vous serez intégré(e) au sein de nos équipes pour travailler sur des projets innovants. Nous proposons des stages autour de deux parcours :\nParcours 1 : Ingénierie & Déploiement Télécoms\nFibre Optique (FTTH) :\nConception, ingénierie, optimisation et analyse de données.\nRéseaux Radio (4G/5G) :\nIngénierie radio, planification et o",
-   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2026/01/07104615/BTECHNOLOGIE.png",
-   "axis_hits": {
-    "genai": 0,
-    "bigdata": 4,
-    "fullstack": 3,
-    "cvsec": 0
-   },
-   "keywords": [
-    "big data",
-    "data science",
-    "docker",
-    "kubernetes",
-    "apis",
-    "automatisation",
-    "devops"
-   ],
-   "domain": "Big Data & MLOps",
-   "bonus": 8,
-   "score": 74,
-   "is_pfe": true,
-   "first_seen": "2026-11-06",
-   "new_today": false,
-   "id": 19
-  },
-  {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8227-stages-pfe-2027-profils-ingenieurs",
    "source": "stagiaires.ma",
    "title": "Stages PFE 2027 - Profils Ingénieurs",
@@ -817,41 +782,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8186-stages-pfe-2027-profils-ingenieurs"
     }
    ],
-   "id": 20
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/7648-stage-developpeur-se-full-stack-developpement-assiste-par-l-ia-smilycall",
-   "source": "stagiaires.ma",
-   "title": "Stage | Développeur(se) Full Stack, développement assisté par l’IA | SmilyCall",
-   "company": "Smilycall",
-   "city": "Marrakech",
-   "modality": "",
-   "date_posted": "2026-11-03",
-   "valid_through": "2026-12-03",
-   "employment_type": "INTERN",
-   "description": "SmilyCall recrute un(e) stagiaire Développeur(se) Full Stack à Marrakech pour travailler sur des outils internes. Vous utiliserez Node.js, React et PostgreSQL, avec une forte composante d'IA (Claude/Cursor). Nous recherchons un profil autonome, rigoureux et organisé, capable de maîtriser son code tout en boostant sa productivité. Une expérience sur GitHub avec des projets testés est indispensable. Rejoignez une équipe innovante avec une réelle possibilité d'embauche.\nÀ propos de SmilyCall\nSmilyCall est un service de télésecrétariat. Nous cherchons un(e) développeur(se) aux bases solides, capable d’utiliser l’IA pour optimiser sa productivité tout en conservant une maîtrise totale de son code.\nVos missions\nDéveloppement :\nConcevoir des outils internes en utilisant Node.js/TypeScript, React et PostgreSQL.\nMaîtrise de l'IA :\nUtiliser Claude et les outils d'IA avec méthode (découpage de tâches, génération, relecture rigoureuse et tests).\nQualité & Structure :\nMaintenir une architecture claire, un Git propre et une documentation à jour.\nGestion de projet :\nAssurer le suivi des tâches, communiquer sur l'avancement et respecter les délais.\nAssurance Qualité :\nEffectuer des revues de code et des tests systématiques avant toute mise en production.\nProfil recherché\nMaîtrise des fondamentaux : architecture logicielle, Git, API, bases de données et tests unitaires.\nCapacité à comprendre et justifier chaque ligne de code, y compris celles générées par l'IA.\nExpérience pratique avec des outils comme Claude, Cursor ou Copilot.\nSens de l'organisation et autonomie dans le reporting technique.\nCe que nous offrons\nL'opportunité de travailler sur des projets concrets en production avec un encadrement technique, une gratification selon profil et une possibilité d'embauche.\nModalités\nLieu :\n",
-   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2025/10/14090223/STG-LOGO-300-x-300-px-2.png",
-   "axis_hits": {
-    "genai": 1,
-    "bigdata": 1,
-    "fullstack": 5,
-    "cvsec": 0
-   },
-   "keywords": [
-    "copilot",
-    "postgresql",
-    "full stack",
-    "node.js",
-    "react",
-    "typescript"
-   ],
-   "domain": "Full-Stack & Automatisations",
-   "bonus": 0,
-   "score": 69,
-   "is_pfe": false,
-   "first_seen": "2026-11-06",
-   "new_today": false,
-   "id": 21
+   "id": 19
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8350-stagiaire-pfe-supply-chain-h-f",
@@ -889,7 +820,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8347-stagiaire-pfe-supply-chain-h-f"
     }
    ],
-   "id": 22
+   "id": 20
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8264-offre-de-stage-ia-data-developpement-d-application",
@@ -921,7 +852,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-26",
    "new_today": false,
-   "id": 23
+   "id": 21
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8226-stage-pfe-data-h-f",
@@ -954,7 +885,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 24
+   "id": 22
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7681-stage-pfe-data-ia-it-d2t2",
@@ -986,7 +917,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-06",
    "new_today": false,
-   "id": 25
+   "id": 23
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8494-stage-pfe-bac-2-a-bac-5-architecte-reseaux-telecom",
@@ -1016,8 +947,8 @@
    "score": 67,
    "is_pfe": true,
    "first_seen": "2026-12-03",
-   "new_today": true,
-   "id": 26
+   "new_today": false,
+   "id": 24
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8491-stage-pfe-architecte-reseaux-telecom-bac-2-a-bac-5",
@@ -1047,8 +978,8 @@
    "score": 67,
    "is_pfe": true,
    "first_seen": "2026-12-03",
-   "new_today": true,
-   "id": 27
+   "new_today": false,
+   "id": 25
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8016-maxevo-stagiaire-chef-de-projet-digital-e-commerce-transformation-it-h-f",
@@ -1079,7 +1010,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-17",
    "new_today": false,
-   "id": 28
+   "id": 26
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8399-stage-pfe-en-informatique-developpement-ia",
@@ -1109,7 +1040,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-30",
    "new_today": false,
-   "id": 29
+   "id": 27
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8202-pfe-pmex-2027",
@@ -1139,7 +1070,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-24",
    "new_today": false,
-   "id": 30
+   "id": 28
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7966-stage-securite-ia-et-ingenierie-de-la-confiance",
@@ -1171,7 +1102,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 31
+   "id": 29
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8049-securisation-et-automatisation-des-infrastructures-it-windows-linux-bases-de-donnees-et-solutions-itsm-grace-a-l-ia",
@@ -1202,7 +1133,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-18",
    "new_today": false,
-   "id": 32
+   "id": 30
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8199-stage-developpeur-informatique-ia-vibe-coding-h-f",
@@ -1233,7 +1164,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 33
+   "id": 31
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8117-stage-pfe-en-developpement-infrastructure-applicatif-f-h",
@@ -1265,7 +1196,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 34
+   "id": 32
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8110-stage-pfe-si",
@@ -1297,7 +1228,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 35
+   "id": 33
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7964-stage-pre-embauche-python-intelligence-artificielle-developpement-web-h-f",
@@ -1333,40 +1264,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/7938-stage-pre-embauche-python-intelligence-artificielle-developpement-web-h-f"
     }
    ],
-   "id": 36
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/7671-stage-pfe-pfe-challenge-2027",
-   "source": "stagiaires.ma",
-   "title": "Stage PFE - PFE Challenge 2027",
-   "company": "Amsys Consulting",
-   "city": "Casablanca",
-   "modality": "",
-   "date_posted": "2026-11-03",
-   "valid_through": "2026-12-03",
-   "employment_type": "INTERN",
-   "description": "Rejoignez le PFE Challenge 2027 d'AMSYS Consulting. Nous proposons des stages de fin d'études en local ou à l'international dans les domaines de l'IA, la Data, le Cloud, la Cybersécurité et bien d'autres. Bénéficiez d'un encadrement structuré selon la méthodologie IPIR Excellence et tentez de remporter des prix pour les meilleurs projets. Une opportunité unique d'innover et de développer vos compétences techniques sur des sujets d'avenir.\nÀ propos du PFE Challenge 2027\nVous recherchez un stage de fin d'études (PFE) en local ou à l'international pour 2027 ?\nAMSYS Consulting\n, via l'Alliance Innovation Technology, lance le\nPFE Challenge 2027\n, avec un encadrement structuré selon la méthodologie\nIPIR Excellence\n.\nDomaines concernés\nIntelligence artificielle & IA génétative\nData Engineering & Analytics\nDéveloppement logiciel & Cloud\nCybersécurité\nRobotique & Mécatronique\nÉlectronique & Télécommunications\nSystèmes embarqués & IoT\nVision par ordinateur & IA embarquée\nAutomatisation intelligente\nMécanique\nMarketing digital & Commerce international\nOpportunités de stages\nStages en local ou à l'international, selon les projets et les opportunités disponibles.\nRécompenses\nLes meilleurs projets seront récompensés à l'issue du challenge. Les modalités seront communiquées ultérieurement.\nVous êtes intéressé(e) ?\n[Contacter via la plateforme]",
-   "logo": "https://uploads.stagiaires.ma/logos/2026/11/03175123/MBA_LOGO_ECOLE__1_.png",
-   "axis_hits": {
-    "genai": 1,
-    "bigdata": 1,
-    "fullstack": 1,
-    "cvsec": 2
-   },
-   "keywords": [
-    "intelligence artificielle",
-    "data engineering",
-    "automatisation",
-    "cybersecurite",
-    "vision par ordinateur"
-   ],
-   "domain": "Computer Vision & Security",
-   "bonus": 8,
-   "score": 64,
-   "is_pfe": true,
-   "first_seen": "2026-11-06",
-   "new_today": false,
-   "id": 37
+   "id": 34
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8252-developpeur-full-stack-junior",
@@ -1397,7 +1295,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 38
+   "id": 35
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7973-stage-data-engineering-ai-infrastructure-optimization-des-systemes",
@@ -1429,7 +1327,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 39
+   "id": 36
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8364-stagiaire-pfe-business-intelligence-h-f",
@@ -1460,7 +1358,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 40
+   "id": 37
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8351-stagiaire-pfe-systemes-embarques-automobile-ia-h-f",
@@ -1491,7 +1389,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 41
+   "id": 38
   },
   {
    "url": "https://www.dreamjob.ma/candidatures-spontanees/candidature-spontanee-chez-inetum-maroc-plusieurs-opportunites-a-casablanca/",
@@ -1523,7 +1421,7 @@
    "is_pfe": true,
    "first_seen": "2026-10-23",
    "new_today": false,
-   "id": 42
+   "id": 39
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8495-stage-pfe-modeles-decisionnels-bases-sur-l-ia",
@@ -1552,8 +1450,8 @@
    "score": 58,
    "is_pfe": true,
    "first_seen": "2026-12-03",
-   "new_today": true,
-   "id": 43
+   "new_today": false,
+   "id": 40
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8312-stagiaire-pfe-gateway-ia-avec-modules-dlp-h-f",
@@ -1583,7 +1481,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-27",
    "new_today": false,
-   "id": 44
+   "id": 41
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8244-ingenieur-verification-des-systemes-embarques-stage",
@@ -1613,7 +1511,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 45
+   "id": 42
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8228-embedded-systems-verification-engineer-intern",
@@ -1643,7 +1541,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 46
+   "id": 43
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7859-campagne-de-recrutement-stagiaires-2027",
@@ -1673,7 +1571,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-11",
    "new_today": false,
-   "id": 47
+   "id": 44
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7815-campagne-de-recrutement-stagiaires-2027",
@@ -1703,7 +1601,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-10",
    "new_today": false,
-   "id": 48
+   "id": 45
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8367-stage-data-scientist-environnemental-cyclones-tropicaux",
@@ -1739,7 +1637,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8391-stage-data-scientist-environnemental-cyclones-tropicaux"
     }
    ],
-   "id": 49
+   "id": 46
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7916-stage-pfe",
@@ -1770,7 +1668,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-13",
    "new_today": false,
-   "id": 50
+   "id": 47
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7892-stage-pfe-eqdom",
@@ -1801,7 +1699,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-12",
    "new_today": false,
-   "id": 51
+   "id": 48
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8291-stage-integration-d-une-gestion-de-licence-et-des-metriques-associees-au-securyzr-server",
@@ -1832,7 +1730,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-26",
    "new_today": false,
-   "id": 52
+   "id": 49
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8266-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr",
@@ -1869,37 +1767,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8321-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr"
     }
    ],
-   "id": 53
-  },
-  {
-   "url": "https://www.dreamjob.ma/stage/ti-automotive-renforce-ses-equipes-data-et-achats-avec-des-stagiaires-a-tanger/",
-   "source": "dreamjob.ma",
-   "title": "TI Automotive renforce ses équipes data et achats avec des stagiaires à Tanger",
-   "company": "TI Automotive",
-   "city": "Tanger",
-   "modality": "",
-   "date_posted": "2026-10-19",
-   "valid_through": "",
-   "employment_type": "INTERN",
-   "description": "TI Automotive Morocco\npropose deux stages à\nTanger\n: un\nStage Data Analytics / Data Science\nde\n3 mois\net un\nStage Achats\nde\n4 mois\n. Les stages s’adressent à des étudiants et jeunes diplômés de\nBac+3 à Bac+5\n.\nPrésent à l’échelle internationale,\nTI Automotive\ndéveloppe des technologies de stockage, de transport et de distribution de fluides pour les constructeurs automobiles.\nLe groupe compte environ\n28 000 collaborateurs\net\n114 sites\ndans\n28 pays\n, et s’appuie sur une organisation industrielle structurée.\nStagiaire Data Analytics / Data Science – Tanger\nCe stage de\n3 mois\nse déroule au sein des équipes de TI Automotive Morocco à Tanger.\nSes principales missions seront de:\nDévelopper et automatiser des fichiers\nExcel\n.\nAnalyser et traiter des données volumineuses (\nBig Data\n).\nCréer des\ntableaux de bord\net des reportings.\nContribuer à l’amélioration des processus grâce à l’analyse des données.\nLe profil recherché pour ce poste:\nPréparer ou être titulaire d’un\nBac+3 à Bac+5\nen Data Science, Data Analytics, Informatique, Statistiques ou équivalent.\nAvoir une\nexcellente maîtrise d’Excel\n.\nAvoir l’esprit analytique et un intérêt pour la gestion des données.\nStagiaire Achats – Tanger\nCe stage de\n4 mois\nse déroule au sein du service Achats de TI Automotive Morocco à Tanger.\nSes principales missions seront de:\nCréer et mettre à jour la base de données des contrats fournisseurs.\nArchiver les contrats et suivre les échéances contractuelles.\nApporter un support administratif aux activités quotidiennes du service Achats.\nParticiper au suivi des commandes et des fournisseurs.\nLe profil recherché pour ce poste:\nPréparer ou être titulaire d’un\nBac+5\nen Achats, Supply Chain, Gestion ou équivalent.\nMaîtriser les outils bureautiques, notamment\nExcel\n.\nFaire preuve de rigueur, d’organisa",
-   "logo": "",
-   "axis_hits": {
-    "genai": 0,
-    "bigdata": 2,
-    "fullstack": 0,
-    "cvsec": 0
-   },
-   "keywords": [
-    "big data",
-    "data science"
-   ],
-   "domain": "Big Data & MLOps",
-   "bonus": 3,
-   "score": 53,
-   "is_pfe": false,
-   "first_seen": "2026-10-19",
-   "new_today": false,
-   "id": 54
+   "id": 50
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7924-stage-pfe-2026-it-software-engineering-qa-cybersecurite-data-ia",
@@ -1928,7 +1796,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 55
+   "id": 51
   }
  ]
 }
