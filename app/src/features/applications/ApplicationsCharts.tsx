@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
 import {
   BarChart,
   Bar,
@@ -18,15 +18,13 @@ import type { ApplicationItem } from '../../types/api';
 import { STATUSES, ALL_KANBAN_COLS } from '../../lib/constants';
 import {
   TrendingUp,
-  Award,
-  Calendar,
-  Send,
   MapPin,
   Building2,
   PieChart as PieChartIcon,
   Video,
   Layers,
   Filter,
+  type LucideIcon,
 } from 'lucide-react';
 import { srcLabel } from '../../lib/format';
 
@@ -36,15 +34,16 @@ interface ApplicationsChartsProps {
   onAddExternal?: () => void;
 }
 
-// Design system status colors
+// Status colors: deep tones so every series reads clearly on white
+const ACCENT = '#1d4ed8'; // blue-700
 const STATUS_COLORS: Record<string, string> = {
-  a_postuler: '#94a3b8', // slate-400
-  envoyee: '#3b82f6',    // blue-500
-  relance: '#6366f1',    // indigo-500
-  entretien: '#f59e0b',  // amber-500
-  offre: '#10b981',      // emerald-500
-  refus: '#f43f5e',      // rose-500
-  abandon: '#cbd5e1',    // slate-300
+  a_postuler: '#64748b', // slate-500
+  envoyee: '#1d4ed8',    // blue-700
+  relance: '#4338ca',    // indigo-700
+  entretien: '#b45309',  // amber-700
+  offre: '#047857',      // emerald-700
+  refus: '#be123c',      // rose-700
+  abandon: '#94a3b8',    // slate-400
 };
 
 const AXIS_TICK = { fontSize: 11, fill: '#64748b', fontFamily: '"JetBrains Mono", ui-monospace, monospace' };
@@ -323,9 +322,9 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
     });
 
     return [
-      { name: 'Visioconférence', count: counts.visio.count, fill: '#3b82f6' },
-      { name: 'Présentiel', count: counts.presentiel.count, fill: '#10b981' },
-      { name: 'Téléphone', count: counts.telephone.count, fill: '#8b5cf6' },
+      { name: 'Visioconférence', count: counts.visio.count, fill: '#1d4ed8' },
+      { name: 'Présentiel', count: counts.presentiel.count, fill: '#047857' },
+      { name: 'Téléphone', count: counts.telephone.count, fill: '#6d28d9' },
     ].filter((item) => item.count > 0);
   }, [filteredApps]);
 
@@ -346,57 +345,34 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
       .map(([company, data]) => ({ company, ...data }));
   }, [filteredApps]);
 
+  const funnelMax = Math.max(1, ...funnelData.map((f) => f.count));
+  const cityMax = Math.max(1, ...cityData.map((c) => c.count));
+  const sourceMax = Math.max(1, ...sourceData.map((s) => s.count));
+  const interviewTotal = interviewData.reduce((sum, i) => sum + i.count, 0);
+
   return (
     <div className="space-y-6">
-      {/* Filter and Period Toolbar */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-3 sm:p-4 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <div className="flex items-center gap-2 text-slate-700 font-medium text-xs">
-          <Filter className="w-4 h-4 text-blue-600" />
-          <span>Filtres analytiques :</span>
+      {/* Filter toolbar */}
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div className="flex items-center gap-2 text-xs font-medium text-slate-500">
+          <Filter className="w-4 h-4" />
+          <span>Période et source</span>
         </div>
-
-        <div className="flex flex-wrap items-center gap-2 text-xs">
-          {/* Period selector */}
-          <div className="flex items-center bg-slate-100 p-1 rounded-xl">
-            <button
-              onClick={() => setPeriod('all')}
-              className={`px-3 py-1 rounded-lg font-medium transition ${
-                period === 'all' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              Tout
-            </button>
-            <button
-              onClick={() => setPeriod('month')}
-              className={`px-3 py-1 rounded-lg font-medium transition ${
-                period === 'month' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              Ce mois
-            </button>
-            <button
-              onClick={() => setPeriod('30d')}
-              className={`px-3 py-1 rounded-lg font-medium transition ${
-                period === '30d' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              30j
-            </button>
-            <button
-              onClick={() => setPeriod('90d')}
-              className={`px-3 py-1 rounded-lg font-medium transition ${
-                period === '90d' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              90j
-            </button>
-          </div>
-
-          {/* Source selector */}
+        <div className="flex flex-wrap items-center gap-2">
+          <Segmented
+            value={period}
+            onChange={setPeriod}
+            options={[
+              { value: 'all', label: 'Tout' },
+              { value: 'month', label: 'Ce mois' },
+              { value: '30d', label: '30j' },
+              { value: '90d', label: '90j' },
+            ]}
+          />
           <select
             value={sourceFilter}
             onChange={(e) => setSourceFilter(e.target.value as 'all' | 'internal' | 'external')}
-            className="px-3 py-1.5 rounded-xl border border-slate-200 bg-white font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="h-8 px-3 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
           >
             <option value="all">Toutes sources</option>
             <option value="internal">Internes (Stage Radar)</option>
@@ -405,237 +381,130 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
         </div>
       </div>
 
-      {/* KPI Highlights Cards */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
-        {/* Total & Active */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 relative overflow-hidden">
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-medium text-slate-500">Candidatures</span>
-            <div className="w-8 h-8 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
-              <Send className="w-4 h-4" />
-            </div>
-          </div>
-          <div className="text-2xl sm:text-3xl font-semibold text-slate-900 mt-2">{stats.total}</div>
-          <div className="text-[11px] text-slate-500 mt-1 flex items-center gap-1.5 font-medium">
-            <span className="w-2 h-2 rounded-full bg-blue-500 inline-block" />
-            <span>{stats.enCours} en cours d'examen</span>
-          </div>
-        </div>
-
-        {/* Interview Conversion */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 relative overflow-hidden">
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-medium text-slate-500">Taux d'entretien</span>
-            <div className="w-8 h-8 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center">
-              <Calendar className="w-4 h-4" />
-            </div>
-          </div>
-          <div className="text-2xl sm:text-3xl font-semibold text-amber-600 mt-2">{stats.interviewRate}%</div>
-          <div className="text-[11px] text-slate-500 mt-1 font-medium">
-            {stats.entretiens} entretien(s) sur {stats.envoyees} envoyée(s)
-          </div>
-        </div>
-
-        {/* Global Response Rate */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 relative overflow-hidden">
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-medium text-slate-500">Taux de réponse</span>
-            <div className="w-8 h-8 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
-              <TrendingUp className="w-4 h-4" />
-            </div>
-          </div>
-          <div className="text-2xl sm:text-3xl font-semibold text-indigo-600 mt-2">{stats.responseRate}%</div>
-          <div className="text-[11px] text-slate-500 mt-1 font-medium">
-            {stats.entretiens + stats.refus} retour(s) reçu(s)
-          </div>
-        </div>
-
-        {/* Success / Offers Rate */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 relative overflow-hidden">
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-medium text-slate-500">Offres obtenues</span>
-            <div className="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
-              <Award className="w-4 h-4" />
-            </div>
-          </div>
-          <div className="text-2xl sm:text-3xl font-semibold text-emerald-600 mt-2">{stats.offres}</div>
-          <div className="text-[11px] text-slate-500 mt-1 font-medium">
-            {stats.offerRate}% de concrétisation
-          </div>
-        </div>
+      {/* KPI row */}
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <Kpi label="Candidatures" value={stats.total} sub={`${stats.enCours} en cours d'examen`} />
+        <Kpi
+          label="Taux d'entretien"
+          value={`${stats.interviewRate}%`}
+          sub={`${stats.entretiens} entretien(s) sur ${stats.envoyees} envoyée(s)`}
+          accent
+        />
+        <Kpi label="Taux de réponse" value={`${stats.responseRate}%`} sub={`${stats.entretiens + stats.refus} retour(s) reçu(s)`} />
+        <Kpi label="Offres obtenues" value={stats.offres} sub={`${stats.offerRate}% de concrétisation`} />
       </div>
 
-      {/* Main Charts Grid */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6">
-        {/* Chart 1: Conversion Pipeline Funnel */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm">
-          <div className="flex items-center justify-between mb-4">
-            <div>
-              <h2 className="text-base font-medium text-slate-900 flex items-center gap-2">
-                <Layers className="w-4 h-4 text-blue-600" />
-                <span>Entonnoir de conversion</span>
-              </h2>
-              <p className="text-xs text-slate-500">Progression des candidatures à travers chaque étape clé.</p>
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6">
+        {/* Funnel: the main chart */}
+        <Card className="lg:col-span-3">
+          <CardHeader icon={Layers} title="Entonnoir de conversion" subtitle="Progression de vos candidatures, étape par étape" />
+          <div className="space-y-3">
+            {funnelData.map((f, i) => {
+              const prev = i > 0 ? funnelData[i - 1].count : 0;
+              const step = i > 0 && prev > 0 ? Math.round((f.count / prev) * 100) : null;
+              const width = f.count > 0 ? Math.max(2, (f.count / funnelMax) * 100) : 0;
+              return (
+                <div key={f.stage} className="grid grid-cols-[96px_1fr_88px] sm:grid-cols-[120px_1fr_120px] items-center gap-3">
+                  <span className="text-xs font-medium text-slate-600 truncate">{f.stage}</span>
+                  <div className="h-8 rounded-lg bg-slate-50 overflow-hidden">
+                    <div
+                      className="h-full rounded-lg transition-[width] duration-500"
+                      style={{ width: `${width}%`, backgroundColor: f.fill }}
+                    />
+                  </div>
+                  <div className="flex items-baseline justify-end gap-2 font-mono tabular-nums">
+                    <span className="text-sm font-medium text-slate-900">{f.count}</span>
+                    <span className="text-[11px] text-slate-400 w-10 text-right">{step !== null ? `${step}%` : ''}</span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-4 text-[11px] text-slate-400">Le pourcentage indique la conversion depuis l'étape précédente</p>
+        </Card>
+
+        {/* Status donut */}
+        <Card>
+          <CardHeader icon={PieChartIcon} title="Répartition par statut" subtitle="État actuel de vos démarches" />
+          {statusPieData.length > 0 ? (
+            <div className="space-y-4">
+              <div className="relative h-44">
+                <ResponsiveContainer width="100%" height="100%">
+                  <PieChart>
+                    <Pie
+                      data={statusPieData}
+                      cx="50%"
+                      cy="50%"
+                      innerRadius={58}
+                      outerRadius={78}
+                      paddingAngle={2}
+                      stroke="none"
+                      dataKey="value"
+                    >
+                      {statusPieData.map((entry) => (
+                        <Cell key={entry.key} fill={entry.color} />
+                      ))}
+                    </Pie>
+                    <Tooltip
+                      formatter={(val: number, name: string) => [
+                        `${val} (${Math.round((val / (stats.total || 1)) * 100)}%)`,
+                        name,
+                      ]}
+                      contentStyle={TOOLTIP_STYLE}
+                    />
+                  </PieChart>
+                </ResponsiveContainer>
+                <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+                  <span className="font-mono text-2xl font-medium tabular-nums text-slate-900">{stats.total}</span>
+                  <span className="text-[11px] text-slate-500">au total</span>
+                </div>
+              </div>
+              <ul className="space-y-2">
+                {statusPieData.map((s) => (
+                  <li key={s.key} className="flex items-center gap-2 text-xs">
+                    <span className="w-2 h-2 rounded-full shrink-0" style={{ backgroundColor: s.color }} />
+                    <span className="text-slate-700 truncate">{s.name}</span>
+                    <span className="ml-auto font-mono tabular-nums text-slate-900">{s.value}</span>
+                    <span className="w-10 text-right font-mono tabular-nums text-slate-400">
+                      {Math.round((s.value / (stats.total || 1)) * 100)}%
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </div>
-          </div>
+          ) : (
+            <EmptyNote>Aucune donnée pour cette sélection</EmptyNote>
+          )}
+        </Card>
 
-          <div className="h-64 w-full">
-            <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={funnelData} margin={{ top: 10, right: 10, left: -20, bottom: 20 }}>
-                <CartesianGrid vertical={false} stroke="#f1f5f9" />
-                <XAxis dataKey="stage" tick={AXIS_TICK} axisLine={false} tickLine={false} />
-                <YAxis tick={AXIS_TICK} axisLine={false} tickLine={false} allowDecimals={false} />
-                <Tooltip
-                  formatter={(val: number) => [`${val} postulation(s)`, 'Nombre']}
-                  contentStyle={TOOLTIP_STYLE}
-                />
-                <Bar dataKey="count" radius={[6, 6, 0, 0]}>
-                  {funnelData.map((entry, index) => (
-                    <Cell key={`cell-${index}`} fill={entry.fill} />
-                  ))}
-                </Bar>
-              </BarChart>
-            </ResponsiveContainer>
-          </div>
-
-          {/* Funnel conversion percentages badges */}
-          <div className="grid grid-cols-5 gap-1 pt-3 border-t border-slate-100 text-center">
-            {funnelData.map((f) => (
-              <div key={f.stage} className="p-1.5 rounded-xl bg-slate-50 border border-slate-100">
-                <div className="text-[11px] font-medium text-slate-400 truncate">{f.stage}</div>
-                <div className="text-xs font-semibold text-slate-800 mt-0.5">{f.count}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Chart 2: Status Distribution (Donut) */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm">
-          <div className="flex items-center justify-between mb-4">
-            <div>
-              <h2 className="text-base font-medium text-slate-900 flex items-center gap-2">
-                <PieChartIcon className="w-4 h-4 text-indigo-600" />
-                <span>Répartition par statut</span>
-              </h2>
-              <p className="text-xs text-slate-500">Vue d'ensemble de l'état actuel de vos démarches.</p>
-            </div>
-          </div>
-
-          <div className="h-64 w-full">
-            {statusPieData.length > 0 ? (
-              <ResponsiveContainer width="100%" height="100%">
-                <PieChart>
-                  <Pie
-                    data={statusPieData}
-                    cx="50%"
-                    cy="50%"
-                    innerRadius={55}
-                    outerRadius={85}
-                    paddingAngle={4}
-                    dataKey="value"
-                  >
-                    {statusPieData.map((entry, index) => (
-                      <Cell key={`pie-cell-${index}`} fill={entry.color} />
-                    ))}
-                  </Pie>
-                  <Tooltip
-                    formatter={(val: number, name: string) => [
-                      `${val} (${Math.round((val / (stats.total || 1)) * 100)}%)`,
-                      name,
-                    ]}
-                    contentStyle={TOOLTIP_STYLE}
-                  />
-                  <Legend
-                    layout="horizontal"
-                    verticalAlign="bottom"
-                    align="center"
-                    wrapperStyle={{ fontSize: 11, paddingTop: 10 }}
-                  />
-                </PieChart>
-              </ResponsiveContainer>
-            ) : (
-              <div className="h-full flex items-center justify-center text-xs text-slate-400">
-                Aucune donnée à afficher pour cette sélection.
-              </div>
-            )}
-          </div>
-        </div>
-
-        {/* Chart 3: Temporal Distribution / Applications Over Time */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm lg:col-span-2">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-            <div>
-              <h2 className="text-base font-medium text-slate-900 flex items-center gap-2">
-                <TrendingUp className="w-4 h-4 text-emerald-600" />
-                <span>Distribution des postulations dans le temps</span>
-              </h2>
-              <p className="text-xs text-slate-500">
-                Suivez la répartition chronologique de vos candidatures par statut, rythme ou cumul.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-2 text-xs">
-              {/* Granularity Selector */}
-              <div className="flex items-center bg-slate-100 p-1 rounded-xl">
-                <button
-                  type="button"
-                  onClick={() => setGranularity('day')}
-                  className={`px-3 py-1 rounded-lg font-medium transition ${
-                    granularity === 'day' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  Jour
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setGranularity('week')}
-                  className={`px-3 py-1 rounded-lg font-medium transition ${
-                    granularity === 'week' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  Semaine
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setGranularity('month')}
-                  className={`px-3 py-1 rounded-lg font-medium transition ${
-                    granularity === 'month' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  Mois
-                </button>
-              </div>
-
-              {/* Timeline Chart Style */}
-              <div className="flex items-center bg-slate-100 p-1 rounded-xl">
-                <button
-                  type="button"
-                  onClick={() => setTimelineStyle('stacked')}
-                  className={`px-3 py-1 rounded-lg font-medium transition ${
-                    timelineStyle === 'stacked' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  Par statut
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setTimelineStyle('trend')}
-                  className={`px-3 py-1 rounded-lg font-medium transition ${
-                    timelineStyle === 'trend' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  Courbe
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setTimelineStyle('cumulative')}
-                  className={`px-3 py-1 rounded-lg font-medium transition ${
-                    timelineStyle === 'cumulative' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  Cumul
-                </button>
-              </div>
+        {/* Timeline */}
+        <Card className="lg:col-span-2">
+          <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mb-5">
+            <CardHeader
+              icon={TrendingUp}
+              title="Distribution des postulations dans le temps"
+              subtitle="Par statut, en rythme ou en cumul"
+              flush
+            />
+            <div className="flex flex-wrap items-center gap-2">
+              <Segmented
+                value={granularity}
+                onChange={setGranularity}
+                options={[
+                  { value: 'day', label: 'Jour' },
+                  { value: 'week', label: 'Semaine' },
+                  { value: 'month', label: 'Mois' },
+                ]}
+              />
+              <Segmented
+                value={timelineStyle}
+                onChange={setTimelineStyle}
+                options={[
+                  { value: 'stacked', label: 'Par statut' },
+                  { value: 'trend', label: 'Courbe' },
+                  { value: 'cumulative', label: 'Cumul' },
+                ]}
+              />
             </div>
           </div>
 
@@ -643,12 +512,12 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
             {timelineData.length > 0 ? (
               timelineStyle === 'stacked' ? (
                 <ResponsiveContainer width="100%" height="100%">
-                  <BarChart data={timelineData} margin={{ top: 10, right: 15, left: -20, bottom: 10 }}>
+                  <BarChart data={timelineData} margin={{ top: 10, right: 8, left: -20, bottom: 0 }} barCategoryGap="28%">
                     <CartesianGrid vertical={false} stroke="#f1f5f9" />
                     <XAxis dataKey="label" tick={AXIS_TICK} axisLine={false} tickLine={false} />
                     <YAxis tick={AXIS_TICK} axisLine={false} tickLine={false} allowDecimals={false} />
-                    <Tooltip contentStyle={TOOLTIP_STYLE} />
-                    <Legend wrapperStyle={{ fontSize: 11 }} />
+                    <Tooltip contentStyle={TOOLTIP_STYLE} cursor={{ fill: '#f8fafc' }} />
+                    <Legend iconType="circle" iconSize={8} wrapperStyle={{ fontSize: 11, paddingTop: 8 }} />
                     <Bar dataKey="envoyee" name="Envoyée" stackId="a" fill={STATUS_COLORS.envoyee} />
                     <Bar dataKey="relance" name="Relancée" stackId="a" fill={STATUS_COLORS.relance} />
                     <Bar dataKey="entretien" name="Entretien" stackId="a" fill={STATUS_COLORS.entretien} />
@@ -657,197 +526,128 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
                     <Bar dataKey="a_postuler" name="À postuler" stackId="a" fill={STATUS_COLORS.a_postuler} radius={[4, 4, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
-              ) : timelineStyle === 'trend' ? (
-                <ResponsiveContainer width="100%" height="100%">
-                  <AreaChart data={timelineData} margin={{ top: 15, right: 15, left: -20, bottom: 10 }}>
-                    <CartesianGrid vertical={false} stroke="#f1f5f9" />
-                    <XAxis dataKey="label" tick={AXIS_TICK} axisLine={false} tickLine={false} />
-                    <YAxis tick={AXIS_TICK} axisLine={false} tickLine={false} allowDecimals={false} />
-                    <Tooltip contentStyle={TOOLTIP_STYLE} />
-                    <Legend wrapperStyle={{ fontSize: 12 }} />
-                    <Area
-                      type="monotone"
-                      dataKey="count"
-                      name="Candidatures"
-                      stroke="#3b82f6"
-                      strokeWidth={1.75}
-                      fill="#3b82f6" fillOpacity={0.12}
-                    />
-                    <Area
-                      type="monotone"
-                      dataKey="entretiens"
-                      name="Entretiens & Offres"
-                      stroke="#f59e0b"
-                      strokeWidth={1.75}
-                      fill="#f59e0b" fillOpacity={0.12}
-                    />
-                  </AreaChart>
-                </ResponsiveContainer>
               ) : (
                 <ResponsiveContainer width="100%" height="100%">
-                  <AreaChart data={timelineData} margin={{ top: 15, right: 15, left: -20, bottom: 10 }}>
+                  <AreaChart data={timelineData} margin={{ top: 10, right: 8, left: -20, bottom: 0 }}>
                     <CartesianGrid vertical={false} stroke="#f1f5f9" />
                     <XAxis dataKey="label" tick={AXIS_TICK} axisLine={false} tickLine={false} />
                     <YAxis tick={AXIS_TICK} axisLine={false} tickLine={false} allowDecimals={false} />
                     <Tooltip contentStyle={TOOLTIP_STYLE} />
-                    <Legend wrapperStyle={{ fontSize: 12 }} />
+                    <Legend iconType="circle" iconSize={8} wrapperStyle={{ fontSize: 11, paddingTop: 8 }} />
                     <Area
                       type="monotone"
-                      dataKey="cumulative"
-                      name="Total cumulé (postulations)"
-                      stroke="#6366f1"
-                      strokeWidth={1.75}
-                      fill="#6366f1" fillOpacity={0.12}
+                      dataKey={timelineStyle === 'trend' ? 'count' : 'cumulative'}
+                      name={timelineStyle === 'trend' ? 'Postulations' : 'Total cumulé (postulations)'}
+                      stroke={ACCENT}
+                      strokeWidth={2}
+                      fill={ACCENT}
+                      fillOpacity={0.14}
                     />
                     <Area
                       type="monotone"
-                      dataKey="cumulativeEntretiens"
-                      name="Entretiens & Offres cumulés"
-                      stroke="#10b981"
-                      strokeWidth={1.75}
-                      fill="#10b981" fillOpacity={0.12}
+                      dataKey={timelineStyle === 'trend' ? 'entretiens' : 'cumulativeEntretiens'}
+                      name={timelineStyle === 'trend' ? 'Entretiens & Offres' : 'Entretiens & Offres cumulés'}
+                      stroke={STATUS_COLORS.entretien}
+                      strokeWidth={2}
+                      fill={STATUS_COLORS.entretien}
+                      fillOpacity={0.12}
                     />
                   </AreaChart>
                 </ResponsiveContainer>
               )
             ) : (
-              <div className="h-full flex items-center justify-center text-xs text-slate-400">
-                Pas assez de données temporelles pour tracer la distribution.
-              </div>
+              <EmptyNote>Pas assez de données pour tracer la distribution</EmptyNote>
             )}
           </div>
-        </div>
+        </Card>
 
-        {/* Chart 4: Geographic Distribution */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm">
-          <div className="flex items-center justify-between mb-4">
+        {/* Geography */}
+        <Card className="lg:col-span-2">
+          <CardHeader icon={MapPin} title="Répartition géographique" subtitle="Villes les plus ciblées" />
+          {cityData.length > 0 ? (
+            <RankList items={cityData} max={cityMax} unit="candidature(s)" />
+          ) : (
+            <EmptyNote>Aucune ville renseignée</EmptyNote>
+          )}
+        </Card>
+
+        {/* Interview formats & channels */}
+        <Card>
+          <CardHeader icon={Video} title="Formats d'entretiens & Canaux" subtitle="Modalités et plateformes sources" />
+          <div className="space-y-5">
             <div>
-              <h2 className="text-base font-medium text-slate-900 flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-rose-600" />
-                <span>Répartition géographique</span>
-              </h2>
-              <p className="text-xs text-slate-500">Villes les plus ciblées par vos démarches.</p>
-            </div>
-          </div>
-
-          <div className="h-64 w-full">
-            {cityData.length > 0 ? (
-              <ResponsiveContainer width="100%" height="100%">
-                <BarChart
-                  data={cityData}
-                  layout="vertical"
-                  margin={{ top: 5, right: 20, left: 30, bottom: 5 }}
-                >
-                  <XAxis type="number" tick={AXIS_TICK} axisLine={false} tickLine={false} allowDecimals={false} />
-                  <YAxis dataKey="name" type="category" tick={AXIS_TICK} axisLine={false} tickLine={false} />
-                  <Tooltip
-                    formatter={(val: number) => [`${val} candidature(s)`, 'Total']}
-                    contentStyle={TOOLTIP_STYLE}
-                  />
-                  <Bar dataKey="count" fill="#3b82f6" radius={[0, 6, 6, 0]} />
-                </BarChart>
-              </ResponsiveContainer>
-            ) : (
-              <div className="h-full flex items-center justify-center text-xs text-slate-400">
-                Aucune ville renseignée.
-              </div>
-            )}
-          </div>
-        </div>
-
-        {/* Chart 5: Channels & Interview Types */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm space-y-4">
-          <div>
-            <h2 className="text-base font-medium text-slate-900 flex items-center gap-2">
-              <Video className="w-4 h-4 text-emerald-600" />
-              <span>Formats d'entretiens & Canaux</span>
-            </h2>
-            <p className="text-xs text-slate-500">Moyens de contact et plateformes sources.</p>
-          </div>
-
-          {/* Interview formats bar */}
-          <div className="space-y-2">
-            <span className="text-xs font-medium text-slate-700">Modalités d'entretien</span>
-            <div className="grid grid-cols-3 gap-2">
+              <div className="text-xs font-medium text-slate-500 mb-2">Modalités d'entretien</div>
               {interviewData.length > 0 ? (
-                interviewData.map((item) => (
-                  <div key={item.name} className="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-center">
-                    <div className="text-[11px] font-semibold text-slate-500 truncate">{item.name}</div>
-                    <div className="text-lg font-semibold text-slate-900 mt-1">{item.count}</div>
+                <>
+                  <div className="flex h-2 rounded-full overflow-hidden bg-slate-100">
+                    {interviewData.map((i) => (
+                      <div key={i.name} style={{ width: `${(i.count / interviewTotal) * 100}%`, backgroundColor: i.fill }} />
+                    ))}
                   </div>
-                ))
+                  <ul className="mt-3 space-y-2">
+                    {interviewData.map((i) => (
+                      <li key={i.name} className="flex items-center gap-2 text-xs">
+                        <span className="w-2 h-2 rounded-full" style={{ backgroundColor: i.fill }} />
+                        <span className="text-slate-700">{i.name}</span>
+                        <span className="ml-auto font-mono tabular-nums text-slate-900">{i.count}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </>
               ) : (
-                <div className="col-span-3 p-3 bg-slate-50 rounded-2xl text-center text-xs text-slate-400">
-                  Aucun entretien planifié pour le moment.
-                </div>
+                <p className="text-xs text-slate-400">Aucun entretien planifié pour le moment</p>
               )}
             </div>
-          </div>
-
-          {/* Top Sources */}
-          <div className="space-y-2 pt-2 border-t border-slate-100">
-            <span className="text-xs font-medium text-slate-700">Top canaux de recrutement</span>
-            <div className="space-y-2">
-              {sourceData.slice(0, 4).map((s) => (
-                <div
-                  key={s.name}
-                  className="flex items-center justify-between p-2 rounded-xl bg-slate-50 border border-slate-100 text-xs"
-                >
-                  <span className="font-semibold text-slate-700 truncate">{s.name}</span>
-                  <span className="px-2 py-0.5 rounded-lg bg-blue-100 text-blue-700 font-medium text-[11px]">
-                    {s.count}
-                  </span>
-                </div>
-              ))}
+            <div className="pt-4 border-t border-slate-100">
+              <div className="text-xs font-medium text-slate-500 mb-3">Top canaux de recrutement</div>
+              <RankList items={sourceData.slice(0, 4)} max={sourceMax} compact />
             </div>
           </div>
-        </div>
+        </Card>
 
-        {/* Top Companies targeted */}
+        {/* Top companies */}
         {topCompanies.length > 0 && (
-          <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm lg:col-span-2">
-            <div className="flex items-center justify-between mb-3">
-              <h2 className="text-base font-medium text-slate-900 flex items-center gap-2">
-                <Building2 className="w-4 h-4 text-slate-700" />
-                <span>Entreprises les plus sollicitées</span>
-              </h2>
+          <Card className="lg:col-span-3">
+            <div className="flex items-start justify-between gap-3">
+              <CardHeader icon={Building2} title="Entreprises les plus sollicitées" flush />
               {onSwitchView && (
                 <button
                   onClick={() => onSwitchView('table')}
-                  className="text-xs font-medium text-blue-600 hover:underline"
+                  className="text-xs font-medium text-blue-700 hover:text-blue-800 transition-colors"
                 >
                   Voir dans le tableau →
                 </button>
               )}
             </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
-              {topCompanies.map((c) => (
-                <div key={c.company} className="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-1">
-                  <div className="font-medium text-slate-900 text-xs truncate" title={c.company}>
-                    {c.company}
-                  </div>
-                  <div className="flex items-center justify-between text-[11px] text-slate-500">
-                    <span>{c.count} offre(s)</span>
+            <ul className="mt-4 divide-y divide-slate-100">
+              {topCompanies.map((c, i) => {
+                const st = STATUSES[c.lastStatus as keyof typeof STATUSES];
+                return (
+                  <li key={c.company} className="flex items-center gap-3 py-3 text-sm">
+                    <span className="w-5 font-mono text-xs tabular-nums text-slate-400">{i + 1}</span>
+                    <span className="font-medium text-slate-900 truncate" title={c.company}>
+                      {c.company}
+                    </span>
+                    <span className="ml-auto font-mono text-xs tabular-nums text-slate-500">{c.count} offre(s)</span>
                     <span
-                      className={`px-1.5 py-0.2 rounded font-medium text-[11px] ${
-                        STATUSES[c.lastStatus as keyof typeof STATUSES]?.cls || 'bg-slate-200 text-slate-700'
+                      className={`px-2 py-0.5 rounded-md border text-[11px] font-medium ${
+                        st?.cls || 'bg-slate-100 text-slate-700 border-slate-200'
                       }`}
                     >
-                      {STATUSES[c.lastStatus as keyof typeof STATUSES]?.label || c.lastStatus}
+                      {st?.label || c.lastStatus}
                     </span>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </Card>
         )}
       </div>
 
-      {/* Helpful Action Footer */}
+      {/* Empty state */}
       {filteredApps.length === 0 && (
-        <div className="bg-blue-50/60 rounded-2xl border border-blue-200/80 p-8 text-center space-y-3">
-          <div className="w-12 h-12 rounded-2xl bg-blue-600 text-white flex items-center justify-center mx-auto shadow-sm">
+        <div className="bg-white rounded-2xl border border-slate-200 p-8 text-center space-y-3">
+          <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center mx-auto">
             <TrendingUp className="w-6 h-6" />
           </div>
           <h3 className="text-base font-medium text-slate-900">Aucune candidature enregistrée pour cette période</h3>
@@ -858,7 +658,7 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
             {onAddExternal && (
               <button
                 onClick={onAddExternal}
-                className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-medium transition shadow-sm"
+                className="px-4 py-2 bg-blue-700 hover:bg-blue-800 text-white rounded-lg text-xs font-medium transition-colors"
               >
                 + Ajouter une candidature externe
               </button>
@@ -866,7 +666,7 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
             {onSwitchView && (
               <button
                 onClick={() => onSwitchView('kanban')}
-                className="px-4 py-2 bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 rounded-xl text-xs font-medium transition"
+                className="px-4 py-2 bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 rounded-lg text-xs font-medium transition-colors"
               >
                 Aller au Kanban
               </button>
@@ -876,4 +676,110 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
       )}
     </div>
   );
+}
+
+/* ---------- Presentational helpers ---------- */
+
+function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
+  return <section className={`bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 ${className}`}>{children}</section>;
+}
+
+function CardHeader({
+  icon: Icon,
+  title,
+  subtitle,
+  flush = false,
+}: {
+  icon: LucideIcon;
+  title: string;
+  subtitle?: string;
+  flush?: boolean;
+}) {
+  return (
+    <div className={flush ? '' : 'mb-5'}>
+      <h2 className="text-sm font-semibold text-slate-900 flex items-center gap-2">
+        <Icon className="w-4 h-4 text-slate-400" strokeWidth={1.75} />
+        <span>{title}</span>
+      </h2>
+      {subtitle && <p className="mt-1 text-xs text-slate-500">{subtitle}</p>}
+    </div>
+  );
+}
+
+function Kpi({ label, value, sub, accent = false }: { label: string; value: ReactNode; sub: string; accent?: boolean }) {
+  return (
+    <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5">
+      <div className="text-xs font-medium text-slate-500">{label}</div>
+      <div
+        className={`mt-2 font-mono text-2xl sm:text-[28px] leading-none font-medium tabular-nums ${
+          accent ? 'text-blue-700' : 'text-slate-900'
+        }`}
+      >
+        {value}
+      </div>
+      <div className="mt-2 text-xs text-slate-500 truncate">{sub}</div>
+    </div>
+  );
+}
+
+function Segmented<T extends string>({
+  value,
+  onChange,
+  options,
+}: {
+  value: T;
+  onChange: (v: T) => void;
+  options: { value: T; label: string }[];
+}) {
+  return (
+    <div className="inline-flex items-center bg-slate-100 p-0.5 rounded-lg text-xs">
+      {options.map((o) => (
+        <button
+          key={o.value}
+          type="button"
+          onClick={() => onChange(o.value)}
+          className={`h-7 px-3 rounded-md font-medium transition-colors ${
+            value === o.value ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-900'
+          }`}
+        >
+          {o.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function RankList({
+  items,
+  max,
+  unit,
+  compact = false,
+}: {
+  items: { name: string; count: number }[];
+  max: number;
+  unit?: string;
+  compact?: boolean;
+}) {
+  return (
+    <ul className={compact ? 'space-y-3' : 'space-y-4'}>
+      {items.map((it, i) => (
+        <li key={it.name} title={unit ? `${it.count} ${unit}` : undefined}>
+          <div className="flex items-center justify-between gap-3 text-xs">
+            <span className="text-slate-700 truncate">{it.name}</span>
+            <span className="font-mono tabular-nums text-slate-900">{it.count}</span>
+          </div>
+          <div className="mt-1.5 h-1.5 rounded-full bg-slate-100 overflow-hidden">
+            <div
+              className="h-full rounded-full"
+              style={{ width: `${(it.count / max) * 100}%`, backgroundColor: i === 0 ? ACCENT : '#64748b' }}
+            />
+          </div>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function EmptyNote({ children }: { children: ReactNode }) {
+  return <div className="h-full min-h-32 flex items-center justify-center text-xs text-slate-400">{children}</div>;
 }
