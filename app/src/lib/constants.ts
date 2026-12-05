@@ -1,9 +1,9 @@
 export const STATUSES = {
   a_postuler: { label: 'À postuler', cls: 'bg-slate-100 text-slate-700 border-slate-200' },
   envoyee:    { label: 'Envoyée',    cls: 'bg-blue-50 text-blue-800 border-blue-200' },
-  relance:    { label: 'Relancée',   cls: 'bg-white text-blue-700 border-blue-300' },
+  relance:    { label: 'Relancée',   cls: 'bg-indigo-50 text-indigo-700 border-indigo-200' },
   entretien:  { label: 'Entretien',  cls: 'bg-amber-50 text-amber-800 border-amber-200' },
-  offre:      { label: 'Offre reçue', cls: 'bg-lime-50 text-lime-800 border-lime-200' },
+  offre:      { label: 'Offre reçue', cls: 'bg-emerald-50 text-emerald-700 border-emerald-200' },
   refus:      { label: 'Refus',      cls: 'bg-rose-50 text-rose-700 border-rose-200' },
   abandon:    { label: 'Abandonnée', cls: 'bg-slate-50 text-slate-400 border-slate-200' },
 } as const;
@@ -11,13 +11,13 @@ export const STATUSES = {
 export type ApplicationStatus = keyof typeof STATUSES;
 
 export const ALL_KANBAN_COLS = [
-  { id: 'a_postuler', title: 'À postuler', headerCls: 'bg-slate-100 text-slate-700' },
-  { id: 'envoyee',    title: 'Envoyée',    headerCls: 'bg-blue-50 text-blue-800' },
-  { id: 'relance',    title: 'Relancée',   headerCls: 'bg-white text-blue-700 border border-blue-200' },
-  { id: 'entretien',  title: 'Entretien',  headerCls: 'bg-amber-50 text-amber-800' },
-  { id: 'offre',      title: 'Offre reçue', headerCls: 'bg-lime-50 text-lime-800' },
-  { id: 'refus',      title: 'Refusée',    headerCls: 'bg-rose-50 text-rose-700' },
-  { id: 'abandon',    title: 'Sans suite', headerCls: 'bg-slate-100 text-slate-500' },
+  { id: 'a_postuler', title: 'À postuler', headerCls: 'bg-slate-200 text-slate-800' },
+  { id: 'envoyee',    title: 'Envoyée',    headerCls: 'bg-blue-100 text-blue-800' },
+  { id: 'relance',    title: 'Relancée',   headerCls: 'bg-indigo-100 text-indigo-800' },
+  { id: 'entretien',  title: 'Entretien',  headerCls: 'bg-amber-200 text-amber-950 ring-2 ring-amber-400' },
+  { id: 'offre',      title: 'Offre reçue', headerCls: 'bg-emerald-200 text-emerald-950 ring-2 ring-emerald-400' },
+  { id: 'refus',      title: 'Refusée',    headerCls: 'bg-rose-100 text-rose-800' },
+  { id: 'abandon',    title: 'Sans suite', headerCls: 'bg-slate-200 text-slate-600' },
 ] as const;
 
 export const CITIES = [
@@ -26,7 +26,7 @@ export const CITIES = [
 ] as const;
 
 export const AXIS_COLORS = [
-  '#0f766e', '#72726d', '#b7791f', '#47b3a5', '#b45353', '#4d7c0f'
+  '#2563eb', '#0d9488', '#d97706', '#7c3aed', '#db2777', '#059669'
 ] as const;
 
 export interface FieldTemplate {

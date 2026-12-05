@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { LogoMark } from '../../components/ui/Logo';
 import { Link } from 'react-router-dom';
 import { useAuth } from './AuthProvider';
 import { Mail } from 'lucide-react';
@@ -33,7 +32,9 @@ export function ForgotPage() {
     <div className="min-h-screen flex items-center justify-center p-4 bg-slate-50">
       <div className="max-w-md w-full space-y-6">
         <div className="text-center space-y-2">
-          <LogoMark size={36} className="mx-auto text-blue-600" />
+          <div className="mx-auto w-12 h-12 rounded-2xl bg-gradient-to-tr from-blue-700 to-indigo-600 text-white flex items-center justify-center font-semibold text-lg shadow-md">
+            SR
+          </div>
           <h1 className="text-2xl font-semibold text-slate-900">Mot de passe oublié</h1>
           <p className="text-sm text-slate-500">Recevez un lien par e-mail pour réinitialiser votre accès.</p>
         </div>

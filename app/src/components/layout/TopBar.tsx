@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { LogoMark } from '../ui/Logo';
 import { NavBar } from './NavBar';
 import { UserMenuDropdown } from './UserMenuDropdown';
 
@@ -9,7 +8,9 @@ export function TopBar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         {/* Brand */}
         <Link to="/offres" className="flex items-center gap-3 shrink-0 hover:opacity-90 transition">
-          <LogoMark size={22} />
+          <span className="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-700 to-indigo-600 text-white flex items-center justify-center font-semibold text-sm shadow-sm">
+            SR
+          </span>
           <span className="font-semibold text-slate-900 hidden sm:inline text-[15px]">
             Stage Radar
           </span>

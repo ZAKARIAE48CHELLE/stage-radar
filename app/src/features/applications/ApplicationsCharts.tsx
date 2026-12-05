@@ -36,19 +36,19 @@ interface ApplicationsChartsProps {
   onAddExternal?: () => void;
 }
 
-// Status colors: accent for the live pipeline, muted hues only where a status carries meaning
+// Design system status colors
 const STATUS_COLORS: Record<string, string> = {
-  a_postuler: '#9b9b96', // graphite-400
-  envoyee: '#0f766e',    // accent
-  relance: '#47b3a5',    // accent, lighter step
-  entretien: '#b7791f',  // amber, toned down
-  offre: '#4d7c0f',      // olive green
-  refus: '#b45353',      // muted red
-  abandon: '#cbcbc7',    // graphite-300
+  a_postuler: '#94a3b8', // slate-400
+  envoyee: '#3b82f6',    // blue-500
+  relance: '#6366f1',    // indigo-500
+  entretien: '#f59e0b',  // amber-500
+  offre: '#10b981',      // emerald-500
+  refus: '#f43f5e',      // rose-500
+  abandon: '#cbd5e1',    // slate-300
 };
 
-const AXIS_TICK = { fontSize: 11, fill: '#72726d', fontFamily: '"JetBrains Mono", ui-monospace, monospace' };
-const TOOLTIP_STYLE = { borderRadius: 10, border: '1px solid #e2e2df', fontSize: 12, boxShadow: 'none' };
+const AXIS_TICK = { fontSize: 11, fill: '#64748b', fontFamily: '"JetBrains Mono", ui-monospace, monospace' };
+const TOOLTIP_STYLE = { borderRadius: 10, border: '1px solid #e2e8f0', fontSize: 12, boxShadow: 'none' };
 
 export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: ApplicationsChartsProps) {
   const [period, setPeriod] = useState<'all' | '30d' | '90d' | 'month'>('all');
@@ -169,7 +169,7 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
       name: col.title,
       key: col.id,
       value: counts[col.id] || 0,
-      color: STATUS_COLORS[col.id] || '#9b9b96',
+      color: STATUS_COLORS[col.id] || '#94a3b8',
     })).filter((item) => item.value > 0);
   }, [filteredApps]);
 
@@ -323,9 +323,9 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
     });
 
     return [
-      { name: 'Visioconférence', count: counts.visio.count, fill: '#0f766e' },
-      { name: 'Présentiel', count: counts.presentiel.count, fill: '#4d7c0f' },
-      { name: 'Téléphone', count: counts.telephone.count, fill: '#9b9b96' },
+      { name: 'Visioconférence', count: counts.visio.count, fill: '#3b82f6' },
+      { name: 'Présentiel', count: counts.presentiel.count, fill: '#10b981' },
+      { name: 'Téléphone', count: counts.telephone.count, fill: '#8b5cf6' },
     ].filter((item) => item.count > 0);
   }, [filteredApps]);
 
@@ -482,7 +482,7 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
           <div className="h-64 w-full">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={funnelData} margin={{ top: 10, right: 10, left: -20, bottom: 20 }}>
-                <CartesianGrid vertical={false} stroke="#efefed" />
+                <CartesianGrid vertical={false} stroke="#f1f5f9" />
                 <XAxis dataKey="stage" tick={AXIS_TICK} axisLine={false} tickLine={false} />
                 <YAxis tick={AXIS_TICK} axisLine={false} tickLine={false} allowDecimals={false} />
                 <Tooltip
@@ -644,7 +644,7 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
               timelineStyle === 'stacked' ? (
                 <ResponsiveContainer width="100%" height="100%">
                   <BarChart data={timelineData} margin={{ top: 10, right: 15, left: -20, bottom: 10 }}>
-                    <CartesianGrid vertical={false} stroke="#efefed" />
+                    <CartesianGrid vertical={false} stroke="#f1f5f9" />
                     <XAxis dataKey="label" tick={AXIS_TICK} axisLine={false} tickLine={false} />
                     <YAxis tick={AXIS_TICK} axisLine={false} tickLine={false} allowDecimals={false} />
                     <Tooltip contentStyle={TOOLTIP_STYLE} />
@@ -660,7 +660,7 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
               ) : timelineStyle === 'trend' ? (
                 <ResponsiveContainer width="100%" height="100%">
                   <AreaChart data={timelineData} margin={{ top: 15, right: 15, left: -20, bottom: 10 }}>
-                    <CartesianGrid vertical={false} stroke="#efefed" />
+                    <CartesianGrid vertical={false} stroke="#f1f5f9" />
                     <XAxis dataKey="label" tick={AXIS_TICK} axisLine={false} tickLine={false} />
                     <YAxis tick={AXIS_TICK} axisLine={false} tickLine={false} allowDecimals={false} />
                     <Tooltip contentStyle={TOOLTIP_STYLE} />
@@ -669,24 +669,24 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
                       type="monotone"
                       dataKey="count"
                       name="Candidatures"
-                      stroke="#0f766e"
+                      stroke="#3b82f6"
                       strokeWidth={1.75}
-                      fill="#0f766e" fillOpacity={0.06}
+                      fill="#3b82f6" fillOpacity={0.12}
                     />
                     <Area
                       type="monotone"
                       dataKey="entretiens"
                       name="Entretiens & Offres"
-                      stroke="#b7791f"
+                      stroke="#f59e0b"
                       strokeWidth={1.75}
-                      fill="#b7791f" fillOpacity={0.06}
+                      fill="#f59e0b" fillOpacity={0.12}
                     />
                   </AreaChart>
                 </ResponsiveContainer>
               ) : (
                 <ResponsiveContainer width="100%" height="100%">
                   <AreaChart data={timelineData} margin={{ top: 15, right: 15, left: -20, bottom: 10 }}>
-                    <CartesianGrid vertical={false} stroke="#efefed" />
+                    <CartesianGrid vertical={false} stroke="#f1f5f9" />
                     <XAxis dataKey="label" tick={AXIS_TICK} axisLine={false} tickLine={false} />
                     <YAxis tick={AXIS_TICK} axisLine={false} tickLine={false} allowDecimals={false} />
                     <Tooltip contentStyle={TOOLTIP_STYLE} />
@@ -695,17 +695,17 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
                       type="monotone"
                       dataKey="cumulative"
                       name="Total cumulé (postulations)"
-                      stroke="#0f766e"
+                      stroke="#6366f1"
                       strokeWidth={1.75}
-                      fill="#0f766e" fillOpacity={0.06}
+                      fill="#6366f1" fillOpacity={0.12}
                     />
                     <Area
                       type="monotone"
                       dataKey="cumulativeEntretiens"
                       name="Entretiens & Offres cumulés"
-                      stroke="#4d7c0f"
+                      stroke="#10b981"
                       strokeWidth={1.75}
-                      fill="#4d7c0f" fillOpacity={0.06}
+                      fill="#10b981" fillOpacity={0.12}
                     />
                   </AreaChart>
                 </ResponsiveContainer>
@@ -744,7 +744,7 @@ export function ApplicationsCharts({ apps, onSwitchView, onAddExternal }: Applic
                     formatter={(val: number) => [`${val} candidature(s)`, 'Total']}
                     contentStyle={TOOLTIP_STYLE}
                   />
-                  <Bar dataKey="count" fill="#0f766e" radius={[0, 6, 6, 0]} />
+                  <Bar dataKey="count" fill="#3b82f6" radius={[0, 6, 6, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             ) : (

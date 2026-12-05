@@ -117,14 +117,14 @@ export function MarketPage() {
           <div className="h-64 w-full">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={cityData} margin={{ top: 10, right: 10, left: -20, bottom: 20 }}>
-                <CartesianGrid vertical={false} stroke="#efefed" />
-                <XAxis dataKey="name" tick={{ fontSize: 11, fill: '#72726d' }} axisLine={false} tickLine={false} angle={-25} textAnchor="end" interval={0} />
-                <YAxis tick={{ fontSize: 11, fill: '#72726d' }} axisLine={false} tickLine={false} />
+                <CartesianGrid vertical={false} stroke="#f1f5f9" />
+                <XAxis dataKey="name" tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} angle={-25} textAnchor="end" interval={0} />
+                <YAxis tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} />
                 <Tooltip
                   formatter={(val: number) => [`${val} offres`, 'Nombre']}
-                  contentStyle={{ borderRadius: 10, border: '1px solid #e2e2df', fontSize: 12, boxShadow: 'none' }}
+                  contentStyle={{ borderRadius: 10, border: '1px solid #e2e8f0', fontSize: 12, boxShadow: 'none' }}
                 />
-                <Bar dataKey="count" fill="#0f766e" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="count" fill="#2563eb" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -138,14 +138,14 @@ export function MarketPage() {
           <div className="h-64 w-full">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={sourceData} margin={{ top: 10, right: 10, left: -20, bottom: 20 }}>
-                <CartesianGrid vertical={false} stroke="#efefed" />
-                <XAxis dataKey="name" tick={{ fontSize: 11, fill: '#72726d' }} axisLine={false} tickLine={false} angle={-25} textAnchor="end" interval={0} />
-                <YAxis tick={{ fontSize: 11, fill: '#72726d' }} axisLine={false} tickLine={false} />
+                <CartesianGrid vertical={false} stroke="#f1f5f9" />
+                <XAxis dataKey="name" tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} angle={-25} textAnchor="end" interval={0} />
+                <YAxis tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} />
                 <Tooltip
                   formatter={(val: number) => [`${val} offres`, 'Nombre']}
-                  contentStyle={{ borderRadius: 10, border: '1px solid #e2e2df', fontSize: 12, boxShadow: 'none' }}
+                  contentStyle={{ borderRadius: 10, border: '1px solid #e2e8f0', fontSize: 12, boxShadow: 'none' }}
                 />
-                <Bar dataKey="count" fill="#9b9b96" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="count" fill="#0d9488" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -162,25 +162,25 @@ export function MarketPage() {
             {axesComparisonData.length >= 3 ? (
               <ResponsiveContainer width="100%" height="100%">
                 <RadarChart data={axesComparisonData}>
-                  <PolarGrid stroke="#e2e2df" />
-                  <PolarAngleAxis dataKey="axis" tick={{ fontSize: 11, fill: '#72726d' }} axisLine={false} tickLine={false} />
-                  <PolarRadiusAxis angle={30} domain={[0, 'auto']} tick={{ fontSize: 10, fill: '#72726d' }} axisLine={false} tickLine={false} />
-                  <Radar name="Mes priorités (%)" dataKey="priorite" stroke="#0f766e" fill="#0f766e" fillOpacity={0.12} />
-                  <Radar name="Demande marché (%)" dataKey="demande" stroke="#72726d" fill="#72726d" fillOpacity={0.08} />
+                  <PolarGrid stroke="#e2e8f0" />
+                  <PolarAngleAxis dataKey="axis" tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                  <PolarRadiusAxis angle={30} domain={[0, 'auto']} tick={{ fontSize: 10, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                  <Radar name="Mes priorités (%)" dataKey="priorite" stroke="#2563eb" fill="#2563eb" fillOpacity={0.12} />
+                  <Radar name="Demande marché (%)" dataKey="demande" stroke="#0d9488" fill="#0d9488" fillOpacity={0.08} />
                   <Legend wrapperStyle={{ fontSize: 12 }} />
-                  <Tooltip contentStyle={{ borderRadius: 10, border: '1px solid #e2e2df', fontSize: 12, boxShadow: 'none' }} />
+                  <Tooltip contentStyle={{ borderRadius: 10, border: '1px solid #e2e8f0', fontSize: 12, boxShadow: 'none' }} />
                 </RadarChart>
               </ResponsiveContainer>
             ) : (
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={axesComparisonData} margin={{ top: 10, right: 20, left: -10, bottom: 10 }}>
-                  <CartesianGrid vertical={false} stroke="#efefed" />
-                  <XAxis dataKey="axis" tick={{ fontSize: 12, fill: '#72726d' }} axisLine={false} tickLine={false} />
-                  <YAxis tick={{ fontSize: 12, fill: '#72726d' }} axisLine={false} tickLine={false} />
-                  <Tooltip contentStyle={{ borderRadius: 10, border: '1px solid #e2e2df', fontSize: 12, boxShadow: 'none' }} />
+                  <CartesianGrid vertical={false} stroke="#f1f5f9" />
+                  <XAxis dataKey="axis" tick={{ fontSize: 12, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                  <YAxis tick={{ fontSize: 12, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                  <Tooltip contentStyle={{ borderRadius: 10, border: '1px solid #e2e8f0', fontSize: 12, boxShadow: 'none' }} />
                   <Legend wrapperStyle={{ fontSize: 12 }} />
-                  <Bar dataKey="priorite" name="Mes priorités (%)" fill="#0f766e" radius={[4, 4, 0, 0]} />
-                  <Bar dataKey="demande" name="Demande marché (%)" fill="#9b9b96" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="priorite" name="Mes priorités (%)" fill="#2563eb" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="demande" name="Demande marché (%)" fill="#0d9488" radius={[4, 4, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             )}

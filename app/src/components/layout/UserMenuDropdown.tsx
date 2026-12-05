@@ -42,7 +42,7 @@ export function UserMenuDropdown() {
           isProfileActive ? 'ring-2 ring-blue-600 border-blue-500' : ''
         }`}
       >
-        <span className="w-7 h-7 rounded-md bg-slate-100 text-slate-700 font-medium text-xs flex items-center justify-center">
+        <span className="w-7 h-7 rounded-lg bg-gradient-to-tr from-blue-700 to-indigo-600 text-white font-semibold text-xs flex items-center justify-center">
           {initials}
         </span>
         <span className="text-xs font-medium text-slate-800 max-w-[130px] truncate hidden sm:inline">
