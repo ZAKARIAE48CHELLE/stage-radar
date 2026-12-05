@@ -96,14 +96,14 @@ export function ProfilePage() {
     <div className="max-w-4xl mx-auto space-y-6 pb-12">
       {/* Page Title */}
       <div>
-        <h1 className="text-2xl font-black text-slate-900 tracking-tight">Mon profil & préférences</h1>
+        <h1 className="text-2xl font-semibold text-slate-900 ">Mon profil & préférences</h1>
         <p className="text-sm text-slate-500">
           Personnalisez vos coordonnées, votre parcours et les critères de scoring utilisés pour filtrer les offres.
         </p>
       </div>
 
       {saveSuccess && (
-        <div className="p-4 bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-semibold rounded-2xl flex items-center gap-2 shadow-2xs">
+        <div className="p-4 bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-semibold rounded-2xl flex items-center gap-2">
           <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
           <span>Profil enregistré avec succès. Les scores de vos offres ont été recalculés !</span>
         </div>
@@ -118,8 +118,8 @@ export function ProfilePage() {
 
       <form onSubmit={handleSave} className="space-y-6">
         {/* Section: Identité & Études */}
-        <div className="bg-white rounded-3xl border border-slate-200 p-6 space-y-4">
-          <h2 className="text-base font-bold text-slate-900 border-b border-slate-100 pb-3">
+        <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-4">
+          <h2 className="text-base font-medium text-slate-900 border-b border-slate-100 pb-3">
             Informations personnelles & études
           </h2>
 
@@ -178,7 +178,7 @@ export function ProfilePage() {
                     onClick={() => toggleCity(c)}
                     className={`px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
                       isSelected
-                        ? 'bg-blue-600 text-white border-blue-600 shadow-2xs'
+                        ? 'bg-blue-600 text-white border-blue-600'
                         : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
                     }`}
                   >
@@ -212,8 +212,8 @@ export function ProfilePage() {
         />
 
         {/* Section: Pitch de présentation */}
-        <div className="bg-white rounded-3xl border border-slate-200 p-6 space-y-2">
-          <h2 className="text-base font-bold text-slate-900">Présentation personnelle (pour les lettres)</h2>
+        <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-2">
+          <h2 className="text-base font-medium text-slate-900">Présentation personnelle (pour les lettres)</h2>
           <p className="text-xs text-slate-500">
             2 à 4 phrases résumant vos projets, expériences ou technologies de prédilection. Elles seront insérées dans chaque brouillon de lettre de motivation.
           </p>
@@ -223,7 +223,7 @@ export function ProfilePage() {
             onChange={(e) => setPitch(e.target.value)}
             maxLength={1500}
             placeholder="J'ai notamment conçu un système de recommandation distribué avec PySpark et déployé des modèles LLM avec LangChain..."
-            className="w-full px-3.5 py-2.5 rounded-2xl border border-slate-200 bg-white text-xs text-slate-800 leading-relaxed focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="w-full px-4 py-2 rounded-2xl border border-slate-200 bg-white text-xs text-slate-800 leading-relaxed focus:outline-none focus:ring-2 focus:ring-blue-500/20"
           />
         </div>
 
@@ -235,7 +235,7 @@ export function ProfilePage() {
           <button
             type="submit"
             disabled={updateProfile.isPending}
-            className="px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold transition shadow-sm text-sm disabled:opacity-50"
+            className="px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-medium transition shadow-sm text-sm disabled:opacity-50"
           >
             {updateProfile.isPending ? 'Enregistrement...' : 'Enregistrer mon profil'}
           </button>

@@ -2,11 +2,11 @@ import React, { useState } from 'react';
 import type { MatchOffer } from '../../types/api';
 import { EmptyState } from '../../components/feedback/EmptyState';
 import { STATUSES } from '../../lib/constants';
-import { daysAgo, isFresh, scoreClass, srcLabel } from '../../lib/format';
+import { daysAgo, isFresh, srcLabel } from '../../lib/format';
 import { isPaid } from '../../lib/paid';
+import { FreshBlip, ScoreGauge } from '../../components/ui/ScoreGauge';
 import {
   Search,
-  Zap,
   GraduationCap,
   Coins,
   Building2,
@@ -69,7 +69,7 @@ export function OfferCardGrid({
       {/* Top Count & Controls Bar */}
       <div className="flex items-center justify-between text-xs text-slate-500 px-1">
         <div>
-          <span className="font-bold text-slate-900">{offers.length}</span> offre
+          <span className="font-medium text-slate-900">{offers.length}</span> offre
           {offers.length > 1 ? 's' : ''} disponible{offers.length > 1 ? 's' : ''}
         </div>
 
@@ -100,41 +100,25 @@ export function OfferCardGrid({
             <div
               key={offer.id}
               onClick={() => onSelect(offer)}
-              className="group bg-white rounded-2xl border border-slate-200 hover:border-blue-400/80 hover:shadow-md transition-all duration-200 cursor-pointer p-4 sm:p-5 flex flex-col justify-between select-none relative overflow-hidden"
+              className="group bg-white rounded-2xl border border-slate-200 hover:border-slate-300 hover:bg-slate-50/60 transition-colors cursor-pointer p-4 sm:p-5 flex flex-col justify-between select-none relative overflow-hidden"
             >
               {/* Top Row: Score + Badges */}
               <div className="space-y-3">
-                <div className="flex items-start justify-between gap-2">
-                  {/* Score Pill */}
-                  <div
-                    className={`px-2.5 py-1 rounded-xl text-xs font-black flex items-center gap-1 shadow-2xs ${scoreClass(
-                      offer.score
-                    )}`}
-                  >
-                    <span>{offer.score}%</span>
-                    <span className="text-[10px] font-bold opacity-80 uppercase tracking-wider">
-                      match
-                    </span>
-                  </div>
+                <div className="flex items-start justify-between gap-3">
+                  <ScoreGauge score={offer.score} />
 
-                  {/* Feature Pills */}
-                  <div className="flex flex-wrap items-center justify-end gap-1">
-                    {fresh && (
-                      <span className="px-2 py-0.5 rounded-lg text-[10px] font-bold bg-blue-100 text-blue-700 flex items-center gap-1">
-                        <Zap className="w-3 h-3 text-blue-600" />
-                        <span>Nouveau</span>
-                      </span>
-                    )}
+                  <div className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 pt-1 text-[11px] font-medium text-slate-500">
+                    {fresh && <FreshBlip />}
                     {offer.is_pfe && (
-                      <span className="px-2 py-0.5 rounded-lg text-[10px] font-bold bg-purple-100 text-purple-700 flex items-center gap-1">
-                        <GraduationCap className="w-3 h-3 text-purple-600" />
-                        <span>PFE</span>
+                      <span className="inline-flex items-center gap-1">
+                        <GraduationCap className="w-3.5 h-3.5" strokeWidth={1.5} />
+                        PFE
                       </span>
                     )}
                     {paid && (
-                      <span className="px-2 py-0.5 rounded-lg text-[10px] font-bold bg-emerald-100 text-emerald-700 flex items-center gap-1">
-                        <Coins className="w-3 h-3 text-emerald-600" />
-                        <span>Rémunéré</span>
+                      <span className="inline-flex items-center gap-1 text-emerald-700">
+                        <Coins className="w-3.5 h-3.5" strokeWidth={1.5} />
+                        Rémunéré
                       </span>
                     )}
                   </div>
@@ -142,11 +126,11 @@ export function OfferCardGrid({
 
                 {/* Offer Title & Company */}
                 <div>
-                  <h3 className="text-base font-bold text-slate-900 group-hover:text-blue-600 transition line-clamp-2 leading-snug">
+                  <h3 className="text-base font-medium text-slate-900 group-hover:text-blue-700 transition-colors line-clamp-2 leading-snug">
                     {offer.title}
                   </h3>
 
-                  <div className="flex items-center gap-1.5 text-xs text-slate-600 font-medium mt-1.5 truncate">
+                  <div className="flex items-center gap-1.5 text-xs text-slate-600 font-medium mt-2 truncate">
                     <Building2 className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                     <span className="font-semibold text-slate-800 truncate">
                       {offer.company || 'Entreprise non précisée'}
@@ -176,13 +160,13 @@ export function OfferCardGrid({
                     {matchedSkills.map((skill) => (
                       <span
                         key={skill}
-                        className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[10px] font-semibold"
+                        className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-semibold"
                       >
                         {skill}
                       </span>
                     ))}
                     {(offer.matched || []).length > 4 && (
-                      <span className="px-1.5 py-0.5 text-slate-400 text-[10px] font-medium">
+                      <span className="px-1.5 py-0.5 text-slate-400 text-[11px] font-medium">
                         +{offer.matched.length - 4}
                       </span>
                     )}
@@ -197,17 +181,17 @@ export function OfferCardGrid({
                     {srcLabel(offer.source)}
                   </span>
                   <span>•</span>
-                  <span>{daysAgo(offer.date_posted || offer.first_seen)}</span>
+                  <span className="font-mono tabular-nums">{daysAgo(offer.date_posted || offer.first_seen)}</span>
                 </div>
 
                 {statusInfo ? (
                   <span
-                    className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${statusInfo.cls}`}
+                    className={`px-3 py-0.5 rounded-full text-[11px] font-medium border ${statusInfo.cls}`}
                   >
                     {statusInfo.label}
                   </span>
                 ) : (
-                  <span className="inline-flex items-center gap-1 text-[11px] font-bold text-blue-600 group-hover:translate-x-0.5 transition-transform">
+                  <span className="inline-flex items-center gap-1 text-[11px] font-medium text-blue-600 group-hover:translate-x-0.5 transition-transform">
                     <span>Voir l'offre</span>
                     <ChevronRight className="w-3.5 h-3.5" />
                   </span>
@@ -220,7 +204,7 @@ export function OfferCardGrid({
 
       {/* Pagination Footer */}
       {totalPages > 1 && (
-        <div className="bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-sm flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
+        <div className="bg-white rounded-2xl border border-slate-200 px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
           <div className="text-xs text-slate-500">
             <span className="font-semibold text-slate-800">{startIndex + 1}</span>-
             <span className="font-semibold text-slate-800">
@@ -233,7 +217,7 @@ export function OfferCardGrid({
             <button
               onClick={() => handlePageChange(safePage - 1)}
               disabled={safePage === 1}
-              className="px-2.5 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
+              className="px-3 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
             >
               Précédent
             </button>
@@ -244,13 +228,13 @@ export function OfferCardGrid({
                 .map((p, idx, arr) => (
                   <React.Fragment key={p}>
                     {idx > 0 && arr[idx - 1] !== p - 1 && (
-                      <span className="px-0.5 text-xs text-slate-400">...</span>
+                      <span className="px-0.5 text-xs text-slate-400">…</span>
                     )}
                     <button
                       onClick={() => handlePageChange(p)}
-                      className={`w-7 h-7 text-xs rounded-lg font-bold transition ${
+                      className={`w-7 h-7 text-xs rounded-lg font-medium transition ${
                         p === safePage
-                          ? 'bg-blue-600 text-white shadow-xs'
+                          ? 'bg-slate-900 text-white'
                           : 'text-slate-600 hover:bg-slate-100'
                       }`}
                     >
@@ -263,7 +247,7 @@ export function OfferCardGrid({
             <button
               onClick={() => handlePageChange(safePage + 1)}
               disabled={safePage === totalPages}
-              className="px-2.5 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
+              className="px-3 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
             >
               Suivant
             </button>

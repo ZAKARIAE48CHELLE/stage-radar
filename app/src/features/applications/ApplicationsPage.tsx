@@ -160,7 +160,7 @@ export function ApplicationsPage({ initialView }: ApplicationsPageProps = {}) {
   }
 
   if (isLoading) {
-    return <Spinner className="w-8 h-8 text-blue-600" text="Chargement de vos candidatures..." />;
+    return <Spinner className="w-8 h-8 text-blue-600" text="Chargement de vos candidatures…" />;
   }
 
   if (error) {
@@ -178,7 +178,7 @@ export function ApplicationsPage({ initialView }: ApplicationsPageProps = {}) {
       {/* Top Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-black text-slate-900 tracking-tight">Mes candidatures</h1>
+          <h1 className="text-2xl font-semibold text-slate-900 ">Mes candidatures</h1>
           <p className="text-sm text-slate-500">
             Suivi complet de vos démarches, relances et entretiens planifiés.
           </p>
@@ -188,7 +188,7 @@ export function ApplicationsPage({ initialView }: ApplicationsPageProps = {}) {
           {canExportExcel && (
             <button
               onClick={() => exportAppsExcel(filteredApps)}
-              className="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-700 hover:bg-emerald-800 text-white transition flex items-center gap-1.5 shadow-sm"
+              className="px-4 py-2 rounded-xl text-xs font-medium bg-emerald-700 hover:bg-emerald-800 text-white transition flex items-center gap-1.5 shadow-sm"
             >
               <FileSpreadsheet className="w-4 h-4" />
               <span>Exporter Excel (.xlsx)</span>
@@ -198,7 +198,7 @@ export function ApplicationsPage({ initialView }: ApplicationsPageProps = {}) {
           {canAddExternal && (
             <button
               onClick={handleAddExternal}
-              className="px-3.5 py-2 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white transition flex items-center gap-1.5 shadow-sm"
+              className="px-4 py-2 rounded-xl text-xs font-medium bg-blue-600 hover:bg-blue-700 text-white transition flex items-center gap-1.5 shadow-sm"
             >
               <Plus className="w-4 h-4" />
               <span>Ajouter externe</span>
@@ -221,8 +221,8 @@ export function ApplicationsPage({ initialView }: ApplicationsPageProps = {}) {
           {canKanban && (
             <button
               onClick={() => setViewMode('kanban')}
-              className={`py-1.5 px-2.5 sm:px-3 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 ${
-                activeViewMode === 'kanban' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'
+              className={`py-1.5 px-3 sm:px-3 rounded-lg text-xs font-medium transition flex items-center justify-center gap-1.5 ${
+                activeViewMode === 'kanban' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               <LayoutDashboard className="w-3.5 h-3.5" />
@@ -232,8 +232,8 @@ export function ApplicationsPage({ initialView }: ApplicationsPageProps = {}) {
           {canTable && (
             <button
               onClick={() => setViewMode('table')}
-              className={`py-1.5 px-2.5 sm:px-3 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 ${
-                activeViewMode === 'table' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'
+              className={`py-1.5 px-3 sm:px-3 rounded-lg text-xs font-medium transition flex items-center justify-center gap-1.5 ${
+                activeViewMode === 'table' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               <Table className="w-3.5 h-3.5" />
@@ -243,22 +243,22 @@ export function ApplicationsPage({ initialView }: ApplicationsPageProps = {}) {
           {canCalendar && (
             <button
               onClick={() => setViewMode('calendar')}
-              className={`py-1.5 px-2.5 sm:px-3 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 truncate ${
-                activeViewMode === 'calendar' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'
+              className={`py-1.5 px-3 sm:px-3 rounded-lg text-xs font-medium transition flex items-center justify-center gap-1.5 truncate ${
+                activeViewMode === 'calendar' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               <Calendar className="w-3.5 h-3.5" />
               <span>Calendrier</span>
               {upcomingInterviewsCount > 0 && (
-                <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse shrink-0" />
+                <span className="w-1.5 h-1.5 rounded-full bg-amber-500 shrink-0" />
               )}
             </button>
           )}
           {canCharts && (
             <button
               onClick={() => setViewMode('charts')}
-              className={`py-1.5 px-2.5 sm:px-3 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 truncate ${
-                activeViewMode === 'charts' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'
+              className={`py-1.5 px-3 sm:px-3 rounded-lg text-xs font-medium transition flex items-center justify-center gap-1.5 truncate ${
+                activeViewMode === 'charts' ? 'bg-white text-slate-900' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               <BarChart3 className="w-3.5 h-3.5" />
@@ -273,7 +273,7 @@ export function ApplicationsPage({ initialView }: ApplicationsPageProps = {}) {
             type="text"
             value={filterQuery}
             onChange={(e) => setFilterQuery(e.target.value)}
-            placeholder="Rechercher candidature..."
+            placeholder="Rechercher candidature…"
             className="w-full sm:w-44 px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20"
           />
 

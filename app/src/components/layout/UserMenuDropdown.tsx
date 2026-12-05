@@ -38,14 +38,14 @@ export function UserMenuDropdown() {
         onClick={() => setOpen(!open)}
         aria-expanded={open}
         aria-haspopup="true"
-        className={`flex items-center gap-2 p-1 sm:px-2.5 sm:py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 transition shadow-xs focus:outline-none ${
+        className={`flex items-center gap-2 p-1 sm:px-3 sm:py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 transition focus:outline-none ${
           isProfileActive ? 'ring-2 ring-blue-600 border-blue-500' : ''
         }`}
       >
-        <span className="w-7 h-7 rounded-lg bg-gradient-to-tr from-blue-700 to-indigo-600 text-white font-extrabold text-xs flex items-center justify-center shadow-inner">
+        <span className="w-7 h-7 rounded-md bg-slate-100 text-slate-700 font-medium text-xs flex items-center justify-center">
           {initials}
         </span>
-        <span className="text-xs font-bold text-slate-800 max-w-[130px] truncate hidden sm:inline">
+        <span className="text-xs font-medium text-slate-800 max-w-[130px] truncate hidden sm:inline">
           {displayName}
         </span>
         <svg className="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -54,13 +54,13 @@ export function UserMenuDropdown() {
       </button>
 
       {open && (
-        <div className="absolute right-0 mt-2 w-64 rounded-2xl bg-white border border-slate-200 shadow-2xl py-2 z-50 text-xs animate-in fade-in zoom-in-95 duration-100">
-          <div className="px-4 py-2.5 border-b border-slate-100">
-            <p className="font-bold text-slate-900 truncate text-sm">{displayName}</p>
+        <div className="absolute right-0 mt-2 w-64 rounded-2xl bg-white border border-slate-200 shadow-lg py-2 z-50 text-xs animate-in fade-in zoom-in-95 duration-100">
+          <div className="px-4 py-2 border-b border-slate-100">
+            <p className="font-medium text-slate-900 truncate text-sm">{displayName}</p>
             <p className="text-[11px] text-slate-500 truncate mt-0.5">{displayEmail}</p>
-            <div className="mt-1.5">
+            <div className="mt-2">
               <span
-                className={`inline-block px-2 py-0.5 rounded-md text-[10px] font-bold ${
+                className={`inline-block px-2 py-0.5 rounded-md text-[11px] font-medium ${
                   isAdmin
                     ? 'bg-purple-100 text-purple-800 border border-purple-200'
                     : 'bg-blue-100 text-blue-800 border border-blue-200'
@@ -75,18 +75,18 @@ export function UserMenuDropdown() {
             <Link
               to="/profil"
               onClick={() => setOpen(false)}
-              className="flex items-center gap-2.5 px-4 py-2 text-slate-700 hover:bg-blue-50 hover:text-blue-700 font-semibold transition"
+              className="flex items-center gap-3 px-4 py-2 text-slate-700 hover:bg-blue-50 hover:text-blue-700 font-semibold transition"
             >
               <User className="w-4 h-4 text-blue-600 shrink-0" />
               <div className="flex-1">
                 <div>Éditer le profil</div>
-                <div className="text-[10px] text-slate-400 font-normal">CV, axes, villes, préférences</div>
+                <div className="text-[11px] text-slate-400 font-normal">CV, axes, villes, préférences</div>
               </div>
             </Link>
 
             <a
               href="/perso.html"
-              className="flex items-center gap-2.5 px-4 py-2 text-slate-700 hover:bg-slate-50 font-semibold transition sm:hidden"
+              className="flex items-center gap-3 px-4 py-2 text-slate-700 hover:bg-slate-50 font-semibold transition sm:hidden"
             >
               <BarChart3 className="w-4 h-4 text-slate-500 shrink-0" />
               <div>Vue Perso historique</div>
@@ -101,7 +101,7 @@ export function UserMenuDropdown() {
               setOpen(false);
               await signOut();
             }}
-            className="w-full text-left flex items-center gap-2.5 px-4 py-2 text-rose-600 hover:bg-rose-50 font-semibold transition"
+            className="w-full text-left flex items-center gap-3 px-4 py-2 text-rose-600 hover:bg-rose-50 font-semibold transition"
           >
             <LogOut className="w-4 h-4 text-rose-500 shrink-0" />
             <span>Se déconnecter</span>

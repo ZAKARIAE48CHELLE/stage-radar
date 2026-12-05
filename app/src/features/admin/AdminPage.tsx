@@ -145,7 +145,7 @@ export function AdminPage() {
   }
 
   if (isLoadingUsers || isLoadingStats) {
-    return <Spinner className="w-8 h-8 text-blue-600" text="Chargement du back-office..." />;
+    return <Spinner className="w-8 h-8 text-blue-600" text="Chargement du back-office…" />;
   }
 
   if (usersError) {
@@ -196,7 +196,7 @@ export function AdminPage() {
     <div className="space-y-6 pb-12">
       {/* Title */}
       <div>
-        <h1 className="text-2xl font-black text-slate-900 tracking-tight">Administration & Back-office</h1>
+        <h1 className="text-2xl font-semibold text-slate-900 ">Administration & Back-office</h1>
         <p className="text-sm text-slate-500">
           Gestion des membres, suivi des invitations et état des collectes du scraper.
           (Les notes, lettres et CV des membres restent strictement privés).
@@ -205,15 +205,15 @@ export function AdminPage() {
 
       {/* KPI Cards */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-2xs">
-          <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Membres validés</div>
-          <div className="text-3xl font-black text-slate-900 mt-1">{stats?.users ?? 0}</div>
+        <div className="bg-white p-5 rounded-2xl border border-slate-200">
+          <div className="text-xs font-medium text-slate-500">Membres validés</div>
+          <div className="text-3xl font-semibold text-slate-900 mt-1">{stats?.users ?? 0}</div>
           <div className="text-[11px] text-slate-400 mt-0.5">comptes approuvés</div>
         </div>
 
-        <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-2xs">
-          <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">En attente</div>
-          <div className={`text-3xl font-black mt-1 ${stats?.pending ? 'text-amber-600' : 'text-slate-900'}`}>
+        <div className="bg-white p-5 rounded-2xl border border-slate-200">
+          <div className="text-xs font-medium text-slate-500">En attente</div>
+          <div className={`text-3xl font-semibold mt-1 ${stats?.pending ? 'text-amber-600' : 'text-slate-900'}`}>
             {stats?.pending ?? 0}
           </div>
           <div className="text-[11px] text-slate-400 mt-0.5">
@@ -221,9 +221,9 @@ export function AdminPage() {
           </div>
         </div>
 
-        <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-2xs">
-          <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Offres actives</div>
-          <div className="text-3xl font-black text-emerald-700 mt-1">{stats?.offers_active ?? 0}</div>
+        <div className="bg-white p-5 rounded-2xl border border-slate-200">
+          <div className="text-xs font-medium text-slate-500">Offres actives</div>
+          <div className="text-3xl font-semibold text-emerald-700 mt-1">{stats?.offers_active ?? 0}</div>
           <div className="text-[11px] text-slate-400 mt-0.5 truncate">
             {Object.entries(stats?.offers_by_source || {})
               .map(([s, n]) => `${srcLabel(s)}: ${n}`)
@@ -231,9 +231,9 @@ export function AdminPage() {
           </div>
         </div>
 
-        <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-2xs">
-          <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Candidatures envoyées</div>
-          <div className="text-3xl font-black text-blue-700 mt-1">{sentCount}</div>
+        <div className="bg-white p-5 rounded-2xl border border-slate-200">
+          <div className="text-xs font-medium text-slate-500">Candidatures envoyées</div>
+          <div className="text-3xl font-semibold text-blue-700 mt-1">{sentCount}</div>
           <div className="text-[11px] text-slate-400 mt-0.5">
             {apps.entretien || 0} entretien(s) · {apps.offre || 0} offre(s)
           </div>
@@ -241,34 +241,34 @@ export function AdminPage() {
       </div>
 
       {/* Scraper Run Status */}
-      <div className="bg-white rounded-3xl border border-slate-200 p-5 shadow-2xs">
-        <h2 className="text-sm font-bold text-slate-900 mb-1">Dernière collecte automatique</h2>
+      <div className="bg-white rounded-2xl border border-slate-200 p-5">
+        <h2 className="text-sm font-medium text-slate-900 mb-1">Dernière collecte automatique</h2>
         {run ? (
           <div className="text-xs text-slate-600 space-y-1">
             <p>
-              Exécutée le <span className="font-bold text-slate-800">{formatDateTime(run.run_at)}</span> —{' '}
+              Exécutée le <span className="font-medium text-slate-800">{formatDateTime(run.run_at)}</span> —{' '}
               <span className="font-semibold">{run.stats?.synced ?? 0}</span> offres synchronisées,{' '}
               <span className="font-semibold text-emerald-700">+{run.stats?.new_this_run ?? 0}</span> nouvelles,{' '}
               <span className="font-semibold text-rose-600">-{run.stats?.deactivated ?? 0}</span> désactivées.
             </p>
             {isRunStale && (
-              <p className="text-amber-700 font-bold bg-amber-50 p-2 rounded-lg border border-amber-200 mt-2 flex items-center gap-1.5">
+              <p className="text-amber-700 font-medium bg-amber-50 p-2 rounded-lg border border-amber-200 mt-2 flex items-center gap-1.5">
                 <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
                 <span>Dernière collecte il y a plus de 2 jours : vérifiez le workflow GitHub Actions.</span>
               </p>
             )}
           </div>
         ) : (
-          <p className="text-xs text-amber-700 bg-amber-50 p-2.5 rounded-xl border border-amber-200">
+          <p className="text-xs text-amber-700 bg-amber-50 p-3 rounded-xl border border-amber-200">
             Aucune collecte enregistrée. Vérifiez vos secrets GitHub Actions (SUPABASE_URL et SUPABASE_SERVICE_ROLE_KEY).
           </p>
         )}
       </div>
 
       {/* Users Table */}
-      <div className="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+      <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
-          <h2 className="text-base font-bold text-slate-900">
+          <h2 className="text-base font-medium text-slate-900">
             Membres inscrits ({users.length})
           </h2>
         </div>
@@ -276,7 +276,7 @@ export function AdminPage() {
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs border-collapse">
             <thead>
-              <tr className="bg-slate-50 text-[11px] font-bold text-slate-400 uppercase tracking-wider border-b border-slate-200">
+              <tr className="bg-slate-50 text-[11px] font-medium text-slate-400 border-b border-slate-200">
                 <th className="py-3 pl-6 pr-3">Membre</th>
                 <th className="py-3 px-3">École & Domaine</th>
                 <th className="py-3 px-3">Statut</th>
@@ -299,26 +299,26 @@ export function AdminPage() {
                 return (
                   <tr key={u.id} className="hover:bg-slate-50/70 transition">
                     <td className="py-3 pl-6 pr-3 align-middle">
-                      <div className="flex items-center gap-1.5 font-bold text-slate-900">
+                      <div className="flex items-center gap-1.5 font-medium text-slate-900">
                         <span>{u.full_name || '—'}</span>
                         {u.role === 'admin' && (
-                          <span className="px-1.5 py-0.2 rounded text-[10px] bg-slate-900 text-white font-bold">
+                          <span className="px-1.5 py-0.2 rounded text-[11px] bg-slate-900 text-white font-medium">
                             admin
                           </span>
                         )}
-                        {isMe && <span className="text-slate-400 font-normal text-[10px]">(vous)</span>}
+                        {isMe && <span className="text-slate-400 font-normal text-[11px]">(vous)</span>}
                       </div>
                       <div className="text-slate-500 font-mono text-[11px]">{u.email}</div>
                     </td>
 
                     <td className="py-3 px-3 align-middle">
                       <div className="font-semibold text-slate-700">{u.school || '—'}</div>
-                      <div className="text-[10px] text-slate-400">{fieldLabel}</div>
+                      <div className="text-[11px] text-slate-400">{fieldLabel}</div>
                     </td>
 
                     <td className="py-3 px-3 align-middle whitespace-nowrap">
                       <span
-                        className={`inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${
+                        className={`inline-block px-3 py-0.5 rounded-full text-[11px] font-medium border ${
                           u.status === 'approved'
                             ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
                             : u.status === 'pending'
@@ -334,7 +334,7 @@ export function AdminPage() {
                       <button
                         type="button"
                         onClick={() => openFeaturesModal(u)}
-                        className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200/80 font-bold text-[11px] transition shadow-2xs"
+                        className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200/80 font-medium text-[11px] transition"
                         title="Configurer les accès et fonctionnalités de ce membre"
                       >
                         <SlidersHorizontal className="w-3 h-3 text-blue-600" />
@@ -344,13 +344,13 @@ export function AdminPage() {
                       </button>
                     </td>
 
-                    <td className="py-3 px-3 align-middle text-center font-bold text-slate-700">
+                    <td className="py-3 px-3 align-middle text-center font-medium text-slate-700">
                       {u.n_applications}
                     </td>
-                    <td className="py-3 px-3 align-middle text-center font-bold text-blue-700">
+                    <td className="py-3 px-3 align-middle text-center font-medium text-blue-700">
                       {u.n_sent}
                     </td>
-                    <td className="py-3 px-3 align-middle text-center font-bold text-amber-700">
+                    <td className="py-3 px-3 align-middle text-center font-medium text-amber-700">
                       {u.n_interviews}
                     </td>
 
@@ -365,7 +365,7 @@ export function AdminPage() {
                             onClick={() =>
                               updateMember.mutate({ userId: u.id, patch: { status: 'approved' } })
                             }
-                            className="font-bold text-emerald-700 hover:underline"
+                            className="font-medium text-emerald-700 hover:underline"
                           >
                             Valider
                           </button>
@@ -377,7 +377,7 @@ export function AdminPage() {
                                 updateMember.mutate({ userId: u.id, patch: { status: 'blocked' } });
                               }
                             }}
-                            className="font-bold text-rose-600 hover:underline"
+                            className="font-medium text-rose-600 hover:underline"
                           >
                             Bloquer
                           </button>
@@ -390,7 +390,7 @@ export function AdminPage() {
                                 patch: { role: u.role === 'admin' ? 'user' : 'admin' },
                               })
                             }
-                            className="font-bold text-slate-500 hover:underline"
+                            className="font-medium text-slate-500 hover:underline"
                           >
                             {u.role === 'admin' ? 'Retirer admin' : 'Rendre admin'}
                           </button>
@@ -398,7 +398,7 @@ export function AdminPage() {
                         <button
                           type="button"
                           onClick={() => openFeaturesModal(u)}
-                          className="font-bold text-blue-700 hover:text-blue-800 hover:underline inline-flex items-center gap-1"
+                          className="font-medium text-blue-700 hover:text-blue-800 hover:underline inline-flex items-center gap-1"
                           title="Gérer les fonctionnalités"
                         >
                           <SlidersHorizontal className="w-3.5 h-3.5" />
@@ -407,7 +407,7 @@ export function AdminPage() {
                         <button
                           type="button"
                           onClick={() => openPasswordModal(u)}
-                          className="font-bold text-amber-700 hover:text-amber-800 hover:underline inline-flex items-center gap-1"
+                          className="font-medium text-amber-700 hover:text-amber-800 hover:underline inline-flex items-center gap-1"
                           title="Modifier le mot de passe"
                         >
                           <KeyRound className="w-3.5 h-3.5" />
@@ -424,16 +424,16 @@ export function AdminPage() {
       </div>
 
       {/* Invitations Section */}
-      <div className="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm space-y-4">
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
         <div>
-          <h2 className="text-base font-bold text-slate-900">Invitations</h2>
+          <h2 className="text-base font-medium text-slate-900">Invitations</h2>
           <p className="text-xs text-slate-500">
             Un e-mail pré-invité est validé automatiquement dès son inscription sans passer par l'étape "En attente".
           </p>
         </div>
 
         {inviteError && (
-          <div className="p-2.5 bg-rose-50 border border-rose-200 text-rose-700 text-xs rounded-xl">
+          <div className="p-3 bg-rose-50 border border-rose-200 text-rose-700 text-xs rounded-xl">
             {inviteError}
           </div>
         )}
@@ -445,14 +445,14 @@ export function AdminPage() {
             value={inviteEmail}
             onChange={(e) => setInviteEmail(e.target.value)}
             placeholder="ami@exemple.com"
-            className="flex-1 max-w-sm px-3.5 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="flex-1 max-w-sm px-4 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20"
           />
           <button
             type="submit"
             disabled={createInvite.isPending}
-            className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition shadow-sm disabled:opacity-50"
+            className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-medium transition shadow-sm disabled:opacity-50"
           >
-            {createInvite.isPending ? 'Ajout...' : 'Inviter'}
+            {createInvite.isPending ? 'Ajout…' : 'Inviter'}
           </button>
         </form>
 
@@ -481,7 +481,7 @@ export function AdminPage() {
                   </a>
                   <button
                     onClick={() => deleteInvite.mutate(inv.email)}
-                    className="text-slate-400 hover:text-rose-600 font-bold ml-1 flex items-center"
+                    className="text-slate-400 hover:text-rose-600 font-medium ml-1 flex items-center"
                     title="Retirer"
                   >
                     <X className="w-3.5 h-3.5" />
@@ -502,9 +502,9 @@ export function AdminPage() {
           />
           <button
             onClick={handleCopyLink}
-            className="px-3.5 py-1.5 border border-slate-200 hover:bg-slate-50 text-slate-700 rounded-xl text-xs font-semibold transition"
+            className="px-4 py-1.5 border border-slate-200 hover:bg-slate-50 text-slate-700 rounded-xl text-xs font-semibold transition"
           >
-            {copiedLink ? 'Copié !' : 'Copier le lien'}
+            {copiedLink ? 'Copié' : 'Copier le lien'}
           </button>
         </div>
       </div>
@@ -524,7 +524,7 @@ export function AdminPage() {
         <form onSubmit={handlePasswordSubmit} className="space-y-4 text-xs">
           {/* Target user info */}
           <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-            <div className="font-bold text-slate-900 text-sm truncate">
+            <div className="font-medium text-slate-900 text-sm truncate">
               {passwordUser?.full_name || 'Sans nom'}
             </div>
             <div className="text-slate-500 font-mono text-xs mt-0.5">
@@ -540,7 +540,7 @@ export function AdminPage() {
           )}
 
           {passwordSuccess && (
-            <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-800 font-bold flex items-center gap-2">
+            <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-800 font-medium flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
               <span>Mot de passe mis à jour avec succès !</span>
             </div>
@@ -596,9 +596,9 @@ export function AdminPage() {
             <button
               type="submit"
               disabled={adminUpdatePassword.isPending || passwordSuccess}
-              className="px-4 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold transition shadow-sm disabled:opacity-50"
+              className="px-4 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-medium transition shadow-sm disabled:opacity-50"
             >
-              {adminUpdatePassword.isPending ? 'Mise à jour...' : 'Valider le changement'}
+              {adminUpdatePassword.isPending ? 'Mise à jour…' : 'Valider le changement'}
             </button>
           </div>
         </form>
@@ -615,10 +615,10 @@ export function AdminPage() {
             {/* Header / Member context */}
             <div className="p-3 bg-slate-50 border border-slate-200 rounded-2xl flex items-center justify-between gap-3">
               <div>
-                <div className="font-bold text-slate-900 text-sm flex items-center gap-1.5">
+                <div className="font-medium text-slate-900 text-sm flex items-center gap-1.5">
                   <span>{featureUser.full_name || featureUser.email}</span>
                   {featureUser.role === 'admin' && (
-                    <span className="px-1.5 py-0.2 rounded text-[10px] bg-slate-900 text-white font-bold">
+                    <span className="px-1.5 py-0.2 rounded text-[11px] bg-slate-900 text-white font-medium">
                       Admin
                     </span>
                   )}
@@ -627,7 +627,7 @@ export function AdminPage() {
               </div>
 
               {featureUser.role === 'admin' && (
-                <div className="flex items-center gap-1 text-emerald-700 font-bold bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-xl text-[11px]">
+                <div className="flex items-center gap-1 text-emerald-700 font-medium bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-xl text-[11px]">
                   <ShieldCheck className="w-4 h-4" />
                   <span>Accès total (Admin)</span>
                 </div>
@@ -636,26 +636,26 @@ export function AdminPage() {
 
             {/* Quick Actions Bar */}
             <div className="flex items-center justify-between border-b border-slate-100 pb-2">
-              <span className="font-bold text-slate-700">Actions rapides</span>
+              <span className="font-medium text-slate-700">Actions rapides</span>
               <div className="flex items-center gap-1.5">
                 <button
                   type="button"
                   onClick={() => handleSetAllFeatures(true)}
-                  className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold transition text-[11px]"
+                  className="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium transition text-[11px]"
                 >
                   Tout activer
                 </button>
                 <button
                   type="button"
                   onClick={handleResetDefaultFeatures}
-                  className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold transition text-[11px]"
+                  className="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium transition text-[11px]"
                 >
                   Par défaut
                 </button>
                 <button
                   type="button"
                   onClick={() => handleSetAllFeatures(false)}
-                  className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-rose-700 font-bold transition text-[11px]"
+                  className="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-rose-700 font-medium transition text-[11px]"
                 >
                   Tout désactiver
                 </button>
@@ -669,10 +669,10 @@ export function AdminPage() {
 
                 return (
                   <div key={catKey} className="space-y-2">
-                    <h3 className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                    <h3 className="text-[11px] font-medium text-slate-400">
                       {catInfo.label}
                     </h3>
-                    <div className="space-y-1.5">
+                    <div className="space-y-2">
                       {catFeatures.map((f) => {
                         const isEnabled = userFeatures[f.key] ?? f.default;
 
@@ -687,10 +687,10 @@ export function AdminPage() {
                             }`}
                           >
                             <div className="space-y-0.5">
-                              <div className="font-bold text-slate-900 flex items-center gap-2">
+                              <div className="font-medium text-slate-900 flex items-center gap-2">
                                 <span>{f.label}</span>
                                 <span
-                                  className={`px-1.5 py-0.2 rounded text-[10px] font-bold ${
+                                  className={`px-1.5 py-0.2 rounded text-[11px] font-medium ${
                                     isEnabled
                                       ? 'bg-blue-100 text-blue-700'
                                       : 'bg-slate-200 text-slate-600'
@@ -723,7 +723,7 @@ export function AdminPage() {
 
             {/* Feedback alert */}
             {featureSuccess && (
-              <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-800 font-bold flex items-center gap-2">
+              <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-800 font-medium flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                 <span>Fonctionnalités enregistrées avec succès !</span>
               </div>
@@ -742,9 +742,9 @@ export function AdminPage() {
                 type="button"
                 onClick={handleSaveFeatures}
                 disabled={updateMember.isPending || featureSuccess}
-                className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold transition shadow-sm disabled:opacity-50"
+                className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-medium transition shadow-sm disabled:opacity-50"
               >
-                {updateMember.isPending ? 'Enregistrement...' : 'Enregistrer les droits'}
+                {updateMember.isPending ? 'Enregistrement…' : 'Enregistrer les droits'}
               </button>
             </div>
           </div>

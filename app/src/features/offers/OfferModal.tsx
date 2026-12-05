@@ -138,7 +138,7 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
   async function handleCopyLetter() {
     try {
       await navigator.clipboard.writeText(letter);
-      setCopyFeedback('Copiée !');
+      setCopyFeedback('Copiée');
       setTimeout(() => setCopyFeedback(''), 2000);
     } catch {
       setCopyFeedback('Erreur copie');
@@ -201,10 +201,10 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
       maxWidth="max-w-4xl"
       title={
         <div className="flex flex-wrap items-center gap-2">
-          <span className={`px-2.5 py-0.5 rounded-lg text-xs font-black ${scoreClass(offer.score)}`}>
+          <span className={`px-3 py-0.5 rounded-lg text-xs font-semibold ${scoreClass(offer.score)}`}>
             Score {offer.score}%
           </span>
-          <span className="font-bold text-slate-900 text-base">{offer.title}</span>
+          <span className="font-medium text-slate-900 text-base">{offer.title}</span>
         </div>
       }
     >
@@ -213,10 +213,10 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
         <div className="pb-3 border-b border-slate-100 flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5 text-xs">
             {offer.is_pfe && (
-              <span className="px-2 py-0.5 rounded bg-purple-100 text-purple-700 font-bold">PFE</span>
+              <span className="px-2 py-0.5 rounded bg-purple-100 text-purple-700 font-medium">PFE</span>
             )}
             {paid && (
-              <span className="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold flex items-center gap-1">
+              <span className="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-medium flex items-center gap-1">
                 <Coins className="w-3.5 h-3.5" />
                 <span>RÉMUNÉRÉ</span>
               </span>
@@ -241,7 +241,7 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
             href={offer.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-3 py-1.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-bold transition flex items-center gap-1 shadow-sm"
+            className="px-3 py-1.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-medium transition flex items-center gap-1 shadow-sm"
           >
             Postuler sur {srcLabel(offer.source)} ↗
           </a>
@@ -254,21 +254,21 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
             {/* Axis matches */}
             {Object.keys(hits).length > 0 && (
               <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80">
-                <h4 className="font-bold text-slate-800 mb-2">Correspondance avec vos axes</h4>
-                <div className="space-y-1.5">
+                <h4 className="font-medium text-slate-800 mb-2">Correspondance avec vos axes</h4>
+                <div className="space-y-2">
                   {Object.entries(hits).map(([k, v], i) => (
                     <div key={k} className="flex items-center gap-2">
                       <span className="w-36 truncate text-slate-600 text-[11px] font-medium">{k}</span>
                       <div className="flex-1 h-2 rounded bg-slate-200 overflow-hidden">
                         <div
-                          className="h-full rounded transition-all duration-300"
+                          className="h-full rounded transition-colors duration-300"
                           style={{
                             width: `${Math.round((100 * v) / maxHit)}%`,
                             backgroundColor: AXIS_COLORS[i % AXIS_COLORS.length],
                           }}
                         />
                       </div>
-                      <span className="w-5 text-right font-bold text-slate-700">{v}</span>
+                      <span className="w-5 text-right font-medium text-slate-700">{v}</span>
                     </div>
                   ))}
                 </div>
@@ -278,7 +278,7 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
             {/* Matched keywords */}
             {offer.matched && offer.matched.length > 0 && (
               <div>
-                <h4 className="font-bold text-slate-800 mb-1.5">Vos compétences repérées</h4>
+                <h4 className="font-medium text-slate-800 mb-2">Vos compétences repérées</h4>
                 <div className="flex flex-wrap gap-1.5">
                   {offer.matched.map((k) => (
                     <span
@@ -294,11 +294,11 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
 
             {/* Description */}
             <div>
-              <h4 className="font-bold text-slate-800 mb-1.5">Description de l'offre</h4>
+              <h4 className="font-medium text-slate-800 mb-2">Description de l'offre</h4>
               {isLoadingDetail ? (
-                <Spinner className="w-5 h-5 text-blue-600" text="Chargement des détails de l'offre..." />
+                <Spinner className="w-5 h-5 text-blue-600" text="Chargement des détails de l'offre…" />
               ) : (
-                <div className="bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-slate-600 leading-relaxed max-h-72 overflow-y-auto whitespace-pre-line text-xs font-sans">
+                <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 text-slate-600 leading-relaxed max-h-72 overflow-y-auto whitespace-pre-line text-xs font-sans">
                   {desc || "Description non disponible. Cliquez sur 'Postuler' pour consulter l'offre originale."}
                 </div>
               )}
@@ -314,10 +314,10 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
           {/* Right: Application form */}
           <form
             onSubmit={handleSaveApp}
-            className="md:col-span-5 bg-slate-50/70 border border-slate-200 rounded-2xl p-4 space-y-3.5 self-start text-xs"
+            className="md:col-span-5 bg-slate-50/70 border border-slate-200 rounded-2xl p-4 space-y-4 self-start text-xs"
           >
             <div className="flex items-center justify-between border-b border-slate-200/80 pb-2">
-              <h4 className="font-bold text-slate-900 text-sm">Ma candidature</h4>
+              <h4 className="font-medium text-slate-900 text-sm">Ma candidature</h4>
               {profile?.cv_path ? (
                 <button
                   type="button"
@@ -335,7 +335,7 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
             </div>
 
             {loadingApp ? (
-              <Spinner className="w-5 h-5 text-blue-600" text="Chargement candidature..." />
+              <Spinner className="w-5 h-5 text-blue-600" text="Chargement candidature…" />
             ) : (
               <>
                 {/* Status select */}
@@ -369,12 +369,12 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
                 {/* Interview Section */}
                 <div className="p-3 bg-amber-50/80 rounded-xl border border-amber-200/90 space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="font-bold text-amber-950 flex items-center gap-1.5">
+                    <span className="font-medium text-amber-950 flex items-center gap-1.5">
                       <Calendar className="w-4 h-4 text-amber-700 shrink-0" />
                       <span>Entretien & Planning</span>
                     </span>
                     {interviewAt && (
-                      <span className="text-[10px] text-amber-900 font-bold">
+                      <span className="text-[11px] text-amber-900 font-medium">
                         {formatDateTime(interviewAt)}
                       </span>
                     )}
@@ -416,8 +416,8 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
                       type="text"
                       value={interviewNotes}
                       onChange={(e) => setInterviewNotes(e.target.value)}
-                      placeholder="Lien Meet/Teams, contact..."
-                      className="w-full px-2.5 py-1 rounded-lg border border-slate-200 bg-white text-xs"
+                      placeholder="Lien Meet/Teams, contact…"
+                      className="w-full px-3 py-1 rounded-lg border border-slate-200 bg-white text-xs"
                     />
                   </div>
                 </div>
@@ -429,7 +429,7 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
                     rows={2}
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
-                    placeholder="Contact RH, relance prévue..."
+                    placeholder="Contact RH, relance prévue…"
                     className="w-full px-3 py-1.5 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/20"
                   />
                 </div>
@@ -460,7 +460,7 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
                       rows={4}
                       value={letter}
                       onChange={(e) => setLetter(e.target.value)}
-                      placeholder="Cliquez sur « Générer » pour un brouillon personnalisé..."
+                      placeholder="Cliquez sur « Générer » pour un brouillon personnalisé…"
                       className="w-full px-3 py-1.5 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/20 leading-relaxed"
                     />
                   </div>
@@ -471,9 +471,9 @@ export function OfferModal({ offer, isOpen, onClose }: OfferModalProps) {
                   <button
                     type="submit"
                     disabled={saveOfferApp.isPending}
-                    className="flex-1 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold transition shadow-sm text-xs disabled:opacity-50"
+                    className="flex-1 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-medium transition shadow-sm text-xs disabled:opacity-50"
                   >
-                    {saveOfferApp.isPending ? 'Enregistrement...' : 'Enregistrer'}
+                    {saveOfferApp.isPending ? 'Enregistrement…' : 'Enregistrer'}
                   </button>
                   {hasExistingApp && (
                     <button

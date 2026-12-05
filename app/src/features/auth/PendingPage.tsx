@@ -6,7 +6,7 @@ export function PendingPage() {
 
   return (
     <div className="min-h-screen flex items-center justify-center p-4 bg-slate-50">
-      <div className="max-w-md w-full bg-white rounded-3xl border border-slate-200 p-8 text-center space-y-4 shadow-xs">
+      <div className="max-w-md w-full bg-white rounded-2xl border border-slate-200 p-8 text-center space-y-4">
         <div className="w-16 h-16 mx-auto rounded-full bg-slate-100 flex items-center justify-center">
           {isBlocked ? (
             <ShieldAlert className="w-8 h-8 text-rose-600" />
@@ -14,7 +14,7 @@ export function PendingPage() {
             <Clock className="w-8 h-8 text-amber-600" />
           )}
         </div>
-        <h1 className="text-xl font-extrabold text-slate-900">
+        <h1 className="text-xl font-semibold text-slate-900">
           {isBlocked ? 'Compte désactivé' : 'Compte en attente de validation'}
         </h1>
         <p className="text-xs text-slate-600 leading-relaxed">
@@ -27,14 +27,14 @@ export function PendingPage() {
           <button
             type="button"
             onClick={refreshProfile}
-            className="px-4 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs transition shadow-sm"
+            className="px-4 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-medium text-xs transition shadow-sm"
           >
             Vérifier à nouveau
           </button>
           <button
             type="button"
             onClick={signOut}
-            className="px-4 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold text-xs transition"
+            className="px-4 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 font-medium text-xs transition"
           >
             Déconnexion
           </button>

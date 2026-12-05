@@ -42,10 +42,10 @@ export function Modal({ isOpen, onClose, title, children, maxWidth = 'max-w-2xl'
     >
       <div
         ref={modalRef}
-        className={`w-full ${maxWidth} bg-white rounded-t-3xl sm:rounded-2xl shadow-2xl border border-slate-100 overflow-hidden flex flex-col max-h-[92vh] sm:max-h-[90vh]`}
+        className={`w-full ${maxWidth} bg-white rounded-t-3xl sm:rounded-2xl shadow-lg border border-slate-100 overflow-hidden flex flex-col max-h-[92vh] sm:max-h-[90vh]`}
       >
-        <div className="px-4 sm:px-6 py-3.5 sm:py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/70 shrink-0">
-          <div className="text-base sm:text-lg font-bold text-slate-800 truncate pr-3">{title}</div>
+        <div className="px-4 sm:px-6 py-4 sm:py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/70 shrink-0">
+          <div className="text-base sm:text-lg font-medium text-slate-800 truncate pr-3">{title}</div>
           <button
             onClick={onClose}
             className="text-slate-400 hover:text-slate-600 hover:bg-slate-200/60 w-8 h-8 rounded-full flex items-center justify-center transition shrink-0"

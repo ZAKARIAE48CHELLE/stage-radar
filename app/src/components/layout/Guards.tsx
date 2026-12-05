@@ -10,7 +10,7 @@ export function RequireAuth() {
       <div className="min-h-screen flex items-center justify-center bg-slate-50 text-slate-500 text-sm">
         <div className="flex items-center gap-2">
           <span className="w-4 h-4 border-2 border-blue-600 border-t-transparent rounded-full animate-spin" />
-          <span>Chargement de votre session...</span>
+          <span>Chargement de votre session…</span>
         </div>
       </div>
     );

@@ -137,7 +137,7 @@ export function InterviewModal({
         {/* Application context or selector */}
         {app ? (
           <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-            <div className="font-bold text-slate-800 text-sm truncate">{app.title}</div>
+            <div className="font-medium text-slate-800 text-sm truncate">{app.title}</div>
             <div className="text-slate-500 font-medium mt-0.5">
               {app.company} • {app.city || 'Maroc'}
             </div>
@@ -176,9 +176,9 @@ export function InterviewModal({
 
         {/* Live Countdown badge */}
         {countdown && (
-          <div className="flex items-center justify-between p-2.5 bg-amber-50 rounded-xl border border-amber-200">
+          <div className="flex items-center justify-between p-3 bg-amber-50 rounded-xl border border-amber-200">
             <span className="font-semibold text-amber-900">Compte à rebours :</span>
-            <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold ${countdown.cls}`}>
+            <span className={`px-3 py-0.5 rounded-full text-xs font-medium ${countdown.cls}`}>
               {countdown.label}
             </span>
           </div>
@@ -246,7 +246,7 @@ export function InterviewModal({
             <button
               type="submit"
               disabled={isSubmitting || !targetApp}
-              className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition shadow-sm disabled:opacity-50"
+              className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-medium transition shadow-sm disabled:opacity-50"
             >
               {isSubmitting ? 'Enregistrement...' : 'Enregistrer'}
             </button>

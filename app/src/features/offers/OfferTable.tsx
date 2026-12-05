@@ -3,7 +3,8 @@ import type { MatchOffer } from '../../types/api';
 import { OfferRow } from './OfferRow';
 import { EmptyState } from '../../components/feedback/EmptyState';
 import { STATUSES } from '../../lib/constants';
-import { daysAgo, isFresh, scoreClass } from '../../lib/format';
+import { daysAgo, isFresh } from '../../lib/format';
+import { ScoreGauge } from '../../components/ui/ScoreGauge';
 import { isPaid } from '../../lib/paid';
 import { Search, Zap, GraduationCap, Coins } from 'lucide-react';
 
@@ -58,7 +59,7 @@ export function OfferTable({ offers, onSelect, onResetFilters }: OfferTableProps
       {/* Top Controls */}
       <div className="px-4 py-3 bg-slate-50/60 border-b border-slate-200 flex items-center justify-between gap-3 text-sm">
         <div className="font-semibold text-slate-700 text-xs sm:text-sm">
-          <span className="text-blue-600 font-bold">{offers.length}</span> offre{offers.length > 1 ? 's' : ''} trouvée{offers.length > 1 ? 's' : ''}
+          <span className="text-blue-600 font-medium">{offers.length}</span> offre{offers.length > 1 ? 's' : ''} trouvée{offers.length > 1 ? 's' : ''}
         </div>
 
         <div className="flex items-center gap-1.5 text-xs text-slate-500">
@@ -87,41 +88,34 @@ export function OfferTable({ offers, onSelect, onResetFilters }: OfferTableProps
             <div
               key={offer.id}
               onClick={() => onSelect(offer)}
-              className="p-3.5 hover:bg-slate-50 active:bg-slate-100 transition cursor-pointer flex items-start gap-3"
+              className="p-4 hover:bg-slate-50 active:bg-slate-100 transition cursor-pointer flex items-start gap-3"
             >
               {/* Score pill */}
-              <div
-                className={`w-11 h-11 shrink-0 rounded-xl font-black text-xs flex flex-col items-center justify-center shadow-2xs ${scoreClass(
-                  offer.score
-                )}`}
-              >
-                <span>{offer.score}%</span>
-                <span className="text-[8px] font-bold opacity-75">MATCH</span>
-              </div>
+              <ScoreGauge score={offer.score} />
 
               {/* Offer Details */}
               <div className="flex-1 min-w-0">
                 <div className="flex flex-wrap items-center gap-1 mb-1">
-                  <h3 className="font-bold text-slate-900 text-sm leading-snug line-clamp-2">
+                  <h3 className="font-medium text-slate-900 text-sm leading-snug line-clamp-2">
                     {offer.title}
                   </h3>
                 </div>
 
-                <div className="flex flex-wrap items-center gap-1 text-[10px] mb-1.5">
+                <div className="flex flex-wrap items-center gap-1 text-[11px] mb-2">
                   {fresh && (
-                    <span className="px-1.5 py-0.2 rounded font-bold bg-blue-100 text-blue-700 flex items-center gap-0.5">
+                    <span className="px-1.5 py-0.2 rounded font-medium bg-blue-100 text-blue-700 flex items-center gap-0.5">
                       <Zap className="w-2.5 h-2.5" />
                       <span>NOUVEAU</span>
                     </span>
                   )}
                   {offer.is_pfe && (
-                    <span className="px-1.5 py-0.2 rounded font-bold bg-purple-100 text-purple-700 flex items-center gap-0.5">
+                    <span className="px-1.5 py-0.2 rounded font-medium bg-purple-100 text-purple-700 flex items-center gap-0.5">
                       <GraduationCap className="w-2.5 h-2.5" />
                       <span>PFE</span>
                     </span>
                   )}
                   {paid && (
-                    <span className="px-1.5 py-0.2 rounded font-bold bg-emerald-100 text-emerald-700 flex items-center gap-0.5">
+                    <span className="px-1.5 py-0.2 rounded font-medium bg-emerald-100 text-emerald-700 flex items-center gap-0.5">
                       <Coins className="w-2.5 h-2.5" />
                       <span>RÉMUNÉRÉ</span>
                     </span>
@@ -135,14 +129,14 @@ export function OfferTable({ offers, onSelect, onResetFilters }: OfferTableProps
                 </div>
 
                 {/* Footer metadata on card */}
-                <div className="flex items-center justify-between mt-2 pt-1.5 border-t border-slate-50 text-[11px] text-slate-400">
+                <div className="flex items-center justify-between mt-2 pt-2 border-t border-slate-50 text-[11px] text-slate-400">
                   <span>{daysAgo(offer.date_posted || offer.first_seen)}</span>
                   {statusInfo ? (
-                    <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold border ${statusInfo.cls}`}>
+                    <span className={`px-2 py-0.5 rounded-full text-[11px] font-medium border ${statusInfo.cls}`}>
                       {statusInfo.label}
                     </span>
                   ) : (
-                    <span className="text-[10px] text-slate-400">Non postulé</span>
+                    <span className="text-[11px] text-slate-400">Non postulé</span>
                   )}
                 </div>
               </div>
@@ -155,11 +149,11 @@ export function OfferTable({ offers, onSelect, onResetFilters }: OfferTableProps
       <div className="hidden sm:block overflow-x-auto">
         <table className="w-full text-left border-collapse">
           <thead>
-            <tr className="bg-slate-50 text-[11px] font-bold text-slate-400 uppercase tracking-wider border-b border-slate-200">
-              <th className="py-2.5 pl-4 pr-3">Score</th>
-              <th className="py-2.5 px-3">Offre & Entreprise</th>
-              <th className="py-2.5 px-3 hidden sm:table-cell">Date</th>
-              <th className="py-2.5 px-3 text-right pr-4">Statut</th>
+            <tr className="bg-slate-50 text-[11px] font-medium text-slate-400 border-b border-slate-200">
+              <th className="py-2 pl-4 pr-3">Score</th>
+              <th className="py-2 px-3">Offre & Entreprise</th>
+              <th className="py-2 px-3 hidden sm:table-cell">Date</th>
+              <th className="py-2 px-3 text-right pr-4">Statut</th>
             </tr>
           </thead>
           <tbody>
@@ -183,7 +177,7 @@ export function OfferTable({ offers, onSelect, onResetFilters }: OfferTableProps
             <button
               onClick={() => handlePageChange(safePage - 1)}
               disabled={safePage === 1}
-              className="px-2.5 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
+              className="px-3 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
             >
               Précédent
             </button>
@@ -198,9 +192,9 @@ export function OfferTable({ offers, onSelect, onResetFilters }: OfferTableProps
                     )}
                     <button
                       onClick={() => handlePageChange(p)}
-                      className={`w-7 h-7 text-xs rounded-lg font-bold transition ${
+                      className={`w-7 h-7 text-xs rounded-lg font-medium transition ${
                         p === safePage
-                          ? 'bg-blue-600 text-white shadow-xs'
+                          ? 'bg-blue-600 text-white'
                           : 'text-slate-600 hover:bg-slate-100'
                       }`}
                     >
@@ -213,7 +207,7 @@ export function OfferTable({ offers, onSelect, onResetFilters }: OfferTableProps
             <button
               onClick={() => handlePageChange(safePage + 1)}
               disabled={safePage === totalPages}
-              className="px-2.5 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
+              className="px-3 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
             >
               Suivant
             </button>

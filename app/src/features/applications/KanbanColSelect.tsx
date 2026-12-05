@@ -81,7 +81,7 @@ export function KanbanColSelect({
     <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm mb-6 space-y-3">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div className="flex items-center gap-2">
-          <span className="text-sm font-bold text-slate-800">Affichage du Kanban :</span>
+          <span className="text-sm font-medium text-slate-800">Affichage du Kanban :</span>
           <select
             value={currentPreset}
             onChange={handlePresetChange}
@@ -115,7 +115,7 @@ export function KanbanColSelect({
               key={col.id}
               type="button"
               onClick={() => toggleCol(col.id)}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 shadow-2xs ${
+              className={`px-3 py-1.5 rounded-xl text-xs font-medium border transition flex items-center gap-1.5 ${
                 isVisible
                   ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
                   : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100 opacity-60'
@@ -124,7 +124,7 @@ export function KanbanColSelect({
               {getColumnIcon(col.id)}
               <span>{col.title}</span>
               <span
-                className={`ml-1 px-1.5 py-0.2 rounded-full text-[10px] font-black ${
+                className={`ml-1 px-1.5 py-0.2 rounded-full text-[11px] font-semibold ${
                   isVisible
                     ? 'bg-white/20 text-white'
                     : 'bg-slate-200 text-slate-700'

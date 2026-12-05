@@ -36,7 +36,7 @@ export function KanbanCard({
 
   return (
     <div
-      className={`bg-white rounded-xl border border-slate-200/90 p-3.5 shadow-2xs hover:shadow-md transition group ${
+      className={`bg-white rounded-xl border border-slate-200/90 p-4 hover:shadow-md transition group ${
         isWide ? 'max-w-xl mx-auto' : ''
       }`}
     >
@@ -44,16 +44,16 @@ export function KanbanCard({
       <div className="flex items-center justify-between gap-2 mb-2">
         <div className="flex items-center gap-1">
           {app.external ? (
-            <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-purple-100 text-purple-700">
+            <span className="px-1.5 py-0.5 rounded text-[11px] font-medium bg-purple-100 text-purple-700">
               EXTERNE
             </span>
           ) : (
-            <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-blue-100 text-blue-700">
+            <span className="px-1.5 py-0.5 rounded text-[11px] font-medium bg-blue-100 text-blue-700">
               INTERNE
             </span>
           )}
           {app.applied_at && (
-            <span className="text-[10px] text-slate-400 font-medium">
+            <span className="text-[11px] text-slate-400 font-medium">
               Envoyé le {formatDate(app.applied_at)}
             </span>
           )}
@@ -75,7 +75,7 @@ export function KanbanCard({
       {/* Title & Company */}
       <div
         onClick={() => onEdit(app)}
-        className="font-bold text-slate-800 text-sm group-hover:text-blue-600 cursor-pointer line-clamp-2 leading-tight"
+        className="font-medium text-slate-800 text-sm group-hover:text-blue-600 cursor-pointer line-clamp-2 leading-tight"
       >
         {app.title}
       </div>
@@ -93,8 +93,8 @@ export function KanbanCard({
 
       {/* Interview alert if present */}
       {app.interview_at && (
-        <div className="mt-2.5 p-2 bg-amber-50/90 rounded-lg border border-amber-200 flex items-center justify-between gap-1.5">
-          <div className="flex items-center gap-1.5 text-[11px] font-bold text-amber-950">
+        <div className="mt-3 p-2 bg-amber-50/90 rounded-lg border border-amber-200 flex items-center justify-between gap-1.5">
+          <div className="flex items-center gap-1.5 text-[11px] font-medium text-amber-950">
             {app.interview_type === 'visio' ? (
               <Video className="w-3.5 h-3.5 text-blue-600 shrink-0" />
             ) : app.interview_type === 'presentiel' ? (
@@ -105,7 +105,7 @@ export function KanbanCard({
             <span>{formatDate(app.interview_at)}</span>
           </div>
           {countdown && (
-            <span className={`px-2 py-0.2 rounded-full text-[10px] ${countdown.cls}`}>
+            <span className={`px-2 py-0.2 rounded-full text-[11px] ${countdown.cls}`}>
               {countdown.label}
             </span>
           )}
@@ -113,9 +113,9 @@ export function KanbanCard({
       )}
 
       {/* Bottom Footer: Status Mover & Quick Schedule */}
-      <div className="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2">
+      <div className="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
         <div className="flex items-center gap-1.5">
-          <span className="text-[10px] font-bold text-slate-400 uppercase">Déplacer :</span>
+          <span className="text-[11px] font-medium text-slate-400">Déplacer :</span>
           <select
             value={app.status}
             onChange={handleMoveStatus}

@@ -16,7 +16,7 @@ export function Spinner({ className = 'w-6 h-6 text-blue-600', text }: { classNa
         />
       </svg>
       {text && <p className="mt-3 text-sm text-slate-500 font-medium">{text}</p>}
-      <span className="sr-only">Chargement en cours...</span>
+      <span className="sr-only">Chargement en cours…</span>
     </div>
   );
 }

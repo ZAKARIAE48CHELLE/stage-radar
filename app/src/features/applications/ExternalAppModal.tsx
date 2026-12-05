@@ -216,7 +216,7 @@ export function ExternalAppModal({ app, isOpen, onClose }: ExternalAppModalProps
 
         {/* Interview Section */}
         <div className="p-3 bg-amber-50/80 rounded-xl border border-amber-200/90 space-y-2">
-          <div className="font-bold text-amber-950 flex items-center gap-1.5">
+          <div className="font-medium text-amber-950 flex items-center gap-1.5">
             <Calendar className="w-4 h-4 text-amber-700 shrink-0" />
             <span>Planification d'entretien</span>
           </div>
@@ -228,7 +228,7 @@ export function ExternalAppModal({ app, isOpen, onClose }: ExternalAppModalProps
                 type="datetime-local"
                 value={interviewAt}
                 onChange={(e) => setInterviewAt(e.target.value)}
-                className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs"
+                className="w-full px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs"
               />
             </div>
 
@@ -237,7 +237,7 @@ export function ExternalAppModal({ app, isOpen, onClose }: ExternalAppModalProps
               <select
                 value={interviewType}
                 onChange={(e) => setInterviewType(e.target.value as 'visio' | 'presentiel' | 'telephone')}
-                className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs"
+                className="w-full px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs"
               >
                 <option value="visio">Visioconférence</option>
                 <option value="presentiel">Présentiel</option>
@@ -253,7 +253,7 @@ export function ExternalAppModal({ app, isOpen, onClose }: ExternalAppModalProps
               value={interviewNotes}
               onChange={(e) => setInterviewNotes(e.target.value)}
               placeholder="Lien Meet/Teams, contact RH..."
-              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs"
+              className="w-full px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs"
             />
           </div>
         </div>
@@ -296,7 +296,7 @@ export function ExternalAppModal({ app, isOpen, onClose }: ExternalAppModalProps
             <button
               type="submit"
               disabled={saveExternal.isPending}
-              className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold transition shadow-sm disabled:opacity-50"
+              className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-medium transition shadow-sm disabled:opacity-50"
             >
               {saveExternal.isPending ? 'Enregistrement...' : 'Enregistrer'}
             </button>

@@ -80,14 +80,14 @@ export function CareerSitesPage() {
     };
     const cls = map[cat] || 'bg-slate-100 text-slate-700 border-slate-200';
     return (
-      <span className={`px-2.5 py-0.5 rounded-full border text-[10px] font-bold ${cls}`}>
+      <span className={`px-3 py-0.5 rounded-full border text-[11px] font-medium ${cls}`}>
         {cat || 'Général'}
       </span>
     );
   }
 
   if (isLoading) {
-    return <Spinner className="w-8 h-8 text-blue-600" text="Chargement des sites carrières..." />;
+    return <Spinner className="w-8 h-8 text-blue-600" text="Chargement des sites carrières…" />;
   }
 
   if (error) {
@@ -105,7 +105,7 @@ export function CareerSitesPage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-black text-slate-900 tracking-tight">Sites carrières privés</h1>
+          <h1 className="text-2xl font-semibold text-slate-900 ">Sites carrières privés</h1>
           <p className="text-sm text-slate-500">
             Enregistrez vos portails RH d'entreprises pour consulter régulièrement leurs offres de stage non indexées.
           </p>
@@ -116,10 +116,10 @@ export function CareerSitesPage() {
             <button
               onClick={handleImportPresets}
               disabled={isImporting}
-              className="px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 transition shadow-2xs disabled:opacity-50 flex items-center gap-1.5"
+              className="px-4 py-2 rounded-xl text-xs font-semibold border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 transition disabled:opacity-50 flex items-center gap-1.5"
             >
               <Download className="w-3.5 h-3.5" />
-              <span>{isImporting ? 'Importation...' : 'Importer les portails recommandés'}</span>
+              <span>{isImporting ? 'Importation…' : 'Importer les portails recommandés'}</span>
             </button>
           )}
 
@@ -128,7 +128,7 @@ export function CareerSitesPage() {
               setSelectedSite(null);
               setIsModalOpen(true);
             }}
-            className="px-4 py-2 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white transition flex items-center gap-1.5 shadow-sm"
+            className="px-4 py-2 rounded-xl text-xs font-medium bg-blue-600 hover:bg-blue-700 text-white transition flex items-center gap-1.5 shadow-sm"
           >
             <Plus className="w-4 h-4" />
             <span>Ajouter un site</span>
@@ -144,7 +144,7 @@ export function CareerSitesPage() {
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Rechercher par entreprise, secteur..."
+            placeholder="Rechercher par entreprise, secteur…"
             className="w-full pl-9 pr-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20"
           />
         </div>
@@ -181,7 +181,7 @@ export function CareerSitesPage() {
           {filteredSites.map((site) => (
             <div
               key={site.id}
-              className="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs hover:shadow-md transition flex flex-col justify-between group"
+              className="bg-white rounded-2xl border border-slate-200 p-4 hover:shadow-md transition flex flex-col justify-between group"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-2">
@@ -198,7 +198,7 @@ export function CareerSitesPage() {
                   </button>
                 </div>
 
-                <h3 className="font-bold text-slate-900 text-sm">{site.name}</h3>
+                <h3 className="font-medium text-slate-900 text-sm">{site.name}</h3>
 
                 {site.notes && (
                   <p className="text-xs text-slate-500 mt-1 line-clamp-3 leading-relaxed">
@@ -216,7 +216,7 @@ export function CareerSitesPage() {
                   href={site.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-3 py-1.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-bold transition flex items-center gap-1 shadow-2xs shrink-0"
+                  className="px-3 py-1.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-medium transition flex items-center gap-1 shrink-0"
                 >
                   Visiter ↗
                 </a>

@@ -62,7 +62,7 @@ export function ApplicationsTable({
       {/* Top Header Controls */}
       <div className="px-4 py-3 bg-slate-50/60 border-b border-slate-200 flex items-center justify-between gap-3 text-sm">
         <div className="font-semibold text-slate-700 text-xs sm:text-sm">
-          <span className="text-blue-600 font-bold">{apps.length}</span> candidature{apps.length > 1 ? 's' : ''}
+          <span className="text-blue-600 font-medium">{apps.length}</span> candidature{apps.length > 1 ? 's' : ''}
         </div>
 
         <div className="flex items-center gap-1.5 text-xs text-slate-500">
@@ -86,16 +86,16 @@ export function ApplicationsTable({
           const countdown = interviewCountdown(app.interview_at);
 
           return (
-            <div key={app.app_id} className="p-3.5 space-y-2.5">
+            <div key={app.app_id} className="p-4 space-y-3">
               {/* Header: Type + Status */}
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-1.5">
                   {app.external ? (
-                    <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-purple-100 text-purple-700">
+                    <span className="px-1.5 py-0.5 rounded text-[11px] font-medium bg-purple-100 text-purple-700">
                       EXTERNE
                     </span>
                   ) : (
-                    <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-blue-100 text-blue-700">
+                    <span className="px-1.5 py-0.5 rounded text-[11px] font-medium bg-blue-100 text-blue-700">
                       INTERNE
                     </span>
                   )}
@@ -121,7 +121,7 @@ export function ApplicationsTable({
                     });
                   }}
                   disabled={updateStatus.isPending}
-                  className={`px-2.5 py-1 rounded-lg border font-bold text-xs focus:outline-none shadow-2xs ${
+                  className={`px-3 py-1 rounded-lg border font-medium text-xs focus:outline-none ${
                     STATUSES[app.status]?.cls || 'bg-slate-100 text-slate-700 border-slate-200'
                   }`}
                 >
@@ -138,7 +138,7 @@ export function ApplicationsTable({
                 onClick={() => onEdit(app)}
                 className="cursor-pointer active:text-blue-600 transition"
               >
-                <h3 className="font-bold text-slate-900 text-sm leading-snug line-clamp-2">
+                <h3 className="font-medium text-slate-900 text-sm leading-snug line-clamp-2">
                   {app.title}
                 </h3>
                 <div className="text-xs text-slate-500 font-medium mt-0.5">
@@ -153,7 +153,7 @@ export function ApplicationsTable({
                   onClick={() => onScheduleInterview(app)}
                   className="p-2 bg-amber-50 rounded-xl border border-amber-200/80 flex items-center justify-between text-xs cursor-pointer"
                 >
-                  <div className="flex items-center gap-1.5 font-bold text-amber-950 text-[11px]">
+                  <div className="flex items-center gap-1.5 font-medium text-amber-950 text-[11px]">
                     {app.interview_type === 'visio' ? (
                       <Video className="w-3.5 h-3.5 text-blue-600 shrink-0" />
                     ) : app.interview_type === 'presentiel' ? (
@@ -164,7 +164,7 @@ export function ApplicationsTable({
                     <span>Entretien : {formatDate(app.interview_at)}</span>
                   </div>
                   {countdown && (
-                    <span className={`px-2 py-0.2 rounded-full text-[10px] ${countdown.cls}`}>
+                    <span className={`px-2 py-0.2 rounded-full text-[11px] ${countdown.cls}`}>
                       {countdown.label}
                     </span>
                   )}
@@ -191,14 +191,14 @@ export function ApplicationsTable({
                       href={app.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="px-2.5 py-1 text-slate-500 border border-slate-200 rounded-lg hover:bg-slate-50 text-[11px] font-medium"
+                      className="px-3 py-1 text-slate-500 border border-slate-200 rounded-lg hover:bg-slate-50 text-[11px] font-medium"
                     >
                       Lien ↗
                     </a>
                   )}
                   <button
                     onClick={() => onEdit(app)}
-                    className="px-3 py-1 bg-slate-900 text-white rounded-lg text-[11px] font-bold"
+                    className="px-3 py-1 bg-slate-900 text-white rounded-lg text-[11px] font-medium"
                   >
                     Détails
                   </button>
@@ -213,13 +213,13 @@ export function ApplicationsTable({
       <div className="hidden sm:block overflow-x-auto">
         <table className="w-full text-left border-collapse">
           <thead>
-            <tr className="bg-slate-50 text-[11px] font-bold text-slate-400 uppercase tracking-wider border-b border-slate-200">
-              <th className="py-2.5 pl-4 pr-3">Type</th>
-              <th className="py-2.5 px-3">Poste & Entreprise</th>
-              <th className="py-2.5 px-3">Statut</th>
-              <th className="py-2.5 px-3 hidden sm:table-cell">Envoyée</th>
-              <th className="py-2.5 px-3">Entretien</th>
-              <th className="py-2.5 px-3 text-right pr-4">Actions</th>
+            <tr className="bg-slate-50 text-[11px] font-medium text-slate-400 border-b border-slate-200">
+              <th className="py-2 pl-4 pr-3">Type</th>
+              <th className="py-2 px-3">Poste & Entreprise</th>
+              <th className="py-2 px-3">Statut</th>
+              <th className="py-2 px-3 hidden sm:table-cell">Envoyée</th>
+              <th className="py-2 px-3">Entretien</th>
+              <th className="py-2 px-3 text-right pr-4">Actions</th>
             </tr>
           </thead>
           <tbody>
@@ -248,7 +248,7 @@ export function ApplicationsTable({
             <button
               onClick={() => handlePageChange(safePage - 1)}
               disabled={safePage === 1}
-              className="px-2.5 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
+              className="px-3 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
             >
               Précédent
             </button>
@@ -263,9 +263,9 @@ export function ApplicationsTable({
                     )}
                     <button
                       onClick={() => handlePageChange(p)}
-                      className={`w-7 h-7 text-xs rounded-lg font-bold transition ${
+                      className={`w-7 h-7 text-xs rounded-lg font-medium transition ${
                         p === safePage
-                          ? 'bg-blue-600 text-white shadow-xs'
+                          ? 'bg-blue-600 text-white'
                           : 'text-slate-600 hover:bg-slate-100'
                       }`}
                     >
@@ -278,7 +278,7 @@ export function ApplicationsTable({
             <button
               onClick={() => handlePageChange(safePage + 1)}
               disabled={safePage === totalPages}
-              className="px-2.5 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
+              className="px-3 py-1 text-xs rounded-lg border border-slate-200 bg-white font-medium text-slate-600 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-100 transition"
             >
               Suivant
             </button>

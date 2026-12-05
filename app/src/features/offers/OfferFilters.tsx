@@ -59,9 +59,9 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
     activeAdvancedCount > 0;
 
   return (
-    <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-3.5 sm:p-4 mb-4 sm:mb-6">
+    <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-4 mb-4 sm:mb-6">
       {/* Top Search & Mobile Toggle */}
-      <div className="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
+      <div className="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
         {/* Search */}
         <div className="relative flex-1">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
@@ -93,7 +93,7 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
             <SlidersHorizontal className="w-3.5 h-3.5 text-slate-500" />
             <span>Filtres avancés</span>
             {activeAdvancedCount > 0 && (
-              <span className="w-5 h-5 rounded-full bg-blue-600 text-white text-[10px] font-bold flex items-center justify-center">
+              <span className="w-5 h-5 rounded-full bg-blue-600 text-white text-[11px] font-medium flex items-center justify-center">
                 {activeAdvancedCount}
               </span>
             )}
@@ -103,7 +103,7 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
           {hasAnyFilter && (
             <button
               onClick={reset}
-              className="px-2.5 py-1.5 text-xs text-slate-500 hover:text-slate-800 font-medium"
+              className="px-3 py-1.5 text-xs text-slate-500 hover:text-slate-800 font-medium"
             >
               Effacer
             </button>
@@ -112,11 +112,11 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
       </div>
 
       {/* Quick Filter Pills (Always visible on mobile & desktop) */}
-      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 mt-2.5">
+      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 mt-3">
         <button
           type="button"
           onClick={() => update('fresh', !filters.fresh)}
-          className={`px-2.5 sm:px-3 py-1 rounded-lg text-xs font-semibold border transition flex items-center gap-1 ${
+          className={`px-3 sm:px-3 py-1 rounded-lg text-xs font-semibold border transition flex items-center gap-1 ${
             filters.fresh
               ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
               : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
@@ -129,7 +129,7 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
         <button
           type="button"
           onClick={() => update('pfe', !filters.pfe)}
-          className={`px-2.5 sm:px-3 py-1 rounded-lg text-xs font-semibold border transition flex items-center gap-1 ${
+          className={`px-3 sm:px-3 py-1 rounded-lg text-xs font-semibold border transition flex items-center gap-1 ${
             filters.pfe
               ? 'bg-purple-600 text-white border-purple-600 shadow-sm'
               : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
@@ -142,7 +142,7 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
         <button
           type="button"
           onClick={() => update('paid', !filters.paid)}
-          className={`px-2.5 sm:px-3 py-1 rounded-lg text-xs font-semibold border transition flex items-center gap-1 ${
+          className={`px-3 sm:px-3 py-1 rounded-lg text-xs font-semibold border transition flex items-center gap-1 ${
             filters.paid
               ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
               : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
@@ -163,7 +163,7 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
             onChange={(e) => update('minScore', Number(e.target.value))}
             className="w-20 accent-blue-600 cursor-pointer"
           />
-          <span className="text-xs font-bold text-slate-700 min-w-[2.5rem]">{filters.minScore}%</span>
+          <span className="text-xs font-medium text-slate-700 min-w-[2.5rem]">{filters.minScore}%</span>
         </div>
 
         <div className="hidden sm:flex items-center gap-1.5 ml-auto text-xs text-slate-500">
@@ -190,14 +190,14 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
 
       {/* Advanced Dropdowns (Expanded on desktop, toggleable on mobile) */}
       <div className={`mt-3 pt-3 border-t border-slate-100 ${mobileExpanded ? 'block' : 'hidden sm:block'}`}>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5 text-xs">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
           {/* City */}
           <div>
-            <label className="block sm:hidden text-[10px] font-bold text-slate-400 mb-0.5">Ville</label>
+            <label className="block sm:hidden text-[11px] font-medium text-slate-400 mb-0.5">Ville</label>
             <select
               value={filters.city}
               onChange={(e) => update('city', e.target.value)}
-              className="w-full px-2.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 font-medium"
+              className="w-full px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 font-medium"
             >
               <option value="">Toutes les villes</option>
               {CITIES.map((c) => (
@@ -210,11 +210,11 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
 
           {/* Modality */}
           <div>
-            <label className="block sm:hidden text-[10px] font-bold text-slate-400 mb-0.5">Modalité</label>
+            <label className="block sm:hidden text-[11px] font-medium text-slate-400 mb-0.5">Modalité</label>
             <select
               value={filters.modality}
               onChange={(e) => update('modality', e.target.value)}
-              className="w-full px-2.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 font-medium"
+              className="w-full px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 font-medium"
             >
               <option value="">Toutes modalités</option>
               <option value="Présentiel">Présentiel</option>
@@ -225,11 +225,11 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
 
           {/* Source */}
           <div>
-            <label className="block sm:hidden text-[10px] font-bold text-slate-400 mb-0.5">Source</label>
+            <label className="block sm:hidden text-[11px] font-medium text-slate-400 mb-0.5">Source</label>
             <select
               value={filters.source}
               onChange={(e) => update('source', e.target.value)}
-              className="w-full px-2.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 font-medium"
+              className="w-full px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 font-medium"
             >
               <option value="">Toutes les sources</option>
               {sources.map((s) => (
@@ -242,11 +242,11 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
 
           {/* Status */}
           <div>
-            <label className="block sm:hidden text-[10px] font-bold text-slate-400 mb-0.5">Statut</label>
+            <label className="block sm:hidden text-[11px] font-medium text-slate-400 mb-0.5">Statut</label>
             <select
               value={filters.status}
               onChange={(e) => update('status', e.target.value)}
-              className="w-full px-2.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 font-medium"
+              className="w-full px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 font-medium"
             >
               <option value="">Tous statuts</option>
               <option value="none">Non postulé</option>
@@ -279,7 +279,7 @@ export function OfferFilters({ filters, onChange, sources }: OfferFiltersProps) 
             <select
               value={filters.sort}
               onChange={(e) => update('sort', e.target.value as 'score' | 'date')}
-              className="px-2.5 py-1 bg-slate-50 border border-slate-200 rounded-lg text-xs font-semibold"
+              className="px-3 py-1 bg-slate-50 border border-slate-200 rounded-lg text-xs font-semibold"
             >
               <option value="score">Score match</option>
               <option value="date">Date</option>

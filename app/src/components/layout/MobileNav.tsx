@@ -20,7 +20,7 @@ export function MobileNav() {
   }
 
   return (
-    <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-lg border-t border-slate-200 px-2 py-1.5 shadow-[0_-4px_12px_rgba(0,0,0,0.05)] safe-bottom">
+    <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-lg border-t border-slate-200 px-2 py-1.5 safe-bottom">
       <nav className="flex items-center justify-around">
         {navItems.map((item) => {
           const Icon = item.icon;
@@ -29,9 +29,9 @@ export function MobileNav() {
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
-                `flex flex-col items-center justify-center py-1 px-2.5 rounded-xl transition text-[11px] font-bold ${
+                `flex flex-col items-center justify-center py-1 px-3 rounded-xl transition text-[11px] font-medium ${
                   isActive
-                    ? 'text-blue-600 font-black'
+                    ? 'text-blue-600 font-semibold'
                     : 'text-slate-500 hover:text-slate-800'
                 }`
               }

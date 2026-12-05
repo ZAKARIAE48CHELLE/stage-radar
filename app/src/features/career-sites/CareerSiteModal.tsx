@@ -151,7 +151,7 @@ export function CareerSiteModal({ site, isOpen, onClose }: CareerSiteModalProps)
             <button
               type="submit"
               disabled={saveMutation.isPending}
-              className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold transition shadow-sm disabled:opacity-50"
+              className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-medium transition shadow-sm disabled:opacity-50"
             >
               {saveMutation.isPending ? 'Enregistrement...' : 'Enregistrer'}
             </button>

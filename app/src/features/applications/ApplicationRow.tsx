@@ -31,23 +31,23 @@ export function ApplicationRow({ app, onEdit, onScheduleInterview }: Application
   return (
     <tr className="hover:bg-slate-50/80 transition-colors border-b border-slate-100 last:border-b-0 text-xs">
       {/* Type badge */}
-      <td className="py-3.5 pl-4 pr-3 align-middle whitespace-nowrap">
+      <td className="py-4 pl-4 pr-3 align-middle whitespace-nowrap">
         {app.external ? (
-          <span className="px-2 py-0.5 rounded-md font-bold text-[10px] bg-purple-100 text-purple-700">
+          <span className="px-2 py-0.5 rounded-md font-medium text-[11px] bg-purple-100 text-purple-700">
             EXTERNE
           </span>
         ) : (
-          <span className="px-2 py-0.5 rounded-md font-bold text-[10px] bg-blue-100 text-blue-700">
+          <span className="px-2 py-0.5 rounded-md font-medium text-[11px] bg-blue-100 text-blue-700">
             INTERNE
           </span>
         )}
       </td>
 
       {/* Title & Company */}
-      <td className="py-3.5 px-3 align-middle max-w-xs">
+      <td className="py-4 px-3 align-middle max-w-xs">
         <div
           onClick={() => onEdit(app)}
-          className="font-bold text-slate-800 hover:text-blue-600 cursor-pointer truncate text-sm"
+          className="font-medium text-slate-800 hover:text-blue-600 cursor-pointer truncate text-sm"
           title={app.title}
         >
           {app.title}
@@ -64,12 +64,12 @@ export function ApplicationRow({ app, onEdit, onScheduleInterview }: Application
       </td>
 
       {/* In-place Status Select */}
-      <td className="py-3.5 px-3 align-middle whitespace-nowrap">
+      <td className="py-4 px-3 align-middle whitespace-nowrap">
         <select
           value={app.status}
           onChange={handleStatusChange}
           disabled={updateStatus.isPending}
-          className={`px-2.5 py-1 rounded-lg border font-bold text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/20 shadow-2xs ${
+          className={`px-3 py-1 rounded-lg border font-medium text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/20 ${
             STATUSES[app.status]?.cls || 'bg-slate-100 text-slate-700 border-slate-200'
           }`}
         >
@@ -82,19 +82,19 @@ export function ApplicationRow({ app, onEdit, onScheduleInterview }: Application
       </td>
 
       {/* Applied At */}
-      <td className="py-3.5 px-3 align-middle text-slate-500 whitespace-nowrap hidden sm:table-cell">
+      <td className="py-4 px-3 align-middle text-slate-500 whitespace-nowrap hidden sm:table-cell">
         {formatDate(app.applied_at || app.ext_date)}
       </td>
 
       {/* Interview & Countdown */}
-      <td className="py-3.5 px-3 align-middle whitespace-nowrap">
+      <td className="py-4 px-3 align-middle whitespace-nowrap">
         {app.interview_at ? (
           <div className="flex items-center gap-1.5">
             <button
               onClick={() => onScheduleInterview(app)}
               className="text-left group cursor-pointer"
             >
-              <div className="font-bold text-slate-800 text-[11px] group-hover:text-blue-600 flex items-center gap-1.5">
+              <div className="font-medium text-slate-800 text-[11px] group-hover:text-blue-600 flex items-center gap-1.5">
                 {app.interview_type === 'visio' ? (
                   <Video className="w-3.5 h-3.5 text-blue-600 shrink-0" />
                 ) : app.interview_type === 'presentiel' ? (
@@ -105,7 +105,7 @@ export function ApplicationRow({ app, onEdit, onScheduleInterview }: Application
                 <span>{formatDate(app.interview_at)}</span>
               </div>
               {countdown && (
-                <span className={`inline-block px-1.5 py-0.2 rounded text-[10px] ${countdown.cls} mt-0.5`}>
+                <span className={`inline-block px-1.5 py-0.2 rounded text-[11px] ${countdown.cls} mt-0.5`}>
                   {countdown.label}
                 </span>
               )}
@@ -122,7 +122,7 @@ export function ApplicationRow({ app, onEdit, onScheduleInterview }: Application
       </td>
 
       {/* Actions */}
-      <td className="py-3.5 px-3 align-middle text-right pr-4 whitespace-nowrap">
+      <td className="py-4 px-3 align-middle text-right pr-4 whitespace-nowrap">
         <div className="flex items-center justify-end gap-1.5">
           {app.url && (
             <a

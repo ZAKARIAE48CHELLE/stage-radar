@@ -157,7 +157,7 @@ export function OffersPage() {
   }, [offers, filters]);
 
   if (isLoading) {
-    return <Spinner className="w-8 h-8 text-blue-600" text="Chargement des offres en cours..." />;
+    return <Spinner className="w-8 h-8 text-blue-600" text="Chargement des offres en cours…" />;
   }
 
   if (error) {
@@ -171,25 +171,25 @@ export function OffersPage() {
   }
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 sm:space-y-8">
       {/* Title & header with View Mode Switcher */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-black text-slate-900 tracking-tight">Offres de stage</h1>
+          <h1 className="text-2xl font-semibold text-slate-900 tracking-[-0.01em] ">Offres de stage</h1>
           <p className="text-sm text-slate-500">
-            Stages ciblés au Maroc, scorés en temps réel selon vos compétences et vos axes de recherche.
+            Stages et PFE au Maroc, classés selon vos compétences et vos axes
           </p>
         </div>
 
         {/* View Mode Toggle: Cards (Default) vs Table */}
         {canCards && canTable && (
-          <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl self-start sm:self-auto shadow-2xs">
+          <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl self-start sm:self-auto">
             <button
               type="button"
               onClick={() => handleViewModeChange('cards')}
-              className={`px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5 ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-medium transition flex items-center gap-1.5 ${
                 activeViewMode === 'cards'
-                  ? 'bg-white text-slate-900 shadow-2xs'
+                  ? 'bg-white text-slate-900'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
@@ -199,9 +199,9 @@ export function OffersPage() {
             <button
               type="button"
               onClick={() => handleViewModeChange('table')}
-              className={`px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5 ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-medium transition flex items-center gap-1.5 ${
                 activeViewMode === 'table'
-                  ? 'bg-white text-slate-900 shadow-2xs'
+                  ? 'bg-white text-slate-900'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >

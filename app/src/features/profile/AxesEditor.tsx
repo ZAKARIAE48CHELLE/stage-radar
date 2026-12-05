@@ -60,11 +60,11 @@ export function AxesEditor({
   }
 
   return (
-    <div className="bg-white rounded-3xl border border-slate-200 p-6 space-y-4">
+    <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-4">
       {/* Header and template picker */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-slate-100 pb-4">
         <div>
-          <h2 className="text-base font-bold text-slate-900">Domaine & axes de compétences</h2>
+          <h2 className="text-base font-medium text-slate-900">Domaine & axes de compétences</h2>
           <p className="text-xs text-slate-500 mt-0.5">
             Chaque axe possède un poids et des mots-clés cherchés dans les offres. Mots-clés séparés par des virgules.
           </p>
@@ -107,7 +107,7 @@ export function AxesEditor({
             >
               <div className="flex flex-col sm:flex-row gap-3 sm:items-center">
                 <span
-                  className="w-3.5 h-3.5 rounded-full shrink-0 shadow-2xs"
+                  className="w-3.5 h-3.5 rounded-full shrink-0"
                   style={{ backgroundColor: AXIS_COLORS[i % AXIS_COLORS.length] }}
                 />
 
@@ -117,7 +117,7 @@ export function AxesEditor({
                   onChange={(e) => handleLabelChange(i, e.target.value)}
                   maxLength={60}
                   placeholder="Nom de l'axe (ex: IA générative)"
-                  className="w-full sm:flex-1 px-3 py-1.5 rounded-xl border border-slate-200 bg-white font-bold text-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+                  className="w-full sm:flex-1 px-3 py-1.5 rounded-xl border border-slate-200 bg-white font-medium text-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/20"
                 />
 
                 <div className="flex items-center gap-2 sm:w-64 text-xs font-semibold text-slate-600">
@@ -131,7 +131,7 @@ export function AxesEditor({
                     onChange={(e) => handleWeightChange(i, Number(e.target.value))}
                     className="flex-1 accent-blue-600 cursor-pointer"
                   />
-                  <span className="w-8 text-right font-bold text-slate-800">{axis.weight}</span>
+                  <span className="w-8 text-right font-medium text-slate-800">{axis.weight}</span>
                 </div>
 
                 <button

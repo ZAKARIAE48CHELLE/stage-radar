@@ -53,14 +53,14 @@ export function CvUpload({ userId, cvPath }: CvUploadProps) {
   }
 
   return (
-    <div className="bg-white rounded-3xl border border-slate-200 p-6 space-y-3">
-      <h2 className="text-base font-bold text-slate-900">Curriculum Vitae (CV)</h2>
+    <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3">
+      <h2 className="text-base font-medium text-slate-900">Curriculum Vitae (CV)</h2>
       <p className="text-xs text-slate-500">
         Format PDF uniquement, 5 Mo maximum. Stocké de manière sécurisée et privée : vous seul pouvez y accéder.
       </p>
 
       {errorMsg && (
-        <div className="p-2.5 bg-rose-50 border border-rose-200 text-rose-700 text-xs rounded-xl">
+        <div className="p-3 bg-rose-50 border border-rose-200 text-rose-700 text-xs rounded-xl">
           {errorMsg}
         </div>
       )}
@@ -68,9 +68,9 @@ export function CvUpload({ userId, cvPath }: CvUploadProps) {
       <div className="flex flex-wrap items-center gap-3 pt-1">
         <span className="text-xs font-semibold text-slate-700">
           {uploadMutation.isPending ? (
-            <span className="text-blue-600 animate-pulse">Envoi en cours...</span>
+            <span className="text-blue-600">Envoi en cours…</span>
           ) : cvPath ? (
-            <span className="inline-flex items-center gap-1 text-emerald-700 font-bold">
+            <span className="inline-flex items-center gap-1 text-emerald-700 font-medium">
               <Check className="w-3.5 h-3.5" />
               <span>CV enregistré</span>
             </span>
@@ -79,7 +79,7 @@ export function CvUpload({ userId, cvPath }: CvUploadProps) {
           )}
         </span>
 
-        <label className="px-3.5 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold transition cursor-pointer shadow-2xs">
+        <label className="px-4 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold transition cursor-pointer">
           Choisir un PDF
           <input
             ref={fileInputRef}
