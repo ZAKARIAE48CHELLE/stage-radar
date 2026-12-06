@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:34:49+00:00",
+ "generated_at": "2026-12-06T15:37:21+00:00",
  "profile": {
   "name": "Zakariae Chelle",
   "headline": "Élève Ingénieur IA & Data | EMSI Tanger",
@@ -28,23 +28,23 @@
   }
  },
  "stats": {
-  "stored": 1986,
+  "stored": 1997,
   "by_source": {
    "stagiaires.ma": 50,
    "dreamjob.ma": 1
   },
   "kept": 51,
-  "new_this_run": 16,
+  "new_this_run": 11,
   "filter_reasons": {
-   "removed from site": 385,
-   "not an internship": 35,
-   "not data/AI": 1114,
-   "too few skill keywords": 94,
-   "title excluded": 267,
-   "too old": 7,
-   "ok": 59,
-   "expired": 25,
-   "duplicate": 8
+   "removed from site": 436,
+   "not an internship": 36,
+   "not data/AI": 1097,
+   "too few skill keywords": 92,
+   "title excluded": 248,
+   "too old": 6,
+   "ok": 60,
+   "expired": 22,
+   "duplicate": 9
   }
  },
  "offers": [
@@ -1419,6 +1419,12 @@
    "is_pfe": true,
    "first_seen": "2026-12-05",
    "new_today": true,
+   "also_on": [
+    {
+     "source": "stagiaires.ma",
+     "url": "https://www.stagiaires.ma/stage-emploi-maroc/8584-pfe-finance-2027"
+    }
+   ],
    "id": 39
   },
   {
