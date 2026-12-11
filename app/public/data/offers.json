@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:35:37+00:00",
+ "generated_at": "2026-12-11T23:24:38+00:00",
  "profile": {
   "name": "Zakariae Chelle",
   "headline": "Élève Ingénieur IA & Data | EMSI Tanger",
@@ -28,21 +28,21 @@
   }
  },
  "stats": {
-  "stored": 2118,
+  "stored": 2144,
   "by_source": {
-   "stagiaires.ma": 58
+   "stagiaires.ma": 60
   },
-  "kept": 58,
-  "new_this_run": 22,
+  "kept": 60,
+  "new_this_run": 26,
   "filter_reasons": {
-   "removed from site": 521,
+   "removed from site": 536,
    "not an internship": 38,
-   "not data/AI": 1132,
+   "not data/AI": 1136,
    "too few skill keywords": 102,
-   "title excluded": 235,
-   "too old": 5,
-   "expired": 16,
-   "ok": 69,
+   "title excluded": 240,
+   "too old": 4,
+   "expired": 17,
+   "ok": 71,
    "duplicate": 11
   }
  },
@@ -208,7 +208,7 @@
    "score": 93,
    "is_pfe": true,
    "first_seen": "2026-12-09",
-   "new_today": true,
+   "new_today": false,
    "also_on": [
     {
      "source": "stagiaires.ma",
@@ -249,7 +249,7 @@
    "score": 92,
    "is_pfe": true,
    "first_seen": "2026-12-10",
-   "new_today": true,
+   "new_today": false,
    "id": 5
   },
   {
@@ -407,6 +407,42 @@
    "id": 9
   },
   {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8727-stagiaire-qa-testeur-llm-validateur-de-modeles-d-ia-h-f",
+   "source": "stagiaires.ma",
+   "title": "Stagiaire QA Testeur LLM / Validateur de Modèles d'IA (H/F)",
+   "company": "Agh. Data Agency Holding SA",
+   "city": "Fès",
+   "modality": "Télétravail",
+   "date_posted": "2026-12-11",
+   "valid_through": "2027-01-10",
+   "employment_type": "INTERN",
+   "description": "AGH Data Agency Holding SA recrute un(e) stagiaire QA Testeur LLM / Validateur de Modèles d'IA. Stage de 1 à 3 mois, 100% télétravail, temps plein. Missions : tester et évaluer les performances des LLM, vérifier la pertinence des réponses, réaliser des tests de prompts, détecter hallucinations et failles de sécurité, valider les intégrations IA. Compétences requises : Python obligatoire, familiarité avec les LLM, connaissances en IA, NLP et Prompt Engineering, expérience d'au moins 3 mois en IA ou data science. Diplômé(e) en IA, Data Science, Informatique ou Qualité Logicielle. Étudiants en formation non acceptés.\nOffre de Stage – QA Testeur LLM / Validateur de Modèles d'IA (H/F)\nAGH Data Agency Holding SA recrute un(e) stagiaire QA Testeur LLM / Validateur de Modèles d'IA, diplômé(e) en Intelligence Artificielle, Data Science, Informatique ou Qualité Logicielle.\nInformations sur le stage\nDurée :\n1 à 3 mois\nMode :\n100 % télétravail\nDisponibilité :\nTemps plein obligatoire\nVos missions\nTester et évaluer les performances des modèles LLM\nVérifier la pertinence, l'exactitude et la cohérence des réponses de l'IA\nRéaliser des tests de prompts (Prompt Testing)\nDétecter et documenter les hallucinations, bugs et failles de sécurité\nValider les intégrations IA (RAG, agents conversationnels)\nParticiper à l'amélioration continue des systèmes d'IA\nCompétences techniques requises\nBonne maîtrise de Python (obligatoire)\nExpérience ou familiarité avec les LLM\nConnaissances en IA, NLP et Prompt Engineering\nExpérience professionnelle ou projet technique d'au moins 3 mois dans un domaine lié à l'IA, la Data Science ou au développement logiciel\nProfil recherché\nDiplômé(e) en IA, Data Science, Ingénierie Informatique ou Qualité Logicielle\nLes étudiants actuellement en formation ne sont pas ac",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/02/11083223/Agh_Data_Agency_Holding_SA.png",
+   "axis_hits": {
+    "genai": 7,
+    "bigdata": 1,
+    "fullstack": 1,
+    "cvsec": 0
+   },
+   "keywords": [
+    "intelligence artificielle",
+    "llm",
+    "nlp",
+    "openai",
+    "prompt engineering",
+    "rag",
+    "data science",
+    "apis"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 3,
+   "score": 89,
+   "is_pfe": false,
+   "first_seen": "2026-12-11",
+   "new_today": true,
+   "id": 10
+  },
+  {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8349-stagiaire-pfe-infrastructure-it-cloud-transformation-digitale-h-f",
    "source": "stagiaires.ma",
    "title": "Stagiaire PFE – Infrastructure IT, Cloud & Transformation Digitale (H/F)",
@@ -443,7 +479,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 10
+   "id": 11
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8303-stage-pfe-ingenierie-en-intelligence-artificielle-automatisation-intelligente",
@@ -477,7 +513,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-27",
    "new_today": false,
-   "id": 11
+   "id": 12
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8101-offre-de-stage-en-prompt-engineer-ia-marrakech",
@@ -515,7 +551,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 12
+   "id": 13
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8133-delivery-ai-engineering-intern",
@@ -560,7 +596,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-21",
    "new_today": false,
-   "id": 13
+   "id": 14
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8335-stage-pfe-ai-engineer-possibilite-d-embauche",
@@ -595,7 +631,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 14
+   "id": 15
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8205-stage-pfe-ingenieur-genie-informatique-data-ai",
@@ -634,7 +670,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-24",
    "new_today": false,
-   "id": 15
+   "id": 16
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8235-pfe-projet-2027",
@@ -675,7 +711,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8661-pfe-projet-2027"
     }
    ],
-   "id": 16
+   "id": 17
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8650-stage-pfe-plateforme-d-automatisation-de-la-qualite-et-de-la-conformite-basee-sur-l-ia",
@@ -708,7 +744,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-09",
    "new_today": false,
-   "id": 17
+   "id": 18
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8036-offre-de-stage-pfe-genie-informatique-intelligence-artificielle-data-h-f",
@@ -748,7 +784,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8072-offre-de-stage-pfe-genie-informatique-intelligence-artificielle-data-h-f"
     }
    ],
-   "id": 18
+   "id": 19
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8017-stagiaires-pfe-telecoms-reseaux-it",
@@ -792,7 +828,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8053-stagiaires-pfe-telecoms-reseaux-it"
     }
    ],
-   "id": 19
+   "id": 20
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8257-stage-pfe-digital-transformation-dtx-tanger",
@@ -826,7 +862,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 20
+   "id": 21
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8247-pfe-dtx-2027-stage-de-fin-d-etudes-en-transformation-digitale",
@@ -860,7 +896,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 21
+   "id": 22
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8625-stage-integration-systeme-automatisation-par-ia-h-f",
@@ -893,7 +929,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-08",
    "new_today": false,
-   "id": 22
+   "id": 23
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8227-stages-pfe-2027-profils-ingenieurs",
@@ -932,7 +968,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8186-stages-pfe-2027-profils-ingenieurs"
     }
    ],
-   "id": 23
+   "id": 24
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8624-stage-en-developpement-full-stack-devops",
@@ -965,7 +1001,39 @@
    "is_pfe": false,
    "first_seen": "2026-12-08",
    "new_today": false,
-   "id": 24
+   "id": 25
+  },
+  {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8714-r-d-automotive-engineering-intern-final-year-project-pfe",
+   "source": "stagiaires.ma",
+   "title": "R&D Automotive Engineering Intern – Final Year Project (PFE)",
+   "company": "IAV Morocco",
+   "city": "Casablanca",
+   "modality": "",
+   "date_posted": "2026-12-11",
+   "valid_through": "2027-01-10",
+   "employment_type": "INTERN",
+   "description": "Stage de fin d'études (PFE) en R&D automobile à Casablanca chez IAV Morocco, début février 2027, durée 4 à 6 mois. Projets en systèmes embarqués, IA, ADAS, validation automobile, cybersécurité, électrification et véhicules connectés. Idéal pour étudiants en dernière année d'ingénierie ou master (informatique, électronique, mécatronique, IA, télécoms). Compétences appréciées : Python, C/C++, MATLAB/Simulink, CANoe, ISO 26262, MIL/SIL/HIL. Mentorat et environnement international.\n🚗 R&D Automotive Engineering Intern – Final Year Project (PFE) (M/F)\n📍\nCasablanca, Maroc\n| 📅\nDate de début : février 2027\n| ⏳\nDurée : 4 à 6 mois\nÀ propos du stage\nDans le cadre de nos\nactivités de Recherche & Développement en mobilité intelligente et véhicules électriques\n, nous proposons plusieurs\nopportunités de stage de fin d'études (PFE)\npour des étudiants en ingénierie passionnés par les technologies automobiles et l'innovation.\nVous rejoindrez une équipe d'ingénierie multidisciplinaire et contribuerez à la conception, au développement, à la simulation, à la validation et à l'automatisation de solutions de pointe pour la prochaine génération de véhicules. Les sujets peuvent inclure les\nsystèmes embarqués, l'intelligence artificielle, les ADAS (systèmes avancés d'aide à la conduite), la validation automobile, la cybersécurité, l'électrification et les technologies de véhicules connectés\n.\nResponsabilités principales\nSelon le projet sélectionné, vous pourrez :\nParticiper au développement et à la validation de fonctionnalités automobiles avancées (ADAS, AEB, aide au stationnement, HMI, eCall, services connectés, etc.)\nConcevoir des modèles de simulation et réaliser des études de performance sur des systèmes embarqués ou électrifiés\nDévelopper des outils d'automatisation pour les tests, la valid",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/12/11154814/iav_morocco_logo.jpg",
+   "axis_hits": {
+    "genai": 2,
+    "bigdata": 0,
+    "fullstack": 1,
+    "cvsec": 1
+   },
+   "keywords": [
+    "intelligence artificielle",
+    "llms",
+    "automatisation",
+    "cybersecurite"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 8,
+   "score": 68,
+   "is_pfe": true,
+   "first_seen": "2026-12-11",
+   "new_today": true,
+   "id": 26
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8436-stagiaire-ai-engineer",
@@ -997,7 +1065,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-09",
    "new_today": false,
-   "id": 25
+   "id": 27
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8350-stagiaire-pfe-supply-chain-h-f",
@@ -1035,7 +1103,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8347-stagiaire-pfe-supply-chain-h-f"
     }
    ],
-   "id": 26
+   "id": 28
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8264-offre-de-stage-ia-data-developpement-d-application",
@@ -1067,7 +1135,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-26",
    "new_today": false,
-   "id": 27
+   "id": 29
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8226-stage-pfe-data-h-f",
@@ -1100,7 +1168,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 28
+   "id": 30
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8494-stage-pfe-bac-2-a-bac-5-architecte-reseaux-telecom",
@@ -1131,7 +1199,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
-   "id": 29
+   "id": 31
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8491-stage-pfe-architecte-reseaux-telecom-bac-2-a-bac-5",
@@ -1162,7 +1230,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
-   "id": 30
+   "id": 32
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8016-maxevo-stagiaire-chef-de-projet-digital-e-commerce-transformation-it-h-f",
@@ -1193,7 +1261,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-17",
    "new_today": false,
-   "id": 31
+   "id": 33
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8399-stage-pfe-en-informatique-developpement-ia",
@@ -1223,7 +1291,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-30",
    "new_today": false,
-   "id": 32
+   "id": 34
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8202-pfe-pmex-2027",
@@ -1253,7 +1321,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-24",
    "new_today": false,
-   "id": 33
+   "id": 35
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7966-stage-securite-ia-et-ingenierie-de-la-confiance",
@@ -1285,7 +1353,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 34
+   "id": 36
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8049-securisation-et-automatisation-des-infrastructures-it-windows-linux-bases-de-donnees-et-solutions-itsm-grace-a-l-ia",
@@ -1316,7 +1384,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-18",
    "new_today": false,
-   "id": 35
+   "id": 37
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8199-stage-developpeur-informatique-ia-vibe-coding-h-f",
@@ -1347,7 +1415,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 36
+   "id": 38
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8117-stage-pfe-en-developpement-infrastructure-applicatif-f-h",
@@ -1379,7 +1447,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 37
+   "id": 39
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8110-stage-pfe-si",
@@ -1411,7 +1479,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 38
+   "id": 40
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7964-stage-pre-embauche-python-intelligence-artificielle-developpement-web-h-f",
@@ -1447,7 +1515,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/7938-stage-pre-embauche-python-intelligence-artificielle-developpement-web-h-f"
     }
    ],
-   "id": 39
+   "id": 41
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8617-devops-process-engineer-intern",
@@ -1479,7 +1547,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-08",
    "new_today": false,
-   "id": 40
+   "id": 42
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8252-developpeur-full-stack-junior",
@@ -1510,7 +1578,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 41
+   "id": 43
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7973-stage-data-engineering-ai-infrastructure-optimization-des-systemes",
@@ -1542,7 +1610,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 42
+   "id": 44
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8364-stagiaire-pfe-business-intelligence-h-f",
@@ -1573,7 +1641,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 43
+   "id": 45
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8351-stagiaire-pfe-systemes-embarques-automobile-ia-h-f",
@@ -1604,7 +1672,37 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 44
+   "id": 46
+  },
+  {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8730-stage-en-consultance-scientifique-locuteur-espagnol",
+   "source": "stagiaires.ma",
+   "title": "Stage en Consultance Scientifique - Locuteur Espagnol",
+   "company": "Leyton",
+   "city": "Casablanca",
+   "modality": "Sur site",
+   "date_posted": "2026-12-11",
+   "valid_through": "2027-01-10",
+   "employment_type": "INTERN",
+   "description": "Leyton, cabinet de conseil international, recherche un stagiaire en consultance scientifique locuteur espagnol pour son bureau de Casablanca. Vous participerez à l'analyse technique de projets de R&D, à l'identification de financements publics et à l'accompagnement des clients. Profil : étudiant en dernière année d'ingénierie ou spécialité scientifique, bon niveau d'espagnol, compétences rédactionnelles. Stage de fin d'études de 6 mois, rémunéré, en présentiel.\nÀ propos de nous\nLeyton est un cabinet de conseil international dédié à l'amélioration de la performance économique, sociale et environnementale des organisations.\nNos consultants et experts techniques accompagnent nos clients dans le financement et la valorisation de leurs projets de recherche, développement et innovation (R&D), dans des domaines tels que l'intelligence artificielle, la cybersécurité, le cloud computing et l'ingénierie industrielle.\nAu sein de Leyton Maroc, nous recherchons des étudiants talentueux et passionnés par l'innovation pour rejoindre notre équipe de conseil spécialisée sur le marché espagnol.\n🤝 Vos futures missions\nSous la supervision de nos consultants, vous participerez à :\nL'analyse technique et scientifique des projets de R&D de nos clients.\nL'identification des opportunités de financement public de l'innovation.\nL'élaboration de la documentation justificative à caractère technique et financier.\nLa recherche technologique et l'analyse des tendances du marché.\nLe suivi des projets et l'accompagnement de nos clients.\n🎯 Profil recherché\nÉtudiant en dernière année d'ingénierie informatique, industrielle ou autre spécialité scientifique ou technologique.\nBonne maîtrise de l'espagnol, à l'oral comme à l'écrit.\nBonnes compétences rédactionnelles, de synthèse et d'analyse.\nIntérêt pour la ",
+   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2024/04/16121710/leyton.png",
+   "axis_hits": {
+    "genai": 1,
+    "bigdata": 0,
+    "fullstack": 0,
+    "cvsec": 1
+   },
+   "keywords": [
+    "intelligence artificielle",
+    "cybersecurite"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 8,
+   "score": 58,
+   "is_pfe": true,
+   "first_seen": "2026-12-11",
+   "new_today": true,
+   "id": 47
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8557-pfe-finance-2027",
@@ -1640,7 +1738,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8584-pfe-finance-2027"
     }
    ],
-   "id": 45
+   "id": 48
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8495-stage-pfe-modeles-decisionnels-bases-sur-l-ia",
@@ -1670,7 +1768,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
-   "id": 46
+   "id": 49
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8312-stagiaire-pfe-gateway-ia-avec-modules-dlp-h-f",
@@ -1700,7 +1798,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-27",
    "new_today": false,
-   "id": 47
+   "id": 50
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8244-ingenieur-verification-des-systemes-embarques-stage",
@@ -1730,7 +1828,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 48
+   "id": 51
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8228-embedded-systems-verification-engineer-intern",
@@ -1760,7 +1858,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 49
+   "id": 52
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7859-campagne-de-recrutement-stagiaires-2027",
@@ -1790,37 +1888,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-11",
    "new_today": false,
-   "id": 50
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/7815-campagne-de-recrutement-stagiaires-2027",
-   "source": "stagiaires.ma",
-   "title": "Campagne de recrutement Stagiaires 2027",
-   "company": "AXA Services Maroc",
-   "city": "Salé",
-   "modality": "",
-   "date_posted": "2026-11-10",
-   "valid_through": "2026-12-10",
-   "employment_type": "INTERN",
-   "description": "AXA Services Maroc lance sa campagne de recrutement de stagiaires 2027. Rejoignez une équipe dynamique et intervenez sur des projets innovants dans les domaines de l'IT, de l'Intelligence Artificielle, de la gestion de projet et de la Data. Une expérience enrichissante pour les jeunes talents souhaitant mettre leurs compétences en pratique. Postulez dès maintenant pour relever de nouveaux défis !\nRejoignez AXA Services Maroc\nAXA Services Maroc lance sa campagne de recrutement de stagiaires pour l'année 2027. Nous offrons une opportunité unique aux jeunes talents de mettre leurs compétences en pratique au sein d'un environnement professionnel stimulant et innovant.\nDomaines concernés :\nIT et Développement\nIntelligence Artificielle\nGestion de projet\nData Science et Analyse\nProfil recherché :\nÉtudiants motivés souhaitant relever des défis techniques.\nCuriosité intellectuelle et esprit d'équipe.\nDésir d'apprendre et de contribuer à des projets à forte valeur ajoutée.\nVous souhaitez booster votre carrière ? Postulez dès maintenant via notre plateforme.",
-   "logo": "https://uploads.stagiaires.ma/logos/2026/07/02174707/AXA.png",
-   "axis_hits": {
-    "genai": 1,
-    "bigdata": 1,
-    "fullstack": 0,
-    "cvsec": 0
-   },
-   "keywords": [
-    "intelligence artificielle",
-    "data science"
-   ],
-   "domain": "IA Agentique & GenAI",
-   "bonus": 0,
-   "score": 58,
-   "is_pfe": false,
-   "first_seen": "2026-11-10",
-   "new_today": false,
-   "id": 51
+   "id": 53
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8367-stage-data-scientist-environnemental-cyclones-tropicaux",
@@ -1856,7 +1924,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8391-stage-data-scientist-environnemental-cyclones-tropicaux"
     }
    ],
-   "id": 52
+   "id": 54
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8681-stage-pfe-controle-de-gestion-sociale",
@@ -1885,8 +1953,8 @@
    "score": 55,
    "is_pfe": true,
    "first_seen": "2026-12-10",
-   "new_today": true,
-   "id": 53
+   "new_today": false,
+   "id": 55
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7916-stage-pfe",
@@ -1917,7 +1985,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-13",
    "new_today": false,
-   "id": 54
+   "id": 56
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7892-stage-pfe-eqdom",
@@ -1948,7 +2016,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-12",
    "new_today": false,
-   "id": 55
+   "id": 57
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8291-stage-integration-d-une-gestion-de-licence-et-des-metriques-associees-au-securyzr-server",
@@ -1979,7 +2047,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-26",
    "new_today": false,
-   "id": 56
+   "id": 58
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8266-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr",
@@ -2016,7 +2084,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8321-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr"
     }
    ],
-   "id": 57
+   "id": 59
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/7924-stage-pfe-2026-it-software-engineering-qa-cybersecurite-data-ia",
@@ -2045,7 +2113,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-15",
    "new_today": false,
-   "id": 58
+   "id": 60
   }
  ]
 }
