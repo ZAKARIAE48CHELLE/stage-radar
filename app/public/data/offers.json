@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:58:47+00:00",
+ "generated_at": "2026-12-18T12:39:55+00:00",
  "profile": {
   "name": "Zakariae Chelle",
   "headline": "Élève Ingénieur IA & Data | EMSI Tanger",
@@ -28,22 +28,22 @@
   }
  },
  "stats": {
-  "stored": 2254,
+  "stored": 2265,
   "by_source": {
-   "stagiaires.ma": 63
+   "stagiaires.ma": 64
   },
-  "kept": 63,
-  "new_this_run": 23,
+  "kept": 64,
+  "new_this_run": 11,
   "filter_reasons": {
-   "removed from site": 627,
+   "removed from site": 644,
    "not an internship": 40,
-   "not data/AI": 1148,
-   "too few skill keywords": 97,
-   "title excluded": 246,
+   "not data/AI": 1143,
+   "too few skill keywords": 96,
+   "title excluded": 245,
    "too old": 7,
-   "expired": 16,
+   "expired": 17,
    "ok": 73,
-   "duplicate": 10
+   "duplicate": 9
   }
  },
  "offers": [
@@ -696,7 +696,7 @@
    "score": 83,
    "is_pfe": true,
    "first_seen": "2026-12-17",
-   "new_today": true,
+   "new_today": false,
    "id": 17
   },
   {
@@ -731,6 +731,44 @@
    "first_seen": "2026-12-09",
    "new_today": false,
    "id": 18
+  },
+  {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8053-stagiaires-pfe-telecoms-reseaux-it",
+   "source": "stagiaires.ma",
+   "title": "Stagiaires PFE Télécoms, Réseaux & IT",
+   "company": "BTECHNOLOGIE",
+   "city": "Rabat",
+   "modality": "",
+   "date_posted": "2026-11-18",
+   "valid_through": "2026-12-18",
+   "employment_type": "INTERN",
+   "description": "Btechnologie, filiale de Bouygues Telecom à Rabat, recrute des stagiaires PFE en Télécoms, Réseaux et IT. Deux parcours au choix : Ingénierie & Déploiement Télécoms (fibre optique FTTH, réseaux radio 4G/5G, transmission & IP) ou IT, Data & Digital (Data & IA, développement software, cloud & infrastructures). Profil Bac+5 en école d'ingénieurs ou Master 2. Rejoignez un hub d'excellence technique en pleine croissance et participez à des projets innovants au sein de la Direction des Opérations Réseau.\nBtechnologie\n, filiale de Bouygues Telecom à Rabat, recherche des stagiaires PFE en Télécoms, Réseaux et IT. Plusieurs parcours disponibles : ingénierie et déploiement télécoms (fibre optique, réseaux radio 4G/5G, transmission & IP) ou IT, Data & Digital (Data & IA, développement software, cloud & infrastructures). Profil Bac+5 en école d'ingénieurs ou Master 2. Rejoignez un hub d'excellence technique en pleine croissance.\nFiliale de Bouygues Telecom depuis septembre 2026, Btechnologie est un hub d'excellence technique basé à Rabat, au Maroc, créé en 2023.\nPortée par la puissance du Groupe Bouygues et de jeunes talents marocains, nous conjuguons agilité et expertise pour mettre la technologie au service des connexions humaines pour des millions d'utilisateurs en France.\nChez Btechnologie, nous avons la conviction que les plus grandes innovations naissent du collectif qui les conçoit. C'est en cultivant l'excellence technique et la passion de transmettre que nous construisons ensemble un futur mieux connecté.\nVos Missions\nÀ la recherche de votre Stage de Fin d'Études (PFE) dans les Télécoms, Réseaux & IT ?\nRejoignez le cœur névralgique de notre réseau et vivez une expérience terrain unique au sein de la Direction des Opérations Réseau (DORSI) !\nNous ouvrons plusieurs opportuni",
+   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2026/01/07104615/BTECHNOLOGIE.png",
+   "axis_hits": {
+    "genai": 0,
+    "bigdata": 5,
+    "fullstack": 4,
+    "cvsec": 1
+   },
+   "keywords": [
+    "big data",
+    "data science",
+    "docker",
+    "kubernetes",
+    "machine learning",
+    "apis",
+    "automatisation",
+    "devops",
+    "fullstack",
+    "deep learning"
+   ],
+   "domain": "Big Data & MLOps",
+   "bonus": 8,
+   "score": 82,
+   "is_pfe": true,
+   "first_seen": "2026-11-18",
+   "new_today": false,
+   "id": 19
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8036-offre-de-stage-pfe-genie-informatique-intelligence-artificielle-data-h-f",
@@ -768,50 +806,6 @@
     {
      "source": "stagiaires.ma",
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8072-offre-de-stage-pfe-genie-informatique-intelligence-artificielle-data-h-f"
-    }
-   ],
-   "id": 19
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8017-stagiaires-pfe-telecoms-reseaux-it",
-   "source": "stagiaires.ma",
-   "title": "Stagiaires PFE Télécoms, Réseaux & IT",
-   "company": "BTECHNOLOGIE",
-   "city": "Rabat",
-   "modality": "",
-   "date_posted": "2026-11-17",
-   "valid_through": "2026-12-17",
-   "employment_type": "INTERN",
-   "description": "Btechnologie, filiale de Bouygues Telecom à Rabat, recherche des stagiaires PFE en Télécoms, Réseaux et IT. Plusieurs parcours : ingénierie et déploiement télécoms (fibre optique, réseaux radio 4G/5G, transmission & IP) ou IT, Data & Digital (Data & IA, développement software, cloud & infrastructures). Profil Bac+5 en école d'ingénieurs ou Master 2. Rejoignez un hub d'excellence technique en pleine croissance.\nFiliale de Bouygues Telecom depuis septembre 2026, Btechnologie est un hub d'excellence technique basé à Rabat, au Maroc, créé en 2023.\nPortée par la puissance du Groupe Bouygues et de jeunes talents marocains, nous conjuguons agilité et expertise pour mettre la technologie au service des connexions humaines pour des millions d'utilisateurs en France.\nChez Btechnologie, nous avons la conviction que les plus grandes innovations naissent du collectif qui les conçoit. C'est en cultivant l'excellence technique et la passion de transmettre que nous construisons ensemble un futur mieux connecté.\nVos Missions\n🎯 À la recherche de votre Stage de Fin d'Études (PFE) dans les Télécoms, Réseaux & IT ?\nRejoignez le cœur névralgique de notre réseau et vivez une expérience terrain unique au sein de la Direction des Opérations Réseau (DORSI) ! 🚀\nNous ouvrons plusieurs opportunités de stages PFE pour nos équipes d'ingénierie :\n📡 Parcours 1 : Ingénierie & Déploiement Télécoms\nFibre Optique (FTTH)\n: Conception de réseaux, ingénierie de détail, optimisation des processus de déploiement et analyse de données de production.\nRéseaux Radio (4G/5G)\n: Ingénierie radio, planification, optimisation des performances réseau, mesures de couverture et qualité de service (QoS).\nTransmission & IP\n: Architecture réseau, routage, sécurisation des flux et évolution des infrastructures de transport.\n💻 ",
-   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2026/01/07104615/BTECHNOLOGIE.png",
-   "axis_hits": {
-    "genai": 0,
-    "bigdata": 5,
-    "fullstack": 4,
-    "cvsec": 1
-   },
-   "keywords": [
-    "big data",
-    "data science",
-    "docker",
-    "kubernetes",
-    "machine learning",
-    "apis",
-    "automatisation",
-    "devops",
-    "fullstack",
-    "deep learning"
-   ],
-   "domain": "Big Data & MLOps",
-   "bonus": 8,
-   "score": 82,
-   "is_pfe": true,
-   "first_seen": "2026-11-17",
-   "new_today": false,
-   "also_on": [
-    {
-     "source": "stagiaires.ma",
-     "url": "https://www.stagiaires.ma/stage-emploi-maroc/8053-stagiaires-pfe-telecoms-reseaux-it"
     }
    ],
    "id": 20
@@ -946,7 +940,7 @@
    "score": 71,
    "is_pfe": true,
    "first_seen": "2026-12-17",
-   "new_today": true,
+   "new_today": false,
    "id": 24
   },
   {
@@ -989,6 +983,38 @@
    "id": 25
   },
   {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8899-orchid-island-recrute-stage-developpement-web-intelligence-artificielle-a-marrakech",
+   "source": "stagiaires.ma",
+   "title": "Orchid Island recrute : Stage Développement Web & Intelligence Artificielle à Marrakech",
+   "company": "Orchid Island Real Estate",
+   "city": "Marrakech",
+   "modality": "Sur site",
+   "date_posted": "2026-12-18",
+   "valid_through": "2027-01-17",
+   "employment_type": "INTERN",
+   "description": "Orchid Island propose un stage en développement web et intelligence artificielle à Marrakech. Vous participerez à la création de sites et applications web, découvrirez l'utilisation d'outils IA comme ChatGPT et GitHub Copilot pour assister le développement, et renforcerez vos compétences en HTML, CSS, JavaScript, Git et bien plus. Stage non rémunéré d'un mois minimum, en présentiel à Jbel Gueliz. Idéal pour étudiants en développement informatique motivés et curieux.\nVous êtes passionné(e) par le développement web, les nouvelles technologies et l'intelligence artificielle ? Vous souhaitez transformer vos connaissances en compétences concrètes en travaillant sur de vrais projets digitaux ?\nOrchid Island vous propose une opportunité de stage en développement web et intelligence artificielle à Marrakech.\nNous recherchons un(e) stagiaire curieux(se), motivé(e) et passionné(e) par la technologie, qui souhaite découvrir de nouvelles méthodes de développement et apprendre à exploiter le potentiel de l'IA dans la création de solutions web.\nCe stage est une occasion de mettre en pratique vos connaissances, d'expérimenter de nouveaux outils et de participer à des projets numériques concrets.\nÀ PROPOS DU STAGE\nLe développement web évolue constamment. Aujourd'hui, l'intelligence artificielle transforme la manière dont les développeurs conçoivent, optimisent et améliorent leurs applications.\nChez Orchid Island, nous souhaitons intégrer ces nouvelles possibilités dans notre environnement de travail.\nEn rejoignant notre équipe, vous participerez au développement et à l'amélioration de solutions web, tout en découvrant comment les outils d'intelligence artificielle peuvent faciliter le travail des développeurs.\nNous recherchons avant tout une personne qui aime apprendre, expérimenter, c",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/03/26131759/Orchid_Island_Real_Estate_.png",
+   "axis_hits": {
+    "genai": 3,
+    "bigdata": 0,
+    "fullstack": 2,
+    "cvsec": 0
+   },
+   "keywords": [
+    "copilot",
+    "intelligence artificielle",
+    "node.js",
+    "react"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 0,
+   "score": 70,
+   "is_pfe": false,
+   "first_seen": "2026-12-18",
+   "new_today": true,
+   "id": 26
+  },
+  {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8820-stagiaire-data-engineer-h-f-a-distance",
    "source": "stagiaires.ma",
    "title": "Stagiaire Data Engineer (H/F) à distance",
@@ -1021,7 +1047,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-16",
    "new_today": false,
-   "id": 26
+   "id": 27
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8845-stagiaire-en-intelligence-artificielle-generative-deepfake-synthetic-media-h-f",
@@ -1053,8 +1079,8 @@
    "score": 69,
    "is_pfe": false,
    "first_seen": "2026-12-17",
-   "new_today": true,
-   "id": 27
+   "new_today": false,
+   "id": 28
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8624-stage-en-developpement-full-stack-devops",
@@ -1087,7 +1113,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-08",
    "new_today": false,
-   "id": 28
+   "id": 29
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8714-r-d-automotive-engineering-intern-final-year-project-pfe",
@@ -1119,7 +1145,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-11",
    "new_today": false,
-   "id": 29
+   "id": 30
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8436-stagiaire-ai-engineer",
@@ -1151,7 +1177,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-09",
    "new_today": false,
-   "id": 30
+   "id": 31
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8350-stagiaire-pfe-supply-chain-h-f",
@@ -1189,7 +1215,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8347-stagiaire-pfe-supply-chain-h-f"
     }
    ],
-   "id": 31
+   "id": 32
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8264-offre-de-stage-ia-data-developpement-d-application",
@@ -1221,7 +1247,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-26",
    "new_today": false,
-   "id": 32
+   "id": 33
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8226-stage-pfe-data-h-f",
@@ -1254,7 +1280,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 33
+   "id": 34
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8777-stage-en-data-et-intelligence-artificielle",
@@ -1284,7 +1310,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-13",
    "new_today": false,
-   "id": 34
+   "id": 35
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8494-stage-pfe-bac-2-a-bac-5-architecte-reseaux-telecom",
@@ -1315,7 +1341,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
-   "id": 35
+   "id": 36
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8491-stage-pfe-architecte-reseaux-telecom-bac-2-a-bac-5",
@@ -1345,37 +1371,6 @@
    "score": 67,
    "is_pfe": true,
    "first_seen": "2026-12-03",
-   "new_today": false,
-   "id": 36
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8016-maxevo-stagiaire-chef-de-projet-digital-e-commerce-transformation-it-h-f",
-   "source": "stagiaires.ma",
-   "title": "MAXEVO – Stagiaire Chef de Projet Digital, E-commerce & Transformation IT (H/F)",
-   "company": "JIL PACK",
-   "city": "Casablanca",
-   "modality": "",
-   "date_posted": "2026-11-17",
-   "valid_through": "2026-12-17",
-   "employment_type": "INTERN",
-   "description": "MAXEVO recrute un(e) stagiaire Chef de Projet Digital, E-commerce & Transformation IT à Casablanca (La Gironde) pour 6 mois, avec stage pré-embauche et indemnité de 2 000 à 2 500 DH/mois. Missions : audit et optimisation du site web, coordination avec l'intégrateur Sage, intégration ERP (produits, tarifs, stocks, clients, commandes), automatisation, développement d'un chatbot IA, nouvelles fonctionnalités e-commerce et espace client. Profil Bac+3 à Bac+5 en informatique, SI, digital, e-commerce ou transformation digitale, avec intérêt pour l'IA et l'automatisation. Candidature via la plateforme.\nMAXEVO recrute – Stagiaire Chef de Projet Digital, E-commerce & Transformation IT (H/F)\nLieu :\nCasablanca – La Gironde\nDurée :\n6 mois – Stage pré-embauche\nIndemnité :\n2 000 à 2 500 DH/mois\nDans le cadre de notre stratégie de transformation digitale, MAXEVO recherche un(e) stagiaire pour participer au développement de sa plateforme digitale et à l'optimisation de ses processus commerciaux et informatiques.\nVous interviendrez sur un projet stratégique visant à faire évoluer notre site internet vers une plateforme e-commerce moderne, connectée à notre ERP Sage et intégrant des solutions d'automatisation et d'intelligence artificielle.\nVos principales missions\nParticiper à l'audit et à l'optimisation de notre site internet.\nCoordonner les développements avec notre intégrateur informatique Sage.\nContribuer à l'intégration du site web avec notre ERP : produits, tarifs, stocks, clients et commandes.\nParticiper à l'automatisation des processus de gestion et de suivi des commandes.\nContribuer au développement d'un chatbot intelligent pour accompagner et orienter les clients.\nParticiper à la mise en place de nouvelles fonctionnalités e-commerce et d'un espace client.\nIdentifier et propose",
-   "logo": "https://uploads.stagiaires.ma/logos/2026/04/03080455/JIL_PACK.png",
-   "axis_hits": {
-    "genai": 2,
-    "bigdata": 0,
-    "fullstack": 1,
-    "cvsec": 0
-   },
-   "keywords": [
-    "chatbot",
-    "intelligence artificielle",
-    "automatisation"
-   ],
-   "domain": "IA Agentique & GenAI",
-   "bonus": 3,
-   "score": 67,
-   "is_pfe": false,
-   "first_seen": "2026-11-17",
    "new_today": false,
    "id": 37
   },
@@ -1471,6 +1466,36 @@
    "id": 40
   },
   {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8911-developpement-informatique-intelligence-artificielle",
+   "source": "stagiaires.ma",
+   "title": "Développement Informatique & Intelligence Artificielle",
+   "company": "Ibhar Network",
+   "city": "",
+   "modality": "",
+   "date_posted": "2026-12-18",
+   "valid_through": "2027-01-17",
+   "employment_type": "INTERN",
+   "description": "IBHAR NETWORK recrute des stagiaires passionnés par le développement informatique et l’intelligence artificielle pour des projets concrets et innovants. Profil Bac+2, Licence ou Master en développement informatique ou IA. Missions : développement web et mobile, intégration de solutions IA, automatisation des processus et conception de produits digitaux. Stage 100 % à distance, durée minimale de 2 mois (moyenne 3 mois). Postulez via la plateforme.\n🚀 Offre de stage\nDéveloppement Informatique & Intelligence Artificielle\nIBHAR NETWORK\nrecrute des stagiaires passionnés par le développement informatique, l’intelligence artificielle et les nouvelles technologies, souhaitant développer leurs compétences à travers des projets concrets et innovants.\n🎓 Profil recherché\nBac+2, Licence ou Master en développement informatique ou en intelligence artificielle.\nBonne connaissance des technologies de développement.\nIntérêt pour l’IA et l’automatisation.\nAutonomie, créativité et esprit d’équipe.\n💻 Missions\nDéveloppement d’applications web et mobiles.\nIntégration de solutions d’intelligence artificielle.\nAutomatisation des processus.\nParticipation à la conception de nouveaux produits digitaux.\n📍 Modalités du stage\nMode :\n100 % à distance\nDurée minimale :\n2 mois\nDurée moyenne :\n3 mois\n📩 Pour postuler\nEnvoyez votre CV ainsi que votre portfolio ou profil GitHub [Contacter via la plateforme].\nRejoignez\nIBHAR NETWORK\net participez à la création des solutions digitales de demain.",
+   "logo": "",
+   "axis_hits": {
+    "genai": 2,
+    "bigdata": 0,
+    "fullstack": 1,
+    "cvsec": 0
+   },
+   "keywords": [
+    "intelligence artificielle",
+    "automatisation"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 0,
+   "score": 64,
+   "is_pfe": false,
+   "first_seen": "2026-12-18",
+   "new_today": true,
+   "id": 41
+  },
+  {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8768-stage-pfe-en-developpement-applicatif-f-h",
    "source": "stagiaires.ma",
    "title": "Stage PFE en Développement & Applicatif (F/H)",
@@ -1500,7 +1525,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-12",
    "new_today": false,
-   "id": 41
+   "id": 42
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8761-pfe-2027-stage-en-gestion-de-programme",
@@ -1531,7 +1556,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-12",
    "new_today": false,
-   "id": 42
+   "id": 43
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8199-stage-developpeur-informatique-ia-vibe-coding-h-f",
@@ -1562,7 +1587,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 43
+   "id": 44
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8117-stage-pfe-en-developpement-infrastructure-applicatif-f-h",
@@ -1594,7 +1619,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 44
+   "id": 45
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8110-stage-pfe-si",
@@ -1626,7 +1651,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-20",
    "new_today": false,
-   "id": 45
+   "id": 46
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8793-stage-en-business-operations-et-gestion-des-processus",
@@ -1656,7 +1681,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-15",
    "new_today": false,
-   "id": 46
+   "id": 47
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8617-devops-process-engineer-intern",
@@ -1688,7 +1713,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-08",
    "new_today": false,
-   "id": 47
+   "id": 48
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8252-developpeur-full-stack-junior",
@@ -1719,7 +1744,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 48
+   "id": 49
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8744-stage-en-data-et-ia",
@@ -1749,7 +1774,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-12",
    "new_today": false,
-   "id": 49
+   "id": 50
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8364-stagiaire-pfe-business-intelligence-h-f",
@@ -1780,7 +1805,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 50
+   "id": 51
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8351-stagiaire-pfe-systemes-embarques-automobile-ia-h-f",
@@ -1811,7 +1836,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-28",
    "new_today": false,
-   "id": 51
+   "id": 52
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8758-scientific-consultant-intern-spanish-speaker",
@@ -1841,7 +1866,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-12",
    "new_today": false,
-   "id": 52
+   "id": 53
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8730-stage-en-consultance-scientifique-locuteur-espagnol",
@@ -1871,7 +1896,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-11",
    "new_today": false,
-   "id": 53
+   "id": 54
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8557-pfe-finance-2027",
@@ -1907,7 +1932,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8584-pfe-finance-2027"
     }
    ],
-   "id": 54
+   "id": 55
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8495-stage-pfe-modeles-decisionnels-bases-sur-l-ia",
@@ -1937,7 +1962,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
-   "id": 55
+   "id": 56
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8312-stagiaire-pfe-gateway-ia-avec-modules-dlp-h-f",
@@ -1967,7 +1992,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-27",
    "new_today": false,
-   "id": 56
+   "id": 57
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8244-ingenieur-verification-des-systemes-embarques-stage",
@@ -1997,7 +2022,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 57
+   "id": 58
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8228-embedded-systems-verification-engineer-intern",
@@ -2027,7 +2052,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "id": 58
+   "id": 59
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8856-stage-en-genie-industriel-informatique",
@@ -2058,7 +2083,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-16",
    "new_today": false,
-   "id": 59
+   "id": 60
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8367-stage-data-scientist-environnemental-cyclones-tropicaux",
@@ -2094,7 +2119,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8391-stage-data-scientist-environnemental-cyclones-tropicaux"
     }
    ],
-   "id": 60
+   "id": 61
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8681-stage-pfe-controle-de-gestion-sociale",
@@ -2124,7 +2149,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-10",
    "new_today": false,
-   "id": 61
+   "id": 62
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8291-stage-integration-d-une-gestion-de-licence-et-des-metriques-associees-au-securyzr-server",
@@ -2155,7 +2180,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-26",
    "new_today": false,
-   "id": 62
+   "id": 63
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8266-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr",
@@ -2192,7 +2217,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8321-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr"
     }
    ],
-   "id": 63
+   "id": 64
   }
  ]
 }
