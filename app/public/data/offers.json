@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:44:32+00:00",
+ "generated_at": "2026-12-24T13:48:10+00:00",
  "profile": {
   "name": "Zakariae Chelle",
   "headline": "Élève Ingénieur IA & Data | EMSI Tanger",
@@ -28,18 +28,18 @@
   }
  },
  "stats": {
-  "stored": 2366,
+  "stored": 2385,
   "by_source": {
    "stagiaires.ma": 64
   },
   "kept": 64,
-  "new_this_run": 42,
+  "new_this_run": 19,
   "filter_reasons": {
    "removed from site": 729,
    "not an internship": 38,
-   "not data/AI": 1156,
-   "too few skill keywords": 101,
-   "title excluded": 241,
+   "not data/AI": 1168,
+   "too few skill keywords": 102,
+   "title excluded": 247,
    "too old": 4,
    "expired": 22,
    "ok": 75,
@@ -1351,7 +1351,7 @@
    "score": 66,
    "is_pfe": false,
    "first_seen": "2026-12-23",
-   "new_today": true,
+   "new_today": false,
    "also_on": [
     {
      "source": "stagiaires.ma",
@@ -1387,7 +1387,7 @@
    "score": 66,
    "is_pfe": true,
    "first_seen": "2026-12-23",
-   "new_today": true,
+   "new_today": false,
    "id": 38
   },
   {
@@ -1726,7 +1726,7 @@
    "score": 61,
    "is_pfe": true,
    "first_seen": "2026-12-23",
-   "new_today": true,
+   "new_today": false,
    "id": 49
   },
   {
