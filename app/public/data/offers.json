@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:58:33+00:00",
+ "generated_at": "2026-12-27T13:10:24+00:00",
  "profile": {
   "name": "Zakariae Chelle",
   "headline": "Élève Ingénieur IA & Data | EMSI Tanger",
@@ -28,21 +28,21 @@
   }
  },
  "stats": {
-  "stored": 2425,
+  "stored": 2433,
   "by_source": {
-   "stagiaires.ma": 57
+   "stagiaires.ma": 56
   },
-  "kept": 57,
-  "new_this_run": 26,
+  "kept": 56,
+  "new_this_run": 8,
   "filter_reasons": {
-   "removed from site": 752,
+   "removed from site": 773,
    "not an internship": 39,
-   "not data/AI": 1174,
-   "too few skill keywords": 101,
-   "title excluded": 255,
-   "too old": 5,
-   "expired": 33,
-   "ok": 66,
+   "not data/AI": 1162,
+   "too few skill keywords": 99,
+   "title excluded": 254,
+   "too old": 6,
+   "expired": 35,
+   "ok": 65,
    "duplicate": 9
   }
  },
@@ -908,16 +908,16 @@
    "id": 24
   },
   {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/9127-data-analyst-junior-power-bi-et-ia",
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/9159-data-analyst-junior-power-bi-et-ia",
    "source": "stagiaires.ma",
    "title": "Data Analyst Junior : Power BI et IA",
    "company": "Expleo Group",
    "city": "Tanger",
    "modality": "Hybride",
-   "date_posted": "2026-12-26",
-   "valid_through": "2027-01-25",
+   "date_posted": "2026-12-27",
+   "valid_through": "2027-01-26",
    "employment_type": "FULL_TIME",
-   "description": "Expleo Group recrute un Data Analyst Junior à Tanger (mode hybride). Vous interviendrez sur des projets Power BI et IA. Profil junior avec formation en Data Science, Informatique ou BI, bonnes connaissances de Power BI et des fondamentaux de l’IA. Une première expérience en entreprise, stage ou PFE est appréciée. Esprit d’analyse, rigueur et curiosité technologique sont attendus. Les jeunes diplômés avec un PFE pertinent sont encouragés à postuler.\nExpleo Group\nrecherche un profil junior pour intervenir sur des projets autour de\nPower BI et de l’Intelligence Artificielle (IA)\n.\nQualifications et compétences recherchées\nFormation en Data Science, Informatique, Business Intelligence, Intelligence Artificielle ou équivalent.\nBonnes connaissances de Power BI et de ses fonctionnalités.\nCapacité à concevoir et à développer des tableaux de bord interactifs et des rapports dynamiques.\nBonnes compétences en préparation, analyse et visualisation des données.\nBonne compréhension des fondamentaux de l’Intelligence Artificielle et de ses applications dans l’analyse de données.\nUne première expérience pratique sur des projets Power BI et IA, acquise en entreprise, en stage ou dans le cadre d’un PFE, serait particulièrement appréciée.\nEsprit d’analyse et de synthèse, rigueur et sens du détail.\nCuriosité technologique, capacité d’apprentissage et esprit d’équipe.\nLes jeunes diplômés ayant réalisé un stage PFE pertinent sur ces technologies sont vivement encouragés à postuler.",
+   "description": "Expleo Group recrute un Data Analyst Junior à Tanger en mode hybride. Vous travaillerez sur des projets Power BI et Intelligence Artificielle. Profil junior issu d’une formation en Data Science, Informatique, BI ou IA, avec de bonnes connaissances de Power BI et des fondamentaux de l’IA. Une première expérience (stage ou PFE) est appréciée. Esprit d’analyse, rigueur et curiosité technologique attendus. Les jeunes diplômés avec un PFE pertinent sont encouragés à postuler.\nDescription du poste\nExpleo Group\nrecrute un\nData Analyst Junior\nà Tanger (mode hybride). Vous interviendrez sur des projets\nPower BI et IA\n. Profil junior avec formation en Data Science, Informatique ou BI, bonnes connaissances de Power BI et des fondamentaux de l’IA. Une première expérience en entreprise, stage ou PFE est appréciée. Esprit d’analyse, rigueur et curiosité technologique sont attendus. Les jeunes diplômés avec un PFE pertinent sont encouragés à postuler.\nQualifications et compétences recherchées\nFormation en Data Science, Informatique, Business Intelligence, Intelligence Artificielle ou équivalent.\nBonnes connaissances de Power BI et de ses fonctionnalités.\nCapacité à concevoir et à développer des tableaux de bord interactifs et des rapports dynamiques.\nBonnes compétences en préparation, analyse et visualisation des données.\nBonne compréhension des fondamentaux de l’Intelligence Artificielle et de ses applications dans l’analyse de données.\nUne première expérience pratique sur des projets Power BI et IA, acquise en entreprise, en stage ou dans le cadre d’un PFE, serait particulièrement appréciée.\nEsprit d’analyse et de synthèse, rigueur et sens du détail.\nCuriosité technologique, capacité d’apprentissage et esprit d’équipe.\nLes jeunes diplômés ayant réalisé un stage PFE pertinent sur ces",
    "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2024/10/09103831/Logo-STG-Entreprise-et-ecole-2024-10-09T103827.844.png",
    "axis_hits": {
     "genai": 1,
@@ -934,8 +934,14 @@
    "bonus": 8,
    "score": 68,
    "is_pfe": true,
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "new_today": true,
+   "also_on": [
+    {
+     "source": "stagiaires.ma",
+     "url": "https://www.stagiaires.ma/stage-emploi-maroc/9127-data-analyst-junior-power-bi-et-ia"
+    }
+   ],
    "id": 25
   },
   {
@@ -966,7 +972,7 @@
    "score": 68,
    "is_pfe": false,
    "first_seen": "2026-12-26",
-   "new_today": true,
+   "new_today": false,
    "id": 26
   },
   {
@@ -1076,38 +1082,6 @@
    "id": 29
   },
   {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8264-offre-de-stage-ia-data-developpement-d-application",
-   "source": "stagiaires.ma",
-   "title": "Offre de stage IA - Data & Développement d'Application",
-   "company": "DataValue",
-   "city": "Casablanca",
-   "modality": "Sur site",
-   "date_posted": "2026-11-26",
-   "valid_through": "2026-12-26",
-   "employment_type": "INTERN",
-   "description": "Stage en Data, IA et développement d'application chez DataValue à Casablanca. Participez à la collecte et annotation de données géospatiales, au développement d'interfaces web et à l'intégration d'outils d'IA pour une plateforme innovante d'intelligence géospatiale. Profil étudiant en informatique, Data Science ou géomatique. Durée 2 à 6 mois, sur site à Sidi Maarouf. Postulez via la plateforme.\nOffre de stage – Data, IA & Développement d'Application\nDatavalue | Intelligence géospatiale & technologies de l'IA\nPour notre plateforme innovante qui exploite les données géographiques, la data intelligence et les technologies d'intelligence artificielle pour transformer les données du territoire en informations utiles à la décision.\nDans le cadre du développement de notre plateforme, nous recherchons des stagiaires motivés, curieux et passionnés par la technologie, la data et le développement digital, souhaitant participer à la conception et à l'évolution d'une solution technologique innovante.\nMissions\nLes stagiaires participeront à plusieurs étapes du développement de la plateforme :\n1. Data Collection & Research\nCollecter des données géographiques, urbaines, immobilières et environnementales à partir de différentes sources.\nIdentifier, rechercher et structurer des sources de données pertinentes.\nParticiper à la constitution, à l'enrichissement et à la mise à jour de bases de données.\nVérifier la fiabilité, la cohérence et la qualité des informations collectées.\n2. Data Annotation & Data Quality\nParticiper/piloter à la collecte, l'annotation, la classification et la catégorisation des données.\nOrganiser, nettoyer et structurer les datasets.\nIdentifier les incohérences, les doublons et les erreurs.\nContribuer à la préparation des datasets destinés aux algorithmes d'IA et aux",
-   "logo": "",
-   "axis_hits": {
-    "genai": 1,
-    "bigdata": 2,
-    "fullstack": 1,
-    "cvsec": 0
-   },
-   "keywords": [
-    "intelligence artificielle",
-    "data science",
-    "sql",
-    "automatisation"
-   ],
-   "domain": "Big Data & MLOps",
-   "bonus": 8,
-   "score": 68,
-   "is_pfe": true,
-   "first_seen": "2026-11-26",
-   "new_today": false,
-   "id": 30
-  },
-  {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8777-stage-en-data-et-intelligence-artificielle",
    "source": "stagiaires.ma",
    "title": "Stage en Data et Intelligence Artificielle",
@@ -1135,7 +1109,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-13",
    "new_today": false,
-   "id": 31
+   "id": 30
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8494-stage-pfe-bac-2-a-bac-5-architecte-reseaux-telecom",
@@ -1166,7 +1140,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
-   "id": 32
+   "id": 31
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8491-stage-pfe-architecte-reseaux-telecom-bac-2-a-bac-5",
@@ -1197,6 +1171,36 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
+   "id": 32
+  },
+  {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/9154-offre-de-stage-pfe-genie-civil",
+   "source": "stagiaires.ma",
+   "title": "Offre de Stage PFE – Génie Civil",
+   "company": "HESTIM",
+   "city": "Casablanca",
+   "modality": "",
+   "date_posted": "2026-12-27",
+   "valid_through": "2027-01-26",
+   "employment_type": "INTERN",
+   "description": "L'École HESTIM à Casablanca recrute un(e) stagiaire PFE en Génie Civil (Bac+5) pour une durée de 4 à 6 mois, à partir du 1er février 2027. Deux sujets de recherche sont proposés : la valorisation des déchets dans les matériaux cimentaires, ou l'application de l'intelligence artificielle à la prédiction des performances mécaniques des matériaux de construction. Profil : étudiant(e) en dernière année Bac+5 en Génie Civil, rigoureux(se), autonome et intéressé(e) par la recherche et l'innovation.\nÉcole HESTIM – Casablanca\nDans le cadre du renforcement de ses activités de recherche et de développement, le Département Génie Civil de l'École HESTIM recrute un(e)\nstagiaire PFE en Génie Civil (Bac+5)\npour une durée de 4 à 6 mois, à partir du 1er février 2027.\nDeux sujets de stage sont proposés :\nSujet 1 : Valorisation des déchets dans les matériaux cimentaires\nMissions et compétences recherchées :\nFormulation et caractérisation des matériaux cimentaires (mortiers et bétons).\nRéalisation d'essais expérimentaux.\nAnalyse des propriétés mécaniques et physiques des matériaux.\nContribution aux travaux de recherche liés à la valorisation des déchets et à la construction durable.\nDomaine d'expertise :\nGénie civil, matériaux de construction, valorisation des déchets et construction durable.\nSujet 2 : Application de l'intelligence artificielle à la prédiction des performances mécaniques des matériaux de construction\nMissions et compétences recherchées :\nProgrammation Python et traitement de données.\nApplication des techniques de Machine Learning.\nUtilisation des réseaux de neurones artificiels.\nDéveloppement de modèles prédictifs pour l'évaluation des performances des matériaux de construction.\nDomaine d'expertise :\nIntelligence artificielle appliquée au génie civil, science des données e",
+   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2024/04/16170312/HESTIM.png",
+   "axis_hits": {
+    "genai": 1,
+    "bigdata": 1,
+    "fullstack": 0,
+    "cvsec": 0
+   },
+   "keywords": [
+    "intelligence artificielle",
+    "machine learning"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 8,
+   "score": 66,
+   "is_pfe": true,
+   "first_seen": "2026-12-27",
+   "new_today": true,
    "id": 33
   },
   {
@@ -1417,7 +1421,7 @@
    "score": 63,
    "is_pfe": true,
    "first_seen": "2026-12-26",
-   "new_today": true,
+   "new_today": false,
    "id": 40
   },
   {
@@ -1890,47 +1894,16 @@
    "id": 55
   },
   {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8291-stage-integration-d-une-gestion-de-licence-et-des-metriques-associees-au-securyzr-server",
-   "source": "stagiaires.ma",
-   "title": "Stage : Intégration d'une gestion de licence et des métriques associées au Securyzr Server",
-   "company": "Secure IC",
-   "city": "Oujda",
-   "modality": "",
-   "date_posted": "2026-11-26",
-   "valid_through": "2026-12-26",
-   "employment_type": "INTERN",
-   "description": "Secure-IC (filiale de Cadence) recrute un stagiaire en dernière année d'école d'ingénieurs pour un stage de 6 mois à Oujda. Mission : étudier et réaliser une preuve de concept pour intégrer un système de gestion des licences et des métriques à la plateforme Securyzr Server, avec prise en compte de scénarios de déploiement isolé. Compétences requises : DevOps, scripting shell et Python, rédaction en anglais. Connaissances en Docker, Kubernetes et sécurité des systèmes appréciées. Rejoignez une culture d'innovation et de diversité.\nPrésentation du poste\nChez Secure-IC (filiale du groupe Cadence), nous recrutons et développons des leaders et des innovateurs désireux d'avoir un impact sur le monde de la technologie. Cette stratégie est renforcée par des pratiques de développement augmentées par l'IA au sein de l'ensemble de nos organisations, permettant à nos équipes de se concentrer sur la résolution créative de problèmes et l'innovation. Nos clients comptent parmi les entreprises les plus innovantes au monde, qui conçoivent des produits électroniques exceptionnels — des puces aux cartes, jusqu'aux systèmes — pour des applications de marché dynamiques telles que les produits grand public, l'informatique hyperscale, les communications 5G, l'automobile, l'aéronautique, l'industrie et la santé. Rejoignez-nous et intégrez une culture qui valorise l'innovation, la collaboration et la réussite client.\nInformations clés\nStage de 6 mois à pourvoir\nIntitulé :\nIntégration d'une gestion de licence et les métriques associées au Securyzr Server\nLocalisation :\nOujda, Maroc.\nRattachement hiérarchique :\nFabrice Dislaire, Senior Software Engineering Manager.\nMissions\nCe stage consiste à étudier et à réaliser une preuve de concept (PoC) pour intégrer un système de gestion des licences à la ",
-   "logo": "",
-   "axis_hits": {
-    "genai": 0,
-    "bigdata": 2,
-    "fullstack": 1,
-    "cvsec": 0
-   },
-   "keywords": [
-    "docker",
-    "kubernetes",
-    "devops"
-   ],
-   "domain": "Big Data & MLOps",
-   "bonus": 0,
-   "score": 53,
-   "is_pfe": false,
-   "first_seen": "2026-11-26",
-   "new_today": false,
-   "id": 56
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8266-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr",
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8321-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr",
    "source": "stagiaires.ma",
    "title": "Stage : Intégration de la gestion des licences et des métriques associées au serveur Securyzr",
    "company": "Cadence",
    "city": "Oujda",
    "modality": "",
-   "date_posted": "2026-11-26",
-   "valid_through": "2026-12-26",
+   "date_posted": "2026-11-27",
+   "valid_through": "2026-12-27",
    "employment_type": "INTERN",
-   "description": "Stage de 6 mois à Oujda chez Cadence (Secure-IC) : intégration d'un système de gestion des licences et des métriques associées au serveur Securyzr. Missions : étude et choix d'un système adapté aux environnements isolés, définition des métriques et tableaux de bord, conception, implémentation et tests (unitaires, intégration, fonctionnels, sécurité). Rédaction de documentation technique. Profil : étudiant en dernière année d'école d'ingénieurs, bases en DevOps, scripting shell et Python, anglais rédactionnel. Plus : Docker, Kubernetes, sécurité des systèmes.\nÀ propos de Cadence\nChez Cadence, nous recrutons et développons des leaders et des innovateurs désireux d'avoir un impact sur le monde de la technologie.\nCadence est un leader clé dans la conception électronique, s'appuyant sur plus de 30 ans d'expertise en logiciels de calcul. Nous appliquons notre stratégie de conception intelligente des systèmes (Intelligent System Design) pour fournir des logiciels, du matériel et des propriétés intellectuelles (IP) qui transforment les concepts de conception en réalité.\nCette stratégie est renforcée par des pratiques de développement augmentées par l'IA au sein de l'ensemble de nos organisations, permettant à nos équipes de se concentrer sur la résolution créative de problèmes et l'innovation. Nos clients comptent parmi les entreprises les plus innovantes au monde, qui conçoivent des produits électroniques exceptionnels — des puces aux cartes, jusqu'aux systèmes — pour des applications de marché dynamiques telles que les produits grand public, l'informatique hyperscale, les communications 5G, l'automobile, l'aéronautique, l'industrie et la santé. Rejoignez-nous et intégrez une culture qui valorise l'innovation, la collaboration et la réussite client.\nChez Secure-IC (filiale du ",
+   "description": "Stage de 6 mois à Oujda chez Cadence (Secure-IC) pour intégrer une gestion des licences et des métriques au serveur Securyzr. Missions : étude, conception, implémentation et tests d'une PoC adaptée aux environnements isolés, avec tableaux de bord. Profil : dernière année d'école d'ingénieurs, bases DevOps, shell, Python, anglais rédactionnel. Atouts : Docker, Kubernetes, sécurité des systèmes.\nDescription du poste\nStage de 6 mois à Oujda chez Cadence (Secure-IC) : intégration d'un système de gestion des licences et des métriques associées au serveur Securyzr. Missions : étude et choix d'un système adapté aux environnements isolés, définition des métriques et tableaux de bord, conception, implémentation et tests (unitaires, intégration, fonctionnels, sécurité). Rédaction de documentation technique. Profil : étudiant en dernière année d'école d'ingénieurs, bases en DevOps, scripting shell et Python, anglais rédactionnel. Plus : Docker, Kubernetes, sécurité des systèmes.\nÀ propos de Cadence\nChez Cadence, nous recrutons et développons des leaders et des innovateurs désireux d'avoir un impact sur le monde de la technologie.\nCadence est un leader clé dans la conception électronique, s'appuyant sur plus de 30 ans d'expertise en logiciels de calcul. Nous appliquons notre stratégie de conception intelligente des systèmes (Intelligent System Design) pour fournir des logiciels, du matériel et des propriétés intellectuelles (IP) qui transforment les concepts de conception en réalité.\nCette stratégie est renforcée par des pratiques de développement augmentées par l'IA au sein de l'ensemble de nos organisations, permettant à nos équipes de se concentrer sur la résolution créative de problèmes et l'innovation. Nos clients comptent parmi les entreprises les plus innovantes au monde, qu",
    "logo": "",
    "axis_hits": {
     "genai": 0,
@@ -1947,15 +1920,9 @@
    "bonus": 0,
    "score": 53,
    "is_pfe": false,
-   "first_seen": "2026-11-26",
+   "first_seen": "2026-11-27",
    "new_today": false,
-   "also_on": [
-    {
-     "source": "stagiaires.ma",
-     "url": "https://www.stagiaires.ma/stage-emploi-maroc/8321-stage-integration-de-la-gestion-des-licences-et-des-metriques-associees-au-serveur-securyzr"
-    }
-   ],
-   "id": 57
+   "id": 56
   }
  ]
 }
