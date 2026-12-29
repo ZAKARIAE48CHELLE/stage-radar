@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:32:18+00:00",
+ "generated_at": "2026-12-29T14:59:00+00:00",
  "profile": {
   "name": "Zakariae Chelle",
   "headline": "Élève Ingénieur IA & Data | EMSI Tanger",
@@ -28,22 +28,22 @@
   }
  },
  "stats": {
-  "stored": 2444,
+  "stored": 2472,
   "by_source": {
-   "stagiaires.ma": 53
+   "stagiaires.ma": 51
   },
-  "kept": 53,
-  "new_this_run": 11,
+  "kept": 51,
+  "new_this_run": 28,
   "filter_reasons": {
-   "removed from site": 810,
+   "removed from site": 821,
    "not an internship": 39,
-   "not data/AI": 1147,
-   "too few skill keywords": 97,
-   "title excluded": 246,
-   "too old": 5,
-   "expired": 38,
-   "ok": 62,
-   "duplicate": 9
+   "not data/AI": 1154,
+   "too few skill keywords": 98,
+   "title excluded": 251,
+   "too old": 7,
+   "expired": 44,
+   "ok": 58,
+   "duplicate": 7
   }
  },
  "offers": [
@@ -245,79 +245,6 @@
    "id": 5
   },
   {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8348-stage-pfe-ingenierie-en-intelligence-artificielle-automatisation-intelligente",
-   "source": "stagiaires.ma",
-   "title": "Stage PFE – Ingénierie en Intelligence Artificielle & Automatisation Intelligente",
-   "company": "TRIGO",
-   "city": "Tanger",
-   "modality": "",
-   "date_posted": "2026-11-28",
-   "valid_through": "2026-12-28",
-   "employment_type": "INTERN",
-   "description": "TRIGO, leader mondial en solutions qualité, recherche des étudiants en dernière année d'ingénierie pour un stage PFE en Intelligence Artificielle et Automatisation Intelligente à Tanger. Vous travaillerez sur des projets innovants en AI Agents, LLMs et automatisation intelligente, en collaboration directe avec l'AI & Automation Engineer. Une opportunité de contribuer à des solutions concrètes avec possibilité d'embauche.\nDescription du poste\nTRIGO, leader mondial en solutions qualité, recherche des étudiants en dernière année d'ingénierie pour un stage PFE en Intelligence Artificielle et Automatisation Intelligente à Tanger. Vous travaillerez sur des projets innovants en AI Agents, LLMs et automatisation intelligente, en collaboration directe avec l'AI & Automation Engineer. Une opportunité de contribuer à des solutions concrètes avec possibilité d'embauche.\nDescription de l'entreprise\nTRIGO est un leader mondial en solutions qualité, spécialisé dans les secteurs automobile, aéronautique et transport. Avec plus de 10 000 professionnels dans 28 pays, TRIGO fournit des services complets de gestion de la qualité, garantissant les plus hauts standards de performance industrielle et de chaîne d'approvisionnement.\nDescription du poste\nTRIGO recherche des étudiants en dernière année de cycle ingénieur, motivés et passionnés par les nouvelles technologies, afin de rejoindre ses initiatives technologiques et de contribuer au développement de solutions intelligentes de nouvelle génération.\nEn collaboration directe avec l'AI & Automation Engineer, vous participerez à l'exploration et au développement d'applications innovantes combinant Intelligence Artificielle, Grands Modèles de Langage (LLMs), Agents IA et Automatisation Intelligente, afin de répondre à des problématiques concrè",
-   "logo": "",
-   "axis_hits": {
-    "genai": 6,
-    "bigdata": 0,
-    "fullstack": 3,
-    "cvsec": 0
-   },
-   "keywords": [
-    "agents ia",
-    "ai agents",
-    "ia generative",
-    "intelligence artificielle",
-    "llms",
-    "automation",
-    "automatisation"
-   ],
-   "domain": "IA Agentique & GenAI",
-   "bonus": 8,
-   "score": 92,
-   "is_pfe": true,
-   "first_seen": "2026-12-02",
-   "new_today": false,
-   "id": 6
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8339-stage-pfe-pre-embauche-data-analyst-data-engineer-power-bi-sql",
-   "source": "stagiaires.ma",
-   "title": "Stage PFE / Pré-embauche – Data Analyst / Data Engineer – Power BI / SQL",
-   "company": "Restomarket",
-   "city": "Casablanca",
-   "modality": "Sur site",
-   "date_posted": "2026-11-28",
-   "valid_through": "2026-12-28",
-   "employment_type": "INTERN",
-   "description": "RestoMarket, basée à Casablanca, digitalise la chaîne d'approvisionnement B2B du secteur HoReCa. Nous proposons un stage PFE / pré-embauche de 4 à 6 mois pour des profils Data Analyst / Data Engineer. Missions : analyse des ventes et de l'activité, tableaux de bord Power BI, pipelines de données, modélisation PostgreSQL, contrôles qualité. Compétences requises : SQL, Power BI, Python (pandas), ETL, Excel avancé. Possibilité d'embauche en CDI. Rémunération : 1.500 DH/mois. Poste en présentiel à Casablanca.\nÀ propos de RestoMarket\nBasée à Casablanca, RestoMarket digitalise la chaîne d'approvisionnement B2B du secteur HoReCa (hôtels, restaurants, cafés et traiteurs). Nous développons une marketplace B2B de commande en ligne pour les professionnels de la restauration, une application mobile de Sales Force Automation pour les commerciaux terrain et une plateforme de planification et de suivi des livraisons.\nType de stage\nCe stage de 4 à 6 mois est ouvert aux candidats en stage de fin d'études (PFE) comme aux candidats en stage de pré-embauche. Il s'adresse aux profils Data Analyst et Data Engineer : vos missions seront adaptées à votre spécialité. Possibilité d'embauche en CDI à l'issue du stage pour les profils concluants.\nVos missions possibles\nAnalyser les ventes, les commandes, l'activité des commerciaux terrain et l'activité logistique (livraisons, tournées, zones)\nConcevoir et maintenir des tableaux de bord Power BI pour les équipes commerciales, logistiques et la direction\nDéfinir et suivre les indicateurs clés (KPI) de l'activité\nConcevoir et maintenir des pipelines de données (ingestion, transformation, chargement), y compris les flux entre la plateforme et l'ERP EBP\nModéliser les données sous PostgreSQL (Supabase) pour l'analyse et le reporting\nMettre en place des ",
-   "logo": "",
-   "axis_hits": {
-    "genai": 0,
-    "bigdata": 12,
-    "fullstack": 1,
-    "cvsec": 0
-   },
-   "keywords": [
-    "airflow",
-    "data engineer",
-    "data science",
-    "docker",
-    "etl",
-    "pipelines",
-    "postgresql",
-    "power bi",
-    "sql",
-    "automation"
-   ],
-   "domain": "Big Data & MLOps",
-   "bonus": 8,
-   "score": 91,
-   "is_pfe": true,
-   "first_seen": "2026-12-02",
-   "new_today": false,
-   "id": 7
-  },
-  {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8373-stagiaire-en-prompt-engineering-intelligence-artificielle",
    "source": "stagiaires.ma",
    "title": "Stagiaire en Prompt Engineering & Intelligence Artificielle",
@@ -351,7 +278,7 @@
    "is_pfe": false,
    "first_seen": "2026-11-29",
    "new_today": false,
-   "id": 8
+   "id": 6
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8940-stagiaire-pfe-it-data-h-f",
@@ -392,7 +319,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8959-stagiaire-pfe-it-data-h-f"
     }
    ],
-   "id": 9
+   "id": 7
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8727-stagiaire-qa-testeur-llm-validateur-de-modeles-d-ia-h-f",
@@ -428,81 +355,52 @@
    "is_pfe": false,
    "first_seen": "2026-12-11",
    "new_today": false,
-   "id": 10
+   "id": 8
   },
   {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8349-stagiaire-pfe-infrastructure-it-cloud-transformation-digitale-h-f",
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/9204-stage-en-ingenierie-ia",
    "source": "stagiaires.ma",
-   "title": "Stagiaire PFE – Infrastructure IT, Cloud & Transformation Digitale (H/F)",
-   "company": "CGI",
-   "city": "Casablanca",
-   "modality": "",
-   "date_posted": "2026-11-28",
-   "valid_through": "2026-12-28",
+   "title": "Stage en Ingénierie IA",
+   "company": "IBM MA",
+   "city": "Marrakech",
+   "modality": "Hybride",
+   "date_posted": "2026-12-29",
+   "valid_through": "2027-01-28",
    "employment_type": "INTERN",
-   "description": "CGI recrute un stagiaire PFE en infrastructure IT, Cloud et transformation digitale à Casablanca. Vous participerez à des projets d'automatisation, DevOps, ITIL, ITSM, systèmes et réseaux, et intégration de l'IA. Profil : dernière année d'ingénierie informatique ou systèmes d'information. Durée : stage de fin d'études. Rejoignez une entreprise inclusive et innovante.\nDescription du poste\nDans le cadre de notre campagne de recrutement des stagiaires PFE, CGI recherche un(e) stagiaire en dernière année d'ingénierie informatique ou systèmes d'information pour contribuer à des projets autour de l'exploitation et de la modernisation des infrastructures IT.\nCe stage s'inscrit dans une démarche de transformation digitale et d'amélioration continue des services informatiques. Il pourra porter sur des sujets liés au Cloud, au DevOps, aux systèmes et réseaux, aux processus ITIL, à l'ITSM, à la gouvernance IT ou à l'intégration de l'intelligence artificielle dans les environnements informatiques.\nFonctions et responsabilités\nSelon le sujet de PFE retenu et votre parcours, vous pourrez être amené(e) à :\nParticiper à des projets d'automatisation et d'optimisation des environnements Cloud et des infrastructures IT.\nContribuer à la mise en place ou à l'amélioration de pratiques DevOps, notamment autour de l'intégration et du déploiement continus (CI/CD).\nParticiper à l'analyse et à l'amélioration des processus ITIL, notamment la gestion des incidents, des changements et des demandes de services.\nContribuer à des projets liés aux systèmes, réseaux et à la modernisation des infrastructures.\nÉtudier les opportunités d'intégration de l'intelligence artificielle dans les activités d'exploitation, de supervision ou de support IT.\nParticiper à l'évolution des outils ITSM et à l'amélioration ",
-   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2025/01/29145824/Design-sans-titre-99.png",
+   "description": "Rejoignez IBM Consulting à Marrakech en tant que stagiaire en ingénierie IA. Participez à la conception et à la livraison de solutions d'IA de pointe, en vous concentrant sur les modèles de fondation et les grands modèles de langage. Explorez des outils comme GitHub Copilot et Amazon CodeWhisperer, et familiarisez-vous avec TensorFlow, PyTorch ou Hugging Face. Un stage hybride idéal pour développer vos compétences en data science, NLP et machine learning au sein d'une équipe internationale.\nIntroduction\nChez IBM Consulting, une carrière se construit sur des relations clients à long terme et une collaboration étroite à l'échelle mondiale. Vous travaillerez avec des entreprises leaders de divers secteurs, en les aidant à façonner leurs parcours hybrid cloud et IA. Grâce au soutien de nos partenaires stratégiques, à la technologie IBM robuste et à Red Hat, vous disposerez des outils nécessaires pour conduire un changement significatif et accélérer l'impact client. Chez IBM Consulting, la curiosité est le moteur du succès. Vous serez encouragé à remettre en question les normes, à explorer de nouvelles idées et à créer des solutions innovantes qui produisent des résultats concrets. Notre culture de croissance et d'empathie met l'accent sur votre développement professionnel à long terme tout en valorisant vos compétences et expériences uniques.\nVotre rôle et responsabilités\nEn tant que Data Scientist spécialisé en intelligence artificielle, vous combinerez habilement l'analyse de données et la connaissance métier pour relever les défis de l'informatique cognitive. Vous serez responsable de l'architecture et de la livraison de solutions d'IA utilisant des technologies de pointe, avec un fort accent sur les modèles de fondation et les grands modèles de langage.\nVos principales ",
+   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2025/12/08105200/IBM-MA.png",
    "axis_hits": {
-    "genai": 1,
-    "bigdata": 7,
-    "fullstack": 3,
-    "cvsec": 0
+    "genai": 4,
+    "bigdata": 10,
+    "fullstack": 1,
+    "cvsec": 2
    },
    "keywords": [
+    "copilot",
+    "hugging face",
     "intelligence artificielle",
+    "nlp",
     "aws",
     "azure",
-    "docker",
+    "data science",
+    "data scientist",
+    "gcp",
     "kubernetes",
-    "pipelines",
-    "power bi",
+    "machine learning",
+    "mongodb",
+    "nosql",
     "sql",
-    "automatisation",
-    "ci/cd",
-    "devops"
+    "react",
+    "pytorch",
+    "tensorflow"
    ],
    "domain": "Big Data & MLOps",
-   "bonus": 8,
-   "score": 89,
-   "is_pfe": true,
-   "first_seen": "2026-11-28",
-   "new_today": false,
-   "id": 11
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8335-stage-pfe-ai-engineer-possibilite-d-embauche",
-   "source": "stagiaires.ma",
-   "title": "Stage PFE – AI Engineer (Possibilité d'embauche)",
-   "company": "TRIGO",
-   "city": "Tanger",
-   "modality": "",
-   "date_posted": "2026-11-28",
-   "valid_through": "2026-12-28",
-   "employment_type": "INTERN",
-   "description": "TRIGO, leader mondial des solutions qualité, recherche des étudiants en dernière année de cycle ingénieur pour un stage PFE en AI Engineering. Vous travaillerez sur des projets innovants en Intelligence Artificielle, LLMs, AI Agents et automatisation intelligente, en collaboration directe avec l'AI & Automation Engineer. Une opportunité unique de développer des solutions concrètes et de contribuer à des projets à forte valeur ajoutée, avec possibilité d'embauche à la clé.\nDescription de l'entreprise\nTRIGO est un leader mondial des solutions qualité, spécialisé dans les secteurs automobile, aéronautique et transport. Avec plus de 10 000 professionnels dans 28 pays, TRIGO fournit des services complets de gestion de la qualité, garantissant les plus hauts standards de fabrication et de performance de la chaîne d'approvisionnement. Pour plus d'informations, consultez le site web de TRIGO.\nDescription du poste\nTRIGO recherche des étudiants en dernière année de cycle ingénieur, motivés et passionnés par les nouvelles technologies, afin de rejoindre ses initiatives technologiques et contribuer au développement de solutions intelligentes de nouvelle génération.\nEn collaboration directe avec l'AI & Automation Engineer, vous participerez à l'exploration et au développement d'applications innovantes combinant Intelligence Artificielle, Large Language Models (LLMs), AI Agents et Intelligent Automation, afin de répondre à des problématiques concrètes du monde professionnel.\nCe stage représente une opportunité de travailler sur des systèmes modernes basés sur l'IA, de contribuer à des projets d'ingénierie à forte valeur ajoutée et de transformer les technologies émergentes en solutions concrètes, fiables et adaptées à un environnement professionnel.\nDomaines d'intervention\nAI Agents ",
-   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2024/12/05162804/Logo-STG-Entreprise-et-ecole-39.png",
-   "axis_hits": {
-    "genai": 5,
-    "bigdata": 0,
-    "fullstack": 2,
-    "cvsec": 0
-   },
-   "keywords": [
-    "ai agents",
-    "generative ai",
-    "intelligence artificielle",
-    "llm",
-    "llms",
-    "automation",
-    "automatisation"
-   ],
-   "domain": "IA Agentique & GenAI",
-   "bonus": 8,
-   "score": 86,
-   "is_pfe": true,
-   "first_seen": "2026-11-28",
-   "new_today": false,
-   "id": 12
+   "bonus": 0,
+   "score": 85,
+   "is_pfe": false,
+   "first_seen": "2026-12-29",
+   "new_today": true,
+   "id": 9
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8661-pfe-projet-2027",
@@ -537,7 +435,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-09",
    "new_today": false,
-   "id": 13
+   "id": 10
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8834-stage-pfe-developpeur-full-stack-react-spring-boot",
@@ -571,7 +469,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-17",
    "new_today": false,
-   "id": 14
+   "id": 11
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8650-stage-pfe-plateforme-d-automatisation-de-la-qualite-et-de-la-conformite-basee-sur-l-ia",
@@ -604,7 +502,40 @@
    "is_pfe": true,
    "first_seen": "2026-12-09",
    "new_today": false,
-   "id": 15
+   "id": 12
+  },
+  {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/9135-stage-pfe-2027-full-stack-intelligence-artificielle",
+   "source": "stagiaires.ma",
+   "title": "🚀 Stage PFE 2027 | Full Stack & Intelligence Artificielle",
+   "company": "DAYFNA",
+   "city": "Agadir",
+   "modality": "",
+   "date_posted": "2026-12-26",
+   "valid_through": "2027-01-25",
+   "employment_type": "INTERN",
+   "description": "DAYFNA, startup marocaine innovante dans les habitats légers, recherche un(e) stagiaire PFE 2027 en Full Stack & Intelligence Artificielle à Agadir. Missions : évolution du prototype, optimisation du moteur de recommandation IA, développement d'API, intégration CRM HubSpot et visualisation 3D. Profil Bac+5 en informatique/IA, maîtrise de Python, FastAPI, JavaScript, SQL et Git. Stage conventionné de 7 mois, démarrage février 2027, non rémunéré avec gratification selon objectifs.\nÀ propos de l'offre\nEt si tu participais à la construction d'une nouvelle génération d'habitats légers au Maroc ?\nDAYFNA associe innovation technologique, design contemporain et savoir-faire marocain pour repenser l'hospitalité de plein air.\n🏆 Finaliste du Jaliya Day\n🥈 Passe Argent – Les Nouveaux Boss, TV5MONDE\nNous développons DAYFNA LIA™, un configurateur intelligent permettant de personnaliser son habitat et de bénéficier de recommandations adaptées à ses préférences.\n🎯 Tes missions\nFaire évoluer le prototype existant et son architecture technique.\nOptimiser le moteur de recommandation et l'intégration de l'IA.\nAméliorer les interfaces, la personnalisation et l'expérience utilisateur.\nDévelopper les API et préparer l'intégration de la visualisation 3D.\nContribuer à l'évolution du site DAYFNA et de DAYFNA Hospitality : parcours clients, performances et expérience mobile.\nIntégrer les formulaires au CRM HubSpot et automatiser la qualification des prospects.\nAssurer l'intégration progressive de DAYFNA LIA™ dans notre écosystème digital.\nParticiper aux tests, à la documentation et au déploiement.\n👩‍💻 Ton profil\nÉlève ingénieur(e) ou étudiant(e) Bac+5 en informatique, IA ou génie logiciel, inscrit(e) dans un établissement d'enseignement supérieur au Maroc, avec convention de stage locale. Connaiss",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/12/28183617/1784594042604.jpg",
+   "axis_hits": {
+    "genai": 2,
+    "bigdata": 1,
+    "fullstack": 4,
+    "cvsec": 0
+   },
+   "keywords": [
+    "intelligence artificielle",
+    "sql",
+    "fastapi",
+    "full stack",
+    "fullstack"
+   ],
+   "domain": "Full-Stack & Automatisations",
+   "bonus": 5,
+   "score": 76,
+   "is_pfe": true,
+   "first_seen": "2026-12-29",
+   "new_today": true,
+   "id": 13
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8993-consultant-actuariat-f-h",
@@ -636,7 +567,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-22",
    "new_today": false,
-   "id": 16
+   "id": 14
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8977-stage-business-developer-b2b-commerce",
@@ -667,7 +598,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-22",
    "new_today": false,
-   "id": 17
+   "id": 15
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8625-stage-integration-systeme-automatisation-par-ia-h-f",
@@ -700,7 +631,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-08",
    "new_today": false,
-   "id": 18
+   "id": 16
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8863-stage-pfe-pre-embauche-remunere-developpement-web-intelligence-artificielle",
@@ -732,7 +663,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-17",
    "new_today": false,
-   "id": 19
+   "id": 17
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8899-orchid-island-recrute-stage-developpement-web-intelligence-artificielle-a-marrakech",
@@ -764,7 +695,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-18",
    "new_today": false,
-   "id": 20
+   "id": 18
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8820-stagiaire-data-engineer-h-f-a-distance",
@@ -799,7 +730,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-16",
    "new_today": false,
-   "id": 21
+   "id": 19
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8845-stagiaire-en-intelligence-artificielle-generative-deepfake-synthetic-media-h-f",
@@ -832,7 +763,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-17",
    "new_today": false,
-   "id": 22
+   "id": 20
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8624-stage-en-developpement-full-stack-devops",
@@ -865,7 +796,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-08",
    "new_today": false,
-   "id": 23
+   "id": 21
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/9159-data-analyst-junior-power-bi-et-ia",
@@ -902,7 +833,38 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/9127-data-analyst-junior-power-bi-et-ia"
     }
    ],
-   "id": 24
+   "id": 22
+  },
+  {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/9133-stagiaire-en-intelligence-artificielle",
+   "source": "stagiaires.ma",
+   "title": "Stagiaire en Intelligence Artificielle",
+   "company": "Optisigma Inc.",
+   "city": "Casablanca",
+   "modality": "Télétravail",
+   "date_posted": "2026-12-26",
+   "valid_through": "2027-01-25",
+   "employment_type": "INTERN",
+   "description": "Optisigma, firme de conseil en IA membre du Claude Partner Network d'Anthropic, propose un programme de développement de talents au Maroc en télétravail. Les candidats sélectionnés peuvent obtenir la certification Claude Certified Architect – Foundations (frais de 125 $ remboursés après réussite) et intégrer un bassin de talents pour de futurs projets IA. Profil : étudiant, récent diplômé ou débutant en TI, autonome et curieux, avec une excellente maîtrise du français et une bonne maîtrise de l'anglais. La certification ne garantit pas un emploi.\nOptisigma, firme de conseil en IA et transformation numérique, membre du Claude Partner Network d'Anthropic, propose un programme de développement de talents au Maroc en télétravail. Les candidats sélectionnés peuvent obtenir la certification Claude Certified Architect – Foundations (frais de 125 $ remboursés après réussite) et intégrer un bassin de talents pour de futurs projets IA.\nProgramme Optisigma – Intelligence Artificielle\nMaroc – Télétravail\nTu souhaites te spécialiser en intelligence artificielle et accéder à une certification réservée aux collaborateurs des organisations partenaires d'Anthropic ?\nOptisigma, firme de conseil spécialisée en intelligence artificielle, en transformation numérique, en cybersécurité et en développement technologique, membre du Claude Partner Network d'Anthropic, t'offre l'opportunité d'obtenir la certification\nClaude Certified Architect – Foundations\net de rejoindre son programme de développement de talents en intelligence artificielle.\nNotre objectif est de constituer un bassin de talents qui pourront contribuer à nos futurs projets de développement et d'architecture de solutions IA.\nComment fonctionne le programme ?\nSoumets ta candidature en complétant le formulaire. Notre équipe analyse",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/12/25221400/optisigma_ca_logo.jpg",
+   "axis_hits": {
+    "genai": 3,
+    "bigdata": 0,
+    "fullstack": 0,
+    "cvsec": 1
+   },
+   "keywords": [
+    "anthropic",
+    "intelligence artificielle",
+    "cybersecurite"
+   ],
+   "domain": "IA Agentique & GenAI",
+   "bonus": 3,
+   "score": 68,
+   "is_pfe": false,
+   "first_seen": "2026-12-29",
+   "new_today": true,
+   "id": 23
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/9103-stagiaire-en-intelligence-artificielle-programme-optisigma",
@@ -933,7 +895,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-26",
    "new_today": false,
-   "id": 25
+   "id": 24
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8714-r-d-automotive-engineering-intern-final-year-project-pfe",
@@ -965,7 +927,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-11",
    "new_today": false,
-   "id": 26
+   "id": 25
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8436-stagiaire-ai-engineer",
@@ -997,49 +959,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-09",
    "new_today": false,
-   "id": 27
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8350-stagiaire-pfe-supply-chain-h-f",
-   "source": "stagiaires.ma",
-   "title": "Stagiaire PFE Supply Chain (H/F)",
-   "company": "Centrale Danone",
-   "city": "Casablanca",
-   "modality": "",
-   "date_posted": "2026-11-28",
-   "valid_through": "2026-12-28",
-   "employment_type": "INTERN",
-   "description": "Centrale Danone recherche un(e) Stagiaire PFE Supply Chain pour sa Direction Supply Chain à Casablanca. Le stage, d'une durée de 6 mois à partir de janvier 2027, portera sur le développement d'un outil intelligent de gestion des affectations des tournées de distribution et l'optimisation de la flotte. Missions : analyse de données, conception d'un moteur de recommandation mêlant optimisation et IA, développement d'une interface utilisateur, tests sur données réelles. Profil : Bac+5 en Supply Chain, Logistique, Data Science ou équivalent, avec des compétences en Python, Power BI, SQL. Convention de stage obligatoire.\nÀ propos du poste\nRejoindre Danone, c'est…\nRencontrer des collaborateurs aux personnalités singulières et aux parcours professionnels variés ;\nGrandir dans des environnements différents : sites de production, bases logistiques, centres de recherche et innovation ou sièges sociaux ;\nSe construire un parcours de carrière sur mesure, adapté à votre personnalité, vos compétences et vos envies ;\nApprendre grâce à des missions responsabilisantes, riches et formatrices.\nDanone, entreprise à mission\nEn juin 2020, Danone est devenue la première entreprise cotée à adopter le statut d'Entreprise à Mission. Nous avons en effet décidé de nous doter d'une raison d'être et d'objectifs sociaux, sociétaux et environnementaux associés inscrits dans nos statuts. Il s'agit d'une étape historique pour continuer à réaliser chaque jour notre mission – « apporter la santé par l'alimentation au plus grand nombre » – dans notre cadre d'action « One Planet. One Health ».\nÀ propos de vous\nCentrale Danone\nest à la recherche d'un(e)\nStagiaire PFE Supply Chain\npour rejoindre sa Direction\nSupply Chain\n, basée à\nl'Annexe de Casablanca\n, à partir de\njanvier 2027\npour une durée de\n6 mois\n.\nLe",
-   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2024/04/03161110/Logo-STG-Entreprise-et-ecole-18-1.png",
-   "axis_hits": {
-    "genai": 1,
-    "bigdata": 3,
-    "fullstack": 0,
-    "cvsec": 0
-   },
-   "keywords": [
-    "intelligence artificielle",
-    "data science",
-    "power bi",
-    "sql"
-   ],
-   "domain": "Big Data & MLOps",
-   "bonus": 8,
-   "score": 68,
-   "is_pfe": true,
-   "first_seen": "2026-11-28",
-   "new_today": false,
-   "also_on": [
-    {
-     "source": "stagiaires.ma",
-     "url": "https://www.stagiaires.ma/stage-emploi-maroc/8347-stagiaire-pfe-supply-chain-h-f"
-    },
-    {
-     "source": "stagiaires.ma",
-     "url": "https://www.stagiaires.ma/stage-emploi-maroc/8945-stagiaire-pfe-supply-chain-h-f"
-    }
-   ],
-   "id": 28
+   "id": 26
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8777-stage-en-data-et-intelligence-artificielle",
@@ -1069,7 +989,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-13",
    "new_today": false,
-   "id": 29
+   "id": 27
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8494-stage-pfe-bac-2-a-bac-5-architecte-reseaux-telecom",
@@ -1100,7 +1020,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
-   "id": 30
+   "id": 28
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8491-stage-pfe-architecte-reseaux-telecom-bac-2-a-bac-5",
@@ -1131,7 +1051,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
-   "id": 31
+   "id": 29
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/9154-offre-de-stage-pfe-genie-civil",
@@ -1160,14 +1080,14 @@
    "score": 66,
    "is_pfe": true,
    "first_seen": "2026-12-27",
-   "new_today": true,
+   "new_today": false,
    "also_on": [
     {
      "source": "stagiaires.ma",
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/9170-offre-de-stage-pfe-genie-civil"
     }
    ],
-   "id": 32
+   "id": 30
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/9021-stage-en-data-engineering",
@@ -1205,7 +1125,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8983-stage-en-data-engineering"
     }
    ],
-   "id": 33
+   "id": 31
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/9019-brand-performance-intern-pfe",
@@ -1235,7 +1155,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-23",
    "new_today": false,
-   "id": 34
+   "id": 32
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8399-stage-pfe-en-informatique-developpement-ia",
@@ -1265,7 +1185,7 @@
    "is_pfe": true,
    "first_seen": "2026-11-30",
    "new_today": false,
-   "id": 35
+   "id": 33
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8911-developpement-informatique-intelligence-artificielle",
@@ -1295,7 +1215,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-18",
    "new_today": false,
-   "id": 36
+   "id": 34
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8768-stage-pfe-en-developpement-applicatif-f-h",
@@ -1327,7 +1247,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-12",
    "new_today": false,
-   "id": 37
+   "id": 35
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8761-pfe-2027-stage-en-gestion-de-programme",
@@ -1358,7 +1278,45 @@
    "is_pfe": true,
    "first_seen": "2026-12-12",
    "new_today": false,
-   "id": 38
+   "id": 36
+  },
+  {
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/9205-data-analytics-and-ai-engineer-intern",
+   "source": "stagiaires.ma",
+   "title": "Data Analytics and AI Engineer Intern",
+   "company": "Ericsson",
+   "city": "Casablanca",
+   "modality": "Hybride",
+   "date_posted": "2026-12-29",
+   "valid_through": "2027-01-28",
+   "employment_type": "INTERN",
+   "description": "Ericsson Morocco recherche un stagiaire Data Analytics and AI Engineer pour moderniser son tableau de bord de gestion. Vous construirez une solution Power BI conviviale pour les KPI de performance (Supply, Support Services, Project Delivery, Customer Engagements, Financials, Process Adherence), avec automatisation du rafraîchissement des données et exploration d'opérations assistées par IA. Stage hybride à Casablanca. Profil : étudiant en dernière année en data engineering, BI, informatique ou systèmes d'information, maîtrisant Power BI, la modélisation de données et les workflows IA.\nJoin our Team\nAbout the Job\nJoin Ericsson Morocco for a project focused on modernizing our management dashboard. You will build a user-friendly Power BI solution for KPIs across Performance in areas such as Supply, Support Services, Project Delivery, Customer Engagements, Financials, and Process Adherence, with opportunities to automate data refresh and explore AI-assisted operations.\nWhat You Will Do\nTranslate business needs and KPI definitions into a clear data model and Power BI dashboard.\nMigrate agreed reporting from Excel into interactive, easy-to-use Power BI views.\nValidate dashboard results with KPI owners and improve data quality and usability.\nAssess and automate data refresh from approved sources.\nDesign a scalable approach that makes adding or updating KPIs straightforward.\nDocument the data model, refresh process, and maintenance steps for a smooth handover.\nExplore a human-reviewed AI operations prototype using approved tools and data, subject to feasibility.\nThe Skills You Bring\nFinal-year student in data engineering, business intelligence, computer science, information systems, or a related field.\nHigh knowledge of Power BI and data visualization.\nUnderstanding of data mod",
+   "logo": "https://uploads.stagiaires.ma/logos/2026/03/11095846/Ericsson.png",
+   "axis_hits": {
+    "genai": 1,
+    "bigdata": 2,
+    "fullstack": 1,
+    "cvsec": 0
+   },
+   "keywords": [
+    "ai agents",
+    "data engineering",
+    "power bi",
+    "automatisation"
+   ],
+   "domain": "Big Data & MLOps",
+   "bonus": 3,
+   "score": 63,
+   "is_pfe": false,
+   "first_seen": "2026-12-29",
+   "new_today": true,
+   "also_on": [
+    {
+     "source": "stagiaires.ma",
+     "url": "https://www.stagiaires.ma/stage-emploi-maroc/9199-data-analytics-and-ai-engineer-intern"
+    }
+   ],
+   "id": 37
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/9115-stage-pfe-2027-business-development-b2b",
@@ -1388,7 +1346,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-26",
    "new_today": false,
-   "id": 39
+   "id": 38
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8793-stage-en-business-operations-et-gestion-des-processus",
@@ -1418,7 +1376,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-15",
    "new_today": false,
-   "id": 40
+   "id": 39
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8617-devops-process-engineer-intern",
@@ -1450,7 +1408,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-08",
    "new_today": false,
-   "id": 41
+   "id": 40
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8932-stage-business-development-partenariats-strategiques",
@@ -1481,7 +1439,7 @@
    "is_pfe": false,
    "first_seen": "2026-12-22",
    "new_today": false,
-   "id": 42
+   "id": 41
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/9028-stagiaire-pfe-eleve-ingenieur-en-computer-science-data-science-ou-information-systems-ref-16155",
@@ -1512,7 +1470,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-23",
    "new_today": false,
-   "id": 43
+   "id": 42
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8744-stage-en-data-et-ia",
@@ -1542,69 +1500,37 @@
    "is_pfe": false,
    "first_seen": "2026-12-12",
    "new_today": false,
-   "id": 44
+   "id": 43
   },
   {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8364-stagiaire-pfe-business-intelligence-h-f",
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8945-stagiaire-pfe-supply-chain-h-f",
    "source": "stagiaires.ma",
-   "title": "Stagiaire PFE Business Intelligence (H/F)",
+   "title": "Stagiaire PFE Supply Chain (H/F)",
    "company": "Centrale Danone",
    "city": "Casablanca",
    "modality": "",
-   "date_posted": "2026-11-28",
-   "valid_through": "2026-12-28",
+   "date_posted": "2026-12-20",
+   "valid_through": "2027-01-19",
    "employment_type": "INTERN",
-   "description": "Centrale Danone recherche un(e) stagiaire PFE Business Intelligence pour rejoindre la Direction C&P/AML au siège Marina à Casablanca, pour une durée de 6 mois. Le stage portera sur le projet « Dashboard 2.0 » visant à faire évoluer les tableaux de bord Power BI vers une nouvelle génération d'outils interactifs et automatisés via Power Apps et Power Automate. Profil : étudiant(e) en dernière année de Master ou Bac+5 en Data Analytics, Business Intelligence ou Informatique Décisionnelle. Convention de stage obligatoire.\nÀ propos du poste\nRejoindre Danone, c'est…\nRencontrer des collaborateurs aux personnalités singulières et aux parcours professionnels variés ;\nGrandir dans des environnements différents : sites de production, bases logistiques, centre de recherche et innovation ou encore sièges sociaux ;\nSe construire un parcours de carrière sur mesure, adapté à votre personnalité, vos compétences et vos envies ;\nApprendre grâce à des missions responsabilisantes, riches et formatrices.\nDanone, entreprise à mission\nEn juin 2020, Danone est devenue la première entreprise cotée à adopter le statut d'entreprise à mission. Nous avons en effet décidé de nous doter d'une raison d'être et d'objectifs sociaux, sociétaux et environnementaux associés inscrits dans nos statuts. Il s'agit d'une étape historique pour continuer à réaliser chaque jour notre mission – « apporter la santé par l'alimentation au plus grand nombre » – dans notre cadre d'action « One Planet. One Health ».\nÀ propos de vous\nCentrale Danone\nest à la recherche d'un(e)\nStagiaire PFE Business Intelligence\npour rejoindre la Direction\nC&P/AML\n, basée au\nSiège Marina à Casablanca\n, pour une durée de\n6 mois\n.\nLe projet du stage\nCe stage portera sur le projet\n« Dashboard 2.0 »\n.\nL'objectif est de faire évoluer les tableau",
+   "description": "Centrale Danone recherche un(e) Stagiaire PFE Supply Chain pour sa Direction Supply Chain au Siège Marina à Casablanca, à partir de janvier 2027 (6 mois). Le projet : développer un outil BI de pilotage et d'analyse des coûts d'entreposage (Power BI, Power Query, SQL/Python). Profil Bac+5 en Supply Chain, Logistique, Data/BI ou SI, avec forte appétence data. Convention de stage obligatoire. Rejoignez un projet stratégique de digitalisation alliant BI et performance logistique.\nÀ propos du poste\nRejoindre Danone, c'est…\nRencontrer des collaborateurs aux personnalités singulières et aux parcours professionnels variés ;\nGrandir dans des environnements différents : sites de production, bases logistiques, centres de recherche et d'innovation ou sièges sociaux ;\nSe construire un parcours de carrière sur mesure, adapté à votre personnalité, vos compétences et vos envies ;\nApprendre grâce à des missions responsabilisantes, riches et formatrices.\nDanone, entreprise à mission\nEn juin 2020, Danone est devenue la première entreprise cotée à adopter le statut d'Entreprise à Mission. Nous avons décidé de nous doter d'une raison d'être et d'objectifs sociaux, sociétaux et environnementaux associés, inscrits dans nos statuts. Il s'agit d'une étape historique pour continuer à réaliser chaque jour notre mission — « apporter la santé par l'alimentation au plus grand nombre » — dans notre cadre d'action « One Planet. One Health ».\nÀ propos de vous\nCentrale Danone\nrecherche un(e)\nStagiaire PFE Supply Chain\npour rejoindre sa\nDirection Supply Chain\n, basée au\nSiège Marina à Casablanca\n, à partir de\njanvier 2027\npour une durée de\n6 mois\n.\nLe projet du stage\nCe stage portera sur le projet\n« Développement d'un outil BI de pilotage et d'analyse des coûts d'entreposage »\n.\nL'objectif est de concevo",
    "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2024/04/03161110/Logo-STG-Entreprise-et-ecole-18-1.png",
    "axis_hits": {
     "genai": 0,
     "bigdata": 2,
-    "fullstack": 1,
+    "fullstack": 0,
     "cvsec": 0
    },
    "keywords": [
     "power bi",
-    "sql",
-    "automatisation"
+    "sql"
    ],
    "domain": "Big Data & MLOps",
    "bonus": 8,
-   "score": 61,
+   "score": 58,
    "is_pfe": true,
-   "first_seen": "2026-11-28",
+   "first_seen": "2026-12-20",
    "new_today": false,
-   "id": 45
-  },
-  {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8351-stagiaire-pfe-systemes-embarques-automobile-ia-h-f",
-   "source": "stagiaires.ma",
-   "title": "Stagiaire PFE – Systèmes Embarqués, Automobile & IA (H/F)",
-   "company": "CGI",
-   "city": "Casablanca",
-   "modality": "Sur site",
-   "date_posted": "2026-11-28",
-   "valid_through": "2026-12-28",
-   "employment_type": "INTERN",
-   "description": "CGI recherche des stagiaires PFE en dernière année d'école d'ingénieurs pour des projets en ingénierie automobile, systèmes embarqués et IA. Missions : automatisation, assistant IA, optimisation MBD, perception ADAS. Profil : génie électrique, électronique, mécatronique ou automobile, avec intérêt pour l'IA et connaissances en Python, C/C++, MATLAB/Simulink. Stage sur site à Casablanca.\nDescription de poste\nDans le cadre de notre campagne de recrutement PFE, CGI recherche des stagiaires de dernière année d'école d'ingénieurs pour participer à des projets innovants dans les domaines de l'ingénierie automobile, des systèmes embarqués et de l'intelligence artificielle.\nFonctions et responsabilités\nSelon votre sujet de PFE, vous serez amené(e) à :\nDévelopper des outils d'automatisation et de suivi des activités de validation véhicule.\nConcevoir un assistant IA pour l'analyse des résultats d'essais automobiles.\nDévelopper des solutions d'optimisation basées sur l'IA pour les activités de conception MBD.\nParticiper au développement d'une chaîne de perception ADAS intégrant l'IA pour la reconnaissance d'objets.\nRéaliser des tests, analyser les résultats et documenter les travaux réalisés.\nQualités requises pour réussir dans ce rôle\nÉtudiant(e) en dernière année d'école d'ingénieurs, à la recherche d'un stage PFE.\nFormation en génie électrique, électronique, énergétique, mécatronique, automobile ou systèmes embarqués.\nConnaissances ou intérêt pour l'intelligence artificielle et les technologies automobiles.\nDes connaissances en Python, C/C++, MATLAB/Simulink ou Computer Vision constituent un atout.\nCuriosité, rigueur, esprit d'analyse et capacité d'apprentissage.\nCGI est un employeur inclusif et attentif aux candidatures des personnes en situation de handicap et à l'évolution d",
-   "logo": "https://uploads.stagiaires.ma/wp-content/uploads/2025/01/29145824/Design-sans-titre-99.png",
-   "axis_hits": {
-    "genai": 1,
-    "bigdata": 0,
-    "fullstack": 1,
-    "cvsec": 1
-   },
-   "keywords": [
-    "intelligence artificielle",
-    "automatisation",
-    "computer vision"
-   ],
-   "domain": "IA Agentique & GenAI",
-   "bonus": 8,
-   "score": 61,
-   "is_pfe": true,
-   "first_seen": "2026-11-28",
-   "new_today": false,
-   "id": 46
+   "id": 44
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8758-scientific-consultant-intern-spanish-speaker",
@@ -1634,7 +1560,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-12",
    "new_today": false,
-   "id": 47
+   "id": 45
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8730-stage-en-consultance-scientifique-locuteur-espagnol",
@@ -1664,7 +1590,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-11",
    "new_today": false,
-   "id": 48
+   "id": 46
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8557-pfe-finance-2027",
@@ -1700,7 +1626,7 @@
      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8584-pfe-finance-2027"
     }
    ],
-   "id": 49
+   "id": 47
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8495-stage-pfe-modeles-decisionnels-bases-sur-l-ia",
@@ -1730,7 +1656,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-03",
    "new_today": false,
-   "id": 50
+   "id": 48
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8856-stage-en-genie-industriel-informatique",
@@ -1761,19 +1687,19 @@
    "is_pfe": false,
    "first_seen": "2026-12-16",
    "new_today": false,
-   "id": 51
+   "id": 49
   },
   {
-   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8367-stage-data-scientist-environnemental-cyclones-tropicaux",
+   "url": "https://www.stagiaires.ma/stage-emploi-maroc/8391-stage-data-scientist-environnemental-cyclones-tropicaux",
    "source": "stagiaires.ma",
    "title": "Stage - Data Scientist Environnemental (Cyclones Tropicaux)",
    "company": "Africa Specialty Risks",
    "city": "Casablanca",
    "modality": "Hybride",
-   "date_posted": "2026-11-28",
-   "valid_through": "2026-12-28",
+   "date_posted": "2026-11-29",
+   "valid_through": "2026-12-29",
    "employment_type": "INTERN",
-   "description": "Africa Specialty Risks (ASR) recrute un stagiaire Data Scientist Environnemental à Casablanca. Vous créerez des produits d'assurance paramétrique pour cyclones tropicaux, tremblements de terre et inondations en exploitant l'imagerie satellite et les jeux de données environnementales. Vous collaborerez avec souscripteurs et actuaires pour des solutions d'assurance reproductibles. Profil : Licence/Master en data science ou sciences environnementales, Python, outils d'IA pour le codage. Stage hybride.\nQui sommes-nous\nAfrica Specialty Risks (ASR) favorise le développement économique durable en répondant aux besoins d'assurance non satisfaits. Notre plateforme offre une expertise locale en souscription, un réseau de distribution incomparable et un accès à des capacités mondiales.\nFondée au cœur de l'Afrique et avec des bureaux à travers le continent et au Moyen-Orient, nous fournissons une connaissance des marchés régionaux, des insights data et une compétence technique aux partenaires de capitaux souhaitant accroître leur présence sur les marchés en croissance.\nNous participons également à chaque risque que nous souscrivons avec des bilans aux Bermudes, à Maurice et via le Syndicat 2454 au Lloyd's. ASR s'engage à accélérer la croissance en offrant un service personnalisé et des produits d'assurance innovants pour permettre le développement.\nObjectif du rôle\nLe changement climatique entraîne une augmentation de la fréquence et de la gravité d'événements extrêmes tels que les sécheresses, les incendies de forêt et les inondations. Suivre et comprendre ces événements est essentiel pour créer des produits d'assurance qui soutiennent la résilience et la reprise des communautés touchées.\nChez ASR, votre objectif principal sera de créer de nouveaux produits d'assurance paramétriqu",
+   "description": "Africa Specialty Risks (ASR) recrute un stagiaire Data Scientist Environnemental à Casablanca. Vous créerez des produits d'assurance paramétrique pour cyclones tropicaux, tremblements de terre et inondations en exploitant l'imagerie satellite et les jeux de données environnementales. Vous collaborerez avec souscripteurs et actuaires pour des solutions d'assurance reproductibles. Profil : Licence/Master en data science ou sciences environnementales, Python, outils d'IA pour le codage. Stage hybride.\nDescription du poste\nAfrica Specialty Risks (ASR) recrute un stagiaire Data Scientist Environnemental à Casablanca. Vous créerez des produits d'assurance paramétrique pour cyclones tropicaux, tremblements de terre et inondations en exploitant l'imagerie satellite et les jeux de données environnementales. Vous collaborerez avec les souscripteurs et les actuaires pour des solutions d'assurance reproductibles.\nProfil :\nLicence/Master en data science ou sciences environnementales, Python, outils d'IA pour le codage. Stage hybride.\nQui sommes-nous\nAfrica Specialty Risks (ASR) favorise le développement économique durable en répondant aux besoins d'assurance non satisfaits. Notre plateforme offre une expertise locale en souscription, un réseau de distribution incomparable et un accès à des capacités mondiales.\nFondée au cœur de l'Afrique et avec des bureaux à travers le continent et au Moyen-Orient, nous fournissons une connaissance des marchés régionaux, des insights data et une compétence technique aux partenaires de capitaux souhaitant accroître leur présence sur les marchés en croissance.\nNous participons également à chaque risque que nous souscrivons avec des bilans aux Bermudes, à Maurice et via le Syndicat 2454 au Lloyd's. ASR s'engage à accélérer la croissance en offrant un ",
    "logo": "https://uploads.stagiaires.ma/logos/2026/07/06083525/Africa_speciality_Risks.png",
    "axis_hits": {
     "genai": 0,
@@ -1789,15 +1715,9 @@
    "bonus": 3,
    "score": 56,
    "is_pfe": false,
-   "first_seen": "2026-11-28",
+   "first_seen": "2026-11-29",
    "new_today": false,
-   "also_on": [
-    {
-     "source": "stagiaires.ma",
-     "url": "https://www.stagiaires.ma/stage-emploi-maroc/8391-stage-data-scientist-environnemental-cyclones-tropicaux"
-    }
-   ],
-   "id": 52
+   "id": 50
   },
   {
    "url": "https://www.stagiaires.ma/stage-emploi-maroc/8681-stage-pfe-controle-de-gestion-sociale",
@@ -1827,7 +1747,7 @@
    "is_pfe": true,
    "first_seen": "2026-12-10",
    "new_today": false,
-   "id": 53
+   "id": 51
   }
  ]
 }
